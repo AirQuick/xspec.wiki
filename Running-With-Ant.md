@@ -23,7 +23,7 @@ The essential feature is to tell Ant where to find XSpec's `build.xml`, which co
 
 The simplest way is to just import XSpec's file:
 
-```
+```xml
 <import file="../../xspec/build.xml" />
 ```
 
@@ -32,7 +32,7 @@ When you need to override (by predefining) the properties used in XSpec's `build
 - Define the properties individually in your own build file; or
 - Define a xspec.properties property that refers to a property file that will be used by XSpec's `build.xml`.
 
-```
+```xml
 <property name="xspec.properties" location="../../system.properties" /> 
 <property name="xspec.project.dir" location="../../xspec" /> 
 <import file="${xspec.project.dir}/build.xml" />
