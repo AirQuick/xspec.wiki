@@ -16,7 +16,7 @@ To run the Batch/Shell scripts, use the command line:
 xspec my-tests.xspec
 ```
 
-If you want to use Ant, see [Running With Ant].
+If you want to use Ant, see [Running With Ant](Running With Ant).
 
 You can also use XProc (which is the preferred way).  To using XProc, just use the harness corresponding to your target processor and language.  The target processor is the processor to run the tests (e.g. Basex, eXist, MarkLogic, Saxon or Zorba) and the target language is XSLT or XQuery.  For instance, [saxon-xslt-harness.xproc](https://github.com/fgeorges/xspec/blob/master/src/harnesses/saxon/saxon-xslt-harness.xproc) runs XSLT test suites using Saxon, and [ml-xquery-harness.xproc](https://github.com/fgeorges/xspec/blob/master/src/harnesses/marklogic/ml-xquery-harness.xproc) sends them to MarkLogic to evaluate them.  For instance:
 
