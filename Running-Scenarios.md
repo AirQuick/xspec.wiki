@@ -13,7 +13,7 @@ Note that you will have to edit each script to match the location of Saxon on yo
 To run the Batch/Shell scripts, use the command line:
 
 ```shell
-xspec filename
+xspec my-tests.xspec
 ```
 
 If you want to use Ant, see [Running With Ant].
