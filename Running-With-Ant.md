@@ -92,10 +92,9 @@ The XSpec `build.xml` file contains reasonable default values for the properties
 
 You can override the defaults by predefining the property:
 
-    On the Ant command line using `-Dname=value`
-    In a build file that imports XSpec's `build.xml`
-    In a `xspec.properties` file in the XSpec installation directory
-        Or a different property file to which the `xspec.properties` property refers 
+- On the Ant command line using `-Dname=value`
+- In a build file that imports XSpec's `build.xml`
+- In a `xspec.properties` file in the XSpec installation directory (the name can be overloaded with the property `xspec.properties`)
 
 The useful properties are: 
 
