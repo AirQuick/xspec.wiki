@@ -17,4 +17,25 @@ There are two ways to run XSpec from within your Ant build file:
 - Using the <xspec> macro
 - Calling the XSpec target in XSpec's build file 
 
+### Importing XSpec's build.xml file
+
+The essential feature is to tell Ant where to find XSpec's `build.xml`, which contains the property, macro and target definitions needed to run XSpec.
+
+The simplest way is to just import XSpec's file:
+
+```
+<import file="../../xspec/build.xml" />
+```
+
+When you need to override (by predefining) the properties used in XSpec's `build.xml` (e.g., when your Saxon jar file has a different location from the default) you can either:
+
+- Define the properties individually in your own build file; or
+- Define a xspec.properties property that refers to a property file that will be used by XSpec's `build.xml`.
+
+```
+<property name="xspec.properties" location="../../system.properties" /> 
+<property name="xspec.project.dir" location="../../xspec" /> 
+<import file="${xspec.project.dir}/build.xml" />
+```
+
 *To be continued...*
