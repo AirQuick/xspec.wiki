@@ -38,4 +38,19 @@ When you need to override (by predefining) the properties used in XSpec's `build
 <import file="${xspec.project.dir}/build.xml" />
 ```
 
+### <xspec> macro
+
+This runs XSpec and produces the HTML report for a single XSpec file.
+
+You would typically put one or more `xspec` macros in a target named `test` (or similar) that you would execute whenever you need to run the tests:
+
+```xml
+<target name="test">
+   <xspec xspec.xml="para.xspec"/>
+   <xspec xspec.xml="note.xspec"/>
+   <xspec xspec.xml="inline.xspec"/>
+   <xspec xspec.xml="table.xspec"/>
+</target>
+```
+
 *To be continued...*
