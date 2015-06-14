@@ -68,4 +68,22 @@ The more verbose way, which you will probably never need to do, is to call the `
 </target>
 ```
 
+## Ant on the command line
+
+You can run a single XSpec test file using Ant on the command line from the installed XSpec directory:
+
+```shell
+ant -Dxspec.xml=filename
+```
+
+You'll need to specify the filename of the XSpec test file each time.
+
+When you need to set other properties, e.g., when your Saxon jar isn't in the expected place, you can set them on the command line, too:
+
+```shell
+ant -Dxspec.xml=filename -Dsaxon.jar=/path/to/your/saxon.jar
+```
+
+Since your Saxon jar doesn't move around nearly as often as you use XSpec, you can instead specify such more stable properties in a `xspec.properties` file in the installed XSpec directory.
+
 *To be continued...*
