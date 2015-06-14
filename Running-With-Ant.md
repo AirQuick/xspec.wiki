@@ -53,4 +53,19 @@ You would typically put one or more `xspec` macros in a target named `test` (or 
 </target>
 ```
 
+### Calling XSpec build file target
+
+The more verbose way, which you will probably never need to do, is to call the `xspec` target in XSpec's `build.xml` directly:
+
+```xml
+<target name="test-old">
+   <antcall target="xspec.xspec" inheritall="false">
+      <param name="xspec.xml" location="${basedir}/table.xspec"/>
+      <param name="xspec.base.dir" location="${basedir}"/>
+      <param name="xspec.dir" location="${basedir}"/>
+      <param name="xspec.base" value="table"/>
+   </antcall>
+</target>
+```
+
 *To be continued...*
