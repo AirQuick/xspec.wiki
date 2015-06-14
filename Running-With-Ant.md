@@ -38,7 +38,7 @@ When you need to override (by predefining) the properties used in XSpec's `build
 <import file="${xspec.project.dir}/build.xml" />
 ```
 
-### &lt;xspec> macro
+### The `xspec` macro
 
 This runs XSpec and produces the HTML report for a single XSpec file.
 
