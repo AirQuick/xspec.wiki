@@ -1,3 +1,14 @@
+## Contents
+
+- [Introduction](#introduction)
+- [Matching Scenarios](#matching-scenarios)
+- [Function Scenarios](#function-scenarios)
+- [Named Scenarios](#named-scenarios)
+- [Expectations](#expectations)
+- [Nesting Scenarios](#nesting-scenarios)
+- [Focusing Your Efforts](#focusing-your-efforts)
+- [Global Parameters](#global-parameters)
+
 ## Introduction
 
 The description of the behaviour of a stylesheet lives within an XSpec document, which should adhere to the [XSpec RELAX NG schema](http://code.google.com/p/xspec/source/browse/trunk/xspec.rnc). All elements are in the `http://www.jenitennison.com/xslt/xspec` namespace, which is bound to `x` in these examples.
