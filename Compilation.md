@@ -1,3 +1,13 @@
+## Contents
+
+- [Introduction](#introduction)
+- [Simple suite](#simple-suite)
+- [Simple scenario](#simple-scenario)
+- [SUT](#sut)
+- [Variables](#variables)
+- [Variable value](#variable-value)
+- [Variables scope](#variables-scope)
+
 ## Introduction
 
 This page is an overview how XSpec test suites are compiled into XSLT and XQuery.  It shows examples of simple test suites along with their XSpec-generated stylesheets and queries.
