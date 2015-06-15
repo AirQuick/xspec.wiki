@@ -76,7 +76,7 @@ Done.
 
 And the HTML report should look like this:
 
-![Example HTML report](http://xspec.googlecode.com/svn/images/xsltreport.png)
+![Example HTML report](images/xsltreport.png)
 
 If you got an error, check to make sure that the path to the Saxon JAR is correct.  If you are still having issues, ask for help on the [XSpec mailing list](http://groups.google.com/group/xspec-users).
 
