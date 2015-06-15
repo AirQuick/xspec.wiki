@@ -14,7 +14,7 @@ You can incorporate running XSpec tests into your own Ant build process, or you 
 
 There are two ways to run XSpec from within your Ant build file:
 
-- Using the <xspec> macro
+- Using the `xspec` macro
 - Calling the XSpec target in XSpec's build file 
 
 ### Importing XSpec's build.xml file
