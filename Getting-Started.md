@@ -114,7 +114,7 @@ One of the tests failed, so let's fix it.  When a test fails in XSpec, the repor
 
 Save the transform, and re-run the XSpec test.  All tests should be green:
 
-![All tests are green](http://xspec.googlecode.com/svn/images/xsltreport-pass.png)
+![All tests are green](images/xsltreport-pass.png)
 
 ## Tips
 
