@@ -12,12 +12,12 @@ The difference between BDD and TDD is about how you write the tests. In BDD, you
 
 In BDD, we describe **scenarios** and the expected behaviour of the application with these scenarios. Scenarios fit particularly well with XSLT's source-driven (or template-driven) approach. For example, a scenario might be:
 
-> when processing a <para> element, it should create a <p> element
+> when processing a `para` element, it should create a `p` element
 
 or something more complex like:
 
-> when processing a <fn> element with a "label" attribute in "footnote" mode,  
-> it should create a <p> element with a <sup> child holding the value of the "label" attribute
+> when processing a `fn` element with a `label` attribute in `footnote` mode,  
+> it should create a `p` element with a `sup` child holding the value of the `label` attribute
 
 Scenarios written like this naturally map onto XSLT templates.
 
