@@ -108,7 +108,7 @@ For a more detailed description of how a XSpec document is put together, see [Wr
 
 One of the tests failed, so let's fix it.  When a test fails in XSpec, the report shows both the actual result and the expected result side-by-side, with differences highlighted in red.  From this report, we can see that the failed scenario is labelled "When processing a list of phrases" and the specific expectation that failed is labelled "Strings should be escaped and status attributes should be added."  The difference is that the `@status` attributes contain the wrong values.  Change line 35 of the transform to read:
 
-```
+```xml
 <phrase status="{ if (. = $escaped-text) then 'same' else 'changed' }">
 ```
 
