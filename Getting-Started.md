@@ -35,8 +35,8 @@ sample test suite, both of which are in the `tutorial` directory.
 
 If you want to have a look at them online, you can view them
 directly from the repository:
-[the tested stylesheet](https://github.com/expath/xspec/tutorial/escape-for-regex.xslt) and
-[the sample test suite](https://github.com/expath/xspec/tutorial/escape-for-regex.xspec).
+[the tested stylesheet](https://github.com/expath/xspec/blob/master/tutorial/escape-for-regex.xslt) and
+[the sample test suite](https://github.com/expath/xspec/blob/master/tutorial/escape-for-regex.xspec).
 
 ## Running a Test Suite
 
