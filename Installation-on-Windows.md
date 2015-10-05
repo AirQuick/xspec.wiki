@@ -18,7 +18,8 @@ xspec.bat
 ```
 The output should be the following usage summary: 
 ```
- Usage:
+File not found.
+Usage:
    xspec filename [coverage]
      filename should specify an XSpec document
      if coverage is specified, outputs test coverage report
