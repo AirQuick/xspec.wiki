@@ -12,7 +12,7 @@ BDD is like Test Driven Development (TDD) in that it encourages to develop code 
 - testing whether the code gives that behaviour
 - if it doesn't, fixing the code until it does and the test passes
 
-The difference between BDD and TDD is about how to write the tests. In BDD, the focus is on the behaviour of the code: the descriptions form the double role of both a human-readable documentation of what the code should do and runnable tests that can test whether the code does what it should do.
+The difference between BDD and TDD is about how to write the tests. In BDD, the focus is on the **behaviour of the code**: the descriptions form the double role of both a **human-readable documentation** of what the code should do and runnable tests that can test whether the code does what it should do.
 
 In BDD, the focus in on **scenarios** and the expected behaviour of the application with these scenarios. Scenarios fit particularly well with XSLT's source-driven (or template-driven) approach. For example, a scenario might be:
 
