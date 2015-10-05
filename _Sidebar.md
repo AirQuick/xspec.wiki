@@ -3,7 +3,7 @@
 
 **Installation**
 * [[Mac/Linux]]
-* [[Windows]]
+* [[Installation on Windows]]
 
 **Getting Started**
 * [[Hello XSpec]]
