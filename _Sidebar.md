@@ -1,6 +1,5 @@
 **Intro**
 * [[What is XSpec]]?
-* [[What is BDD]]?
 
 **Installation**
 * [[Mac/Linux]]
