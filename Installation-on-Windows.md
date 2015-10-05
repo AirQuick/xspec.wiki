@@ -4,8 +4,6 @@ XSpec requires the Saxon XSLT and XQuery processor which can come in different f
 - [Saxon HE](http://sourceforge.net/projects/saxon/files/Saxon-HE) (open source)
 - [Saxon PE/EE](http://saxonica.com/download/download_page.xml) (commercial products)
 
-If you use the [oXygen XML editor](http://www.oxygenxml.com), XSpec and its dependencies are included by default from version 14.0. 
-
 ## Windows Installation
 
 1. Download the latest version of XSpec from the [release page](http://code.google.com/p/xspec/downloads/list).  
