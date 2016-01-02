@@ -8,12 +8,11 @@ XSpec requires the Saxon XSLT and XQuery processor which can come in different f
 
 1. Download the latest version of XSpec from the [release page](http://code.google.com/p/xspec/downloads/list).  
 2. Unzip the archive to a location on your local drive. For this installation both XSpec and Saxon are assumed to be in `~/xspec`.
-3. Set up the Saxon environment variables. You can either:
-..* set $SAXON_HOME to the location of the Saxon jar file, e.g.:
+3. Set up the Saxon environment variables. You can either set `$SAXON_HOME` to the location of the Saxon jar file, e.g.:
 ```bash
 export SAXON_HOME=~/xspec/saxon9he.jar
 ```
-..* or set $SAXON_CP to the full classpath containing Saxon, e.g.:
+or alternatively set `$SAXON_CP` to the full classpath containing Saxon, e.g.:
 ```bash
 export SAXON_CP=/path/to/saxon/
 ```
@@ -21,12 +20,12 @@ You can check that the environment variable is set with:
 ```bash
 echo $SAXON_HOME
 ```
-SAXON_CP has precedence over SAXON_HOME.
+`SAXON_CP` has precedence over `SAXON_HOME`.
 
-If you want to make the change permanent, set the environment variable in your shell profile (e.g. ~/.bashrc or ~/.bash_profile).  
+If you want to make the change permanent, set the environment variable in your shell profile (e.g. `~/.bashrc or` `~/.bash_profile`).  
 
 CONTINUE HERE
-3. Open `c:\xspec\bin\xspec.bat` in your favourite text editor and change the value on line 3 to the location of your Saxon JAR. For example:
+4. Open `c:\xspec\bin\xspec.bat` in your favourite text editor and change the value on line 3 to the location of your Saxon JAR. For example:
 ```dos
 SET CP=C:\xspec\saxon9he.jar
 ```
