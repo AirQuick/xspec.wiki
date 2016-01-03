@@ -4,7 +4,7 @@ XSpec requires the Saxon XSLT and XQuery processor which can be downloaded from:
 - [Saxon HE](http://sourceforge.net/projects/saxon/files/Saxon-HE) (open source)
 - [Saxon PE/EE](http://saxonica.com/download/download_page.xml) (commercial products)
 
-For this installation Saxon (e.g. `saxon9he.jar`) is assumed to be in `~/xspec`. 
+For this installation the Saxon JAR (e.g. `saxon9he.jar`) is assumed to be in `~/xspec`. 
 
 ## Mac/Linux Installation
 
@@ -12,8 +12,8 @@ For this installation Saxon (e.g. `saxon9he.jar`) is assumed to be in `~/xspec`.
    ```bash
    git clone https://github.com/expath/xspec.git
    ```
-2. Unzip the archive to a location on your local drive. For this installation both XSpec and Saxon are assumed to be in `~/xspec`.
-3. Set up the Saxon environment variables. You can either set `$SAXON_HOME` to the location of the Saxon jar file:
+   For this installation both XSpec and Saxon are assumed to be in `~/xspec`.
+2. Set up the Saxon environment variables. You can either set `$SAXON_HOME` to the location of the Saxon jar file:
    ```bash
    export SAXON_HOME=~/xspec/
    ```
@@ -29,7 +29,7 @@ For this installation Saxon (e.g. `saxon9he.jar`) is assumed to be in `~/xspec`.
 
    If you want to make the change permanent, set the environment variable in your shell profile (e.g. `~/.bashrc` or `~/.bash_profile`).  
 
-4. Open up a terminal, navigate to `~/xspec` and test the shell script with this command:
+3. Open up a terminal, navigate to `~/xspec` and test the shell script with this command:
    ```bash
    bin/xspec.sh -h
    ```
