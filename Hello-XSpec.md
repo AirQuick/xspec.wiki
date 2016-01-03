@@ -45,9 +45,9 @@ Report available at tutorial/xspec/escape-for-regex-result.html
 Done.
 ```
 
-As you can read 5 unit tests went through successfully but one failed. Open the HTML report at tutorial/xspec/escape-for-regex-result.html with your favourite web browser to see the results:
+5 unit tests went through successfully but one failed. Open the HTML report at tutorial/xspec/escape-for-regex-result.html with your favourite web browser to see the results:
 
-![XSpec HTML Report][images/xsltreport.png]
+![XSpec HTML Report](https://github.com/expath/xspec/wiki/images/xsltreport.png "XSpec HTML Report")
 
 CONTINUE HERE:
 merge content in [Getting-Started.md][Getting-Started.md] and separate into a short Hello XSpec article and a more dig deeper explaining what the test does and how to fix the failing test
