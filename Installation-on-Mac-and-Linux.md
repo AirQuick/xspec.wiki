@@ -9,19 +9,23 @@ For this installation the Saxon JAR (e.g. `saxon9he.jar`) is assumed to be in `~
 ## Mac/Linux Installation
 
 1. Download and unzip the latest version of XSpec from the [release page](https://github.com/expath/xspec/releases) or clone it from GitHub:
+
    ```bash
    git clone https://github.com/expath/xspec.git
    ```
    For this installation both XSpec and Saxon are assumed to be in `~/xspec`.
 2. Set up the Saxon environment variables. You can either set `$SAXON_HOME` to the location of the Saxon jar file:
+
    ```bash
    export SAXON_HOME=~/xspec/
    ```
    or alternatively set `$SAXON_CP` to the full classpath containing Saxon:
+
    ```bash
    export SAXON_CP=/path/to/saxon/
    ```
    You can check that the environment variable is set with:
+
    ```bash
    echo $SAXON_HOME
    ```
@@ -30,10 +34,12 @@ For this installation the Saxon JAR (e.g. `saxon9he.jar`) is assumed to be in `~
    If you want to make the change permanent, set the environment variable in your shell profile (e.g. `~/.bashrc` or `~/.bash_profile`).  
 
 3. Open up a terminal, navigate to `~/xspec` and test the shell script with this command:
+
    ```bash
    bin/xspec.sh -h
    ```
    The output should be the following usage summary: 
+
    ```
    Saxon script not found, invoking JVM directly instead.
    
