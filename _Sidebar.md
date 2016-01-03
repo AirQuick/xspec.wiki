@@ -7,6 +7,7 @@
 
 **Getting Started**
 * [[Hello XSpec]]
+* [[Getting Started]]
 * [[Writing Scenarios]]
 * [[Running Scenarios]]
 
