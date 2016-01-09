@@ -12,7 +12,7 @@
 
 **Tools Integration**
 * [[Running with Oxygen]]
-* [[Running with ant]]
+* [[Running with Ant]]
 * [[Running with maven]]
 * [[Running with emacs]]
 
