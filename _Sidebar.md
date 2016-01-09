@@ -11,7 +11,7 @@
 * [[Running Scenarios]]
 
 **Tools Integration**
-* [[Running with oXygen]]
+* [[Running with Oxygen]]
 * [[Running with ant]]
 * [[Running with maven]]
 * [[Running with emacs]]
