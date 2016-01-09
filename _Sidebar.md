@@ -6,7 +6,6 @@
 * [[Installation on Windows]]
 
 **Getting Started**
-* [[Hello XSpec]]
 * [[Getting Started]]
 * [[Writing Scenarios]]
 * [[Running Scenarios]]
