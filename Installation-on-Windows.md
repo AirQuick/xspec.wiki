@@ -8,7 +8,7 @@ For this installation the Saxon JAR (e.g. `saxon9he.jar`) is assumed to be in `C
 
 ## Windows Installation
 
-1. Download and unzip the latest version of XSpec from the [release page](https://github.com/expath/xspec/releases) or clone it from GitHub:
+1. Clone the master branch of XSpec from GitHub:
 
    ```bash
    git clone https://github.com/expath/xspec.git
