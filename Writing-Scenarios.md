@@ -11,7 +11,7 @@
 
 ## Introduction
 
-The description of the behaviour of a stylesheet lives within an XSpec document, which should adhere to the [XSpec RELAX NG schema](http://code.google.com/p/xspec/source/browse/trunk/xspec.rnc). All elements are in the `http://www.jenitennison.com/xslt/xspec` namespace, which is bound to `x` in these examples.
+The description of the behaviour of a stylesheet lives within an XSpec document, which should adhere to the [XSpec RELAX NG schema](https://github.com/expath/xspec/blob/master/src/schemas/xspec.rnc). All elements are in the `http://www.jenitennison.com/xslt/xspec` namespace, which is bound to `x` in these examples.
 
 The document element is a `x:description` element, whose `stylesheet` attribute holds a relative URI pointing to the stylesheet that the XSpec document describes. You can also specify:
 
@@ -48,7 +48,7 @@ The first method is useful if you already have example XML documents that you wa
 </x:scenario>
 ```
 
-The second method is related to the concept of a [mock object](http://en.wikipedia.org/wiki/Mock_object): it is an example of some XML which you have created simply for testing purposes. The XML might not be legal; it only needs to have the attributes or content necessary for the particular behaviour that needs to be tested. For example:
+The second method is related to the concept of a <a href="http://en.wikipedia.org/wiki/Mock_object" target="_blank">mock object</a>: it is an example of some XML which you have created simply for testing purposes. The XML might not be legal; it only needs to have the attributes or content necessary for the particular behaviour that needs to be tested. For example:
 
 ```xml
 <x:scenario label="when processing a para element">
@@ -295,18 +295,13 @@ Third, you can mark any scenario as having the current "focus" by adding a `focu
 </x:scenario>
 ```
 
-> _Using focus is a good way of working through one particular scenario, but once your code is working with that
-> scenario, you should always test all the others again, just in case you've broken something else._
+Using focus is a good way of working through one particular scenario, but once your code is working with that scenario, you should always test all the others again, just in case you've broken something else.
 
 ## Global Parameters
 
 You can put `x:param` elements at the top level of the XSpec description document (as a child of the `x:description` element). These effectively override any global parameters or variables that you have declared in your stylesheet. They are set in just the same way as setting parameters when testing [named templates](#named-scenarios) or [functions](#function-scenarios).
 
-> _With the current XSLT-based implementation, it isn't possible to have different scenarios use different values
-> for global parameters. Hopefully that will come with an XProc-based implementation. Testing is made easier if
-> you declare local parameters on any templates or functions that use global parameters; these can default to
-> the value of the global parameter, but be set explicitly when testing. For example, if `$tableClass` is a global
-> parameter, you might do_
+With the current implementation, it isn't possible to have different scenarios use different values for global parameters. Testing is made easier if you declare local parameters on any templates or functions that use global parameters; these can default to the value of the global parameter, but be set explicitly when testing. For example, if `$tableClass` is a global parameter, you might do the following to enable the full testing of the `createTable` template: 
 
 ```xml
 <xsl:template name="createTable">
@@ -316,5 +311,3 @@ You can put `x:param` elements at the top level of the XSpec description documen
    ...
 </xsl:template>
 ```
-
-> _to enable the full testing of the `createTable` template._
