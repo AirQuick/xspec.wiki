@@ -33,7 +33,7 @@ For this installation the Saxon JAR (e.g. `saxon9he.jar`) is assumed to be in `~
 
    If you want to make the change permanent, set the environment variable in your shell profile (e.g. `~/.bashrc` or `~/.bash_profile`).  
 
-3. Open up a terminal, navigate to `~/xspec` and test the shell script with this command:
+3. Open up a terminal, navigate to `~/xspec`, make sure that the file `bin/xspec.sh` is executable, and test the shell script with this command:
 
    ```bash
    bin/xspec.sh -h
