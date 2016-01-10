@@ -10,13 +10,13 @@
 
 ## Introduction
 
-This page is an overview how XSpec test suites are compiled into XSLT and XQuery.  It shows examples of simple test suites along with their XSpec-generated stylesheets and queries.
+This page is an overview of how XSpec test suites are compiled into XSLT and XQuery. It shows examples of simple test suites along with their XSpec-generated stylesheets and queries. Some of these examples are in the [test directory](https://github.com/expath/xspec/tree/master/test). 
 
 The generated stylesheets and queries are not shown in their entirety.  In particular, the code generating parts of the final report has been removed, except in examples specifically intended to show how this is done.  The root elements of test suites are omitted, and indentation and comments have been added where appropriate.
 
-The goal is make the compilation phase clearer, mostly for development purposes.
+The goal is to make the compilation phase clearer, mostly for development purposes.
 
-Those examples could be the base for test cases too (as an automated test suite, written in XSpec of course).
+Those examples could be the base for test cases too developed as an automated test suite.
 
 ## Simple suite
 
@@ -363,12 +363,6 @@ section "Simple scenario").
 </xsl:variable>
 ```
 
-### Query
-
-```
-TODO: ...
-```
-
 ## Variables
 
 This is not implemented yet, but this is an example of what they
@@ -485,8 +479,7 @@ let $content as element() := <elem/>
 This shows where variables are generated regarding their scope.
 It is worth noting the first definition of this was to generate
 variables several times if needed, e.g. if they were in scope in
-a scenario and expectations (see the revision [r78](https://code.google.com/p/xspec/source/detail?r=78) of this page
-for an example).  But this would lead to several evaluations of
+a scenario and expectations. But this would lead to several evaluations of
 the same thing (which could lead to being less efficient, and to
 subtle bugs in case of side-effects). So instead, variables are
 evaluated once, then passed as parameters (to templates in XSLT
