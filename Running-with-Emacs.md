@@ -1,5 +1,3 @@
-## Running with Emacs
-
 TO REVIEW - taken from README file at editors/emacs
 
 ### nXML-mode and XSpec

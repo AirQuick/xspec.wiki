@@ -1,5 +1,3 @@
-## What is XSpec?
-
 XSpec is a unit test and [Behaviour Driven Development](http://en.wikipedia.org/wiki/Behavior_Driven_Development) (BDD) framework for XSLT and XQuery.  It is based on the Spec framework of [RSpec](http://rspec.info/), which is a BDD framework for Ruby.
 
 XSpec consists of a syntax for describing the behaviour of XSLT or XQuery code, and some code that enables to test code against those descriptions.
