@@ -13,8 +13,8 @@
 **Tools Integration**
 * [[Running with Oxygen]]
 * [[Running with Ant]]
-* [[Running with maven]]
-* [[Running with emacs]]
+* [[Running with Maven]]
+* [[Running with Emacs]]
 
 **Continuous Integration**
 * [[Integration with Jenkins]]
