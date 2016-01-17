@@ -1,4 +1,3 @@
-## Introduction
 <a href="https://maven.apache.org" target="_blank">Apache Maven</a> is a build automation tool to manage a project's build, reporting and documentation. 
 
 Maven plugins for running XSpec tests as part of a build are available from <a href="http://github.com/adamretter/xspec-maven-plugin" target="_blank">adamretter</a> and <a href="http://github.com/daisy/xspec-maven-plugin" target="_blank">daisy</a>.
