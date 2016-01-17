@@ -1,2 +1,6 @@
-https://github.com/adamretter/xspec-maven-plugin
-+ test in README file of xspec master branch
+## Introduction
+<a href="https://maven.apache.org" target="_blank">Apache Maven</a> is a build automation tool to manage a project's build, reporting and documentation. 
+
+Maven plugins for running XSpec tests as part of a build are available from <a href="http://github.com/adamretter/xspec-maven-plugin" target="_blank">adamretter</a> and <a href="http://github.com/daisy/xspec-maven-plugin" target="_blank">daisy</a>.
+
+An external project, <a href="http://code.google.com/p/jxsl/" target="_blank">jxsl</a>, provides a Maven archetype for XSpec. The goal is to provide everything needed to integrate with Continuous Integration tools for Java (like Hudson, Cruise Control, etc.) See <a href="http://www.balisage.net/Proceedings/vol7/html/Mercier01/BalisageVol7-Mercier01.html" target="_blank">Benoit Mercier's presentation at Balisage 2011</a> for more info.

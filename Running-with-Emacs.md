@@ -1,5 +1,3 @@
-TO REVIEW - taken from README file at editors/emacs
-
 ### nXML-mode and XSpec
 
 To add support for XSpec in nXML-mode such that nXML-mode will use the
