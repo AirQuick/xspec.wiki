@@ -23,4 +23,3 @@
 **Under the hood**
 * [[How XSpec works]]
 * [[Compilation]]
-* [[Links]]
