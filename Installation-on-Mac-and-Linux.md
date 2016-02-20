@@ -19,10 +19,10 @@ For this installation the Saxon JAR (e.g. `saxon9he.jar`) is assumed to be in `~
    ```bash
    export SAXON_HOME=~/xspec/
    ```
-   or alternatively set `$SAXON_CP` to the full classpath containing Saxon:
+   or alternatively set `$SAXON_CP` to the full classpath containing the Saxon jar file:
 
    ```bash
-   export SAXON_CP=/path/to/saxon/
+   export SAXON_CP=/path/to/saxon/saxon9he.jar
    ```
    You can check that the environment variable is set with:
 
