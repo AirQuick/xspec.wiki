@@ -17,8 +17,8 @@
 * [[Running with Emacs]]
 
 **Continuous Integration**
+* [[Integration with Jenkins]]
 * [[Integration with TeamCity]]
-[//]: # (* [[Integration with Jenkins]])
 
 **Under the hood**
 * [[How XSpec works]]
