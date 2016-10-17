@@ -24,7 +24,7 @@ bin/xspec.sh tutorial/escape-for-regex.xspec
 
 For Windows:
 ```dos
-bin/xspec.bat tutorial/escape-for-regex.xspec
+bin\xspec.bat tutorial\escape-for-regex.xspec
 ```
 
 The output in the shell should be similar to this:
