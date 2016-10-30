@@ -18,6 +18,7 @@
 
 **Continuous Integration**
 * [[Integration with Jenkins]]
+* [[Integration with Travis]]
 * [[Integration with TeamCity]]
 
 **Under the hood**
