@@ -19,9 +19,9 @@ The following example taken from the XSpec project illustrates how to run XSpec 
     ```shell
     for xspectest in *.xspec; 
 	    do ../bin/xspec.sh $xspectest &> result.log; 
-	    if grep -q ".*failed:\s[1-9]" result.log || grep -q "*\sError\srunning\sthe\stest\ssuite" result.log; 
-		    then echo "$xspectest failed" && exit 1; 
-		    else echo "ok $xspectest";
+	    if grep -q ".*failed:\s[1-9]" result.log || grep -q -E "\*+\sError\s(running|compiling)\sthe\stest\ssuite" result.log; 
+		    then echo "FAILED: $xspectest" && exit 1; 
+		    else echo "OK: $xspectest";
 	    fi	
     done
     ```
