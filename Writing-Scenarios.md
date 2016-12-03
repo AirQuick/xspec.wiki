@@ -89,7 +89,7 @@ will result in the call `eg:capital-case('an example string', false())`, as will
 </x:scenario>
 ```
 
-You can also the `@select` attribute on `<x:param>` PLUS context content inside to provide a specific data context to the function:
+You can also use the `@select` attribute on `<x:param>` and nest the content of the context inside to provide a specific data context to the function:
 
 ```xml
 <x:scenario label="When passing a node to function do-something-with-element">
