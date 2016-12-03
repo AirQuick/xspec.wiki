@@ -89,6 +89,24 @@ will result in the call `eg:capital-case('an example string', false())`, as will
 </x:scenario>
 ```
 
+You can also the `@select` attribute on `<x:param>` PLUS context content inside to provide a specific data context to the function:
+
+```xml
+<x:scenario label="When passing a node to function do-something-with-element">
+    <x:call function="eg:do-something-with-element">
+        <x:param name="current-node" select="/root/element/child/node()">
+            <root>
+                <element>
+                    <child>Text content</child>
+                </element>
+            </root>
+        </x:param>
+    </x:call>
+
+    <x:expect label="it should return the name of the parent node" select="'element'"/>
+</x:scenario>
+```
+
 ## Named Scenarios
 
 Named template scenarios are similar to function scenarios except that the `x:call` element takes a `template` attribute rather than a `function` attribute, and the `x:param` elements within it must have a `name` attribute that supplies the name of the parameter. These parameters can also have a `tunnel` attribute to indicate a tunnel parameter. For example:
