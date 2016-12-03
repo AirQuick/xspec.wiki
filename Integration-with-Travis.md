@@ -1,11 +1,11 @@
-[Travis](https://travis-ci.org/) is a popular Continuous Integration service for testing GitHub hosted projets. [XSpec itself is tested using Travis CI](https://travis-ci.org/cirulls/xspec).
+[Travis](https://travis-ci.org/) is a popular Continuous Integration service for testing GitHub hosted projets. [XSpec](https://travis-ci.org/cirulls/xspec) itself [is tested using Travis CI](https://github.com/xspec/xspec/blob/master/.travis.yml).
 
 The following example taken from the XSpec project illustrates how to run XSpec tests in a Travis build for a project hosted on GitHub.
 
 1. Create the following ```.travis.yml```:
     ```shell
     before_script:
-        - git clone -b master https://github.com/cirulls/xspec.git /tmp/xspec
+        - git clone -b master https://github.com/xspec/xspec.git /tmp/xspec
         - export SAXON_CP=/tmp/xspec/saxon9he.jar
     
     script:
@@ -13,7 +13,7 @@ The following example taken from the XSpec project illustrates how to run XSpec 
         - echo "execute XSpec unit tests"
         - ./run-xspec-tests.sh
     ```
-    The commands in ```before_script``` clone the XSpec project from GitHub, store it in ```tmp/xpec```and set up the path for Saxon. The commands  in ```script``` navigate into the ```test``` directory and run a shell script that executes all the XSpec test suite. Modify the test directory to the location where your XSpec tests are stored. 
+    The commands in ```before_script``` clone the XSpec project from GitHub, store it in ```tmp/xspec```and set up the path for Saxon. The commands  in ```script``` navigate into the ```test``` directory and run a shell script that executes all the XSpec test suite. Modify the test directory to the location where your XSpec tests are stored. 
 2. Create the shell script ```run-xspec-tests.sh``` that runs all the XSpec tests in the ```test``` directory (modify the relative path ```../bin/xspec.sh``` in the second line if needed): 
     
     ```shell
