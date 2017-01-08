@@ -11,7 +11,7 @@ For this installation the Saxon JAR (e.g. `saxon9he.jar`) is assumed to be in `~
 1. Clone the master branch of XSpec from GitHub:
 
    ```bash
-   git clone https://github.com/expath/xspec.git
+   git clone https://github.com/xspec/xspec.git
    ```
    For this installation both XSpec and Saxon are assumed to be in `~/xspec`.
 2. Set up the Saxon environment variables. You can either set `$SAXON_HOME` to the location of the Saxon jar file:
