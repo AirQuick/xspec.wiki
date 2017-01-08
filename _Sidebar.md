@@ -9,6 +9,7 @@
 * [[Getting Started]]
 * [[Writing Scenarios]]
 * [[Running Scenarios]]
+* [[Code Coverage]]
 
 **Tools Integration**
 * [[Running with Oxygen]]
