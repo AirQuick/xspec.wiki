@@ -4,7 +4,7 @@ XSpec requires [Java JRE](https://docs.oracle.com/goldengate/1212/gg-winux/GDRAD
 - [Saxon HE](http://sourceforge.net/projects/saxon/files/Saxon-HE) (open source)
 - [Saxon PE/EE](http://saxonica.com/download/download_page.xml) (commercial products)
 
-For this installation the Saxon JAR (e.g. `saxon9he.jar`) is assumed to be in `~/xspec`. 
+For this installation the Saxon JAR (e.g. `saxon9he.jar`) is assumed to be in `~/saxon`. 
 
 ## Mac/Linux Installation
 
@@ -13,16 +13,16 @@ For this installation the Saxon JAR (e.g. `saxon9he.jar`) is assumed to be in `~
    ```bash
    git clone https://github.com/xspec/xspec.git
    ```
-   For this installation both XSpec and Saxon are assumed to be in `~/xspec`.
+   For this installation XSpec is assumed to be cloned to `~/xspec`.
 2. Set up the Saxon environment variables. You can either set `$SAXON_HOME` to the location of the Saxon jar file:
 
    ```bash
-   export SAXON_HOME=~/xspec/
+   export SAXON_HOME=~/saxon
    ```
    or alternatively set `$SAXON_CP` to the full classpath containing the Saxon jar file:
 
    ```bash
-   export SAXON_CP=/path/to/saxon/saxon9he.jar
+   export SAXON_CP=~/saxon/saxon9he.jar
    ```
    You can check that the environment variable is set with:
 
@@ -43,12 +43,13 @@ For this installation the Saxon JAR (e.g. `saxon9he.jar`) is assumed to be in `~
    ```
    Saxon script not found, invoking JVM directly instead.
    
-   Usage: xspec [-t|-q|-c|-h] filename [coverage]
+   Usage: xspec [-t|-q|-c|-j|-h] filename [coverage]
    
      filename   the XSpec document
      -t         test an XSLT stylesheet (the default)
      -q         test an XQuery module (mutually exclusive with -t)
      -c         output test coverage report
+     -j         output JUnit report
      -h         display this help message
      coverage   deprecated, use -c instead
    ```
