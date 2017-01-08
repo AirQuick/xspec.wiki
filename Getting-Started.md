@@ -23,7 +23,7 @@ bin/xspec.sh tutorial/escape-for-regex.xspec
 ```
 
 For Windows:
-```dos
+```winbatch
 bin\xspec.bat tutorial\escape-for-regex.xspec
 ```
 
@@ -57,7 +57,7 @@ Done.
 
 Open the HTML report at `tutorial/xspec/escape-for-regex-result.html` with your favourite web browser to see the test results. The HTML report should look like this:
 
-![XSpec HTML Report](https://github.com/expath/xspec/wiki/images/xsltreport.png "XSpec HTML Report")
+![XSpec HTML Report](images/xsltreport.png "XSpec HTML Report")
 
 As you can see, one of the tests has failed. Note that you invoke the XSpec script against the *test*, not the stylesheet.  The XSLT stylesheet filename to test is specified at the beginning of the [XSpec test](https://github.com/expath/xspec/blob/master/tutorial/escape-for-regex.xspec) on the `stylesheet` attribute.
 
@@ -193,7 +193,7 @@ One of the tests failed, so let's fix it. When a test fails in XSpec, the report
 
 Save the XSLT stylesheet and re-run the XSpec test.  All tests should be green:
 
-![XSpec HTML Report](https://github.com/expath/xspec/wiki/images/xsltreport-pass.png "XSpec HTML Report")
+![XSpec HTML Report](images/xsltreport-pass.png "XSpec HTML Report")
 
 ## Tips
 
@@ -207,7 +207,7 @@ There are many ways to integrate XSpec into your workflow.  Here are a few tips:
     
     In Windows:
     
-    ```
+    ```winbatch
     SET PATH=%PATH%;C:\xspec\bin
     ```
 
@@ -219,10 +219,9 @@ There are many ways to integrate XSpec into your workflow.  Here are a few tips:
 
     In Windows:
 
-    ```
+    ```winbatch
     SET TEST_DIR=%TEMP%\xspec
     ```
 
     This works well when you don't want to clutter up your project folders with XSpec results.
-  * XSpec is integrated in the [Oxygen XML editor](https://www.oxygenxml.com/doc/versions/17.1/ug-editor/index.html#topics/xslt-unit-test-xspec.html).
-
+  * XSpec is integrated in the [Oxygen XML editor](https://www.oxygenxml.com/doc/ug-editor/topics/xslt-unit-test-xspec.html).
