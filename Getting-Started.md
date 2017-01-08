@@ -1,6 +1,6 @@
 ## Introduction
 
-This page demonstrates how to get started with XSpec.  It runs through a tutorial that tests an XSLT stylesheet with XSpec.  The examples are in the [tutorial directory](https://github.com/expath/xspec/tree/master/tutorial).
+This page demonstrates how to get started with XSpec.  It runs through a tutorial that tests an XSLT stylesheet with XSpec.  The examples are in the [tutorial directory](https://github.com/xspec/xspec/tree/master/tutorial).
 
 ## Requirements
 
@@ -11,7 +11,7 @@ Make sure that XSpec is installed correctly by running the help message at the e
 
 ## Your First Test Suite
 
-The [tutorial directory](https://github.com/expath/xspec/tree/master/tutorial) contains an sample of XSLT stylesheet [escape-for-regex.xslt](https://github.com/expath/xspec/blob/master/tutorial/escape-for-regex.xslt) to test and its sample XSpec test suite [escape-for-regex.xspec](https://github.com/expath/xspec/blob/master/tutorial/escape-for-regex.xspec). 
+The [tutorial directory](https://github.com/xspec/xspec/tree/master/tutorial) contains an sample of XSLT stylesheet [escape-for-regex.xslt](https://github.com/xspec/xspec/blob/master/tutorial/escape-for-regex.xslt) to test and its sample XSpec test suite [escape-for-regex.xspec](https://github.com/xspec/xspec/blob/master/tutorial/escape-for-regex.xspec). 
 
 ## Running a Test Suite
 
@@ -59,7 +59,7 @@ Open the HTML report at `tutorial/xspec/escape-for-regex-result.html` with your 
 
 ![XSpec HTML Report](images/xsltreport.png "XSpec HTML Report")
 
-As you can see, one of the tests has failed. Note that you invoke the XSpec script against the *test*, not the stylesheet.  The XSLT stylesheet filename to test is specified at the beginning of the [XSpec test](https://github.com/expath/xspec/blob/master/tutorial/escape-for-regex.xspec) on the `stylesheet` attribute.
+As you can see, one of the tests has failed. Note that you invoke the XSpec script against the *test*, not the stylesheet.  The XSLT stylesheet filename to test is specified at the beginning of the [XSpec test](https://github.com/xspec/xspec/blob/master/tutorial/escape-for-regex.xspec) on the `stylesheet` attribute.
 
 ```xml
 <x:description xmlns:x="http://www.jenitennison.com/xslt/xspec"
@@ -75,7 +75,7 @@ If everything worked, there should be a new `xspec` subdirectory in `~/xspec/tut
 
 ## Dive into the XSpec tests
 
-Open the fully commented [escape-for-regex.xslt](https://github.com/expath/xspec/blob/master/tutorial/escape-for-regex.xslt) and [escape-for-regex.xspec](https://github.com/expath/xspec/blob/master/tutorial/escape-for-regex.xspec) in your favourite XML editor to follow the rest of the tutorial.  
+Open the fully commented [escape-for-regex.xslt](https://github.com/xspec/xspec/blob/master/tutorial/escape-for-regex.xslt) and [escape-for-regex.xspec](https://github.com/xspec/xspec/blob/master/tutorial/escape-for-regex.xspec) in your favourite XML editor to follow the rest of the tutorial.  
 
 The XSLT stylesheet contains a single function and two templates:
 
