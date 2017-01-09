@@ -18,7 +18,7 @@ bin/xspec.sh my-tests.xspec
 
 For Windows:
 
-```dos
+```winbatch
 bin\xspec.bat my-tests.xspec
 ```
 
