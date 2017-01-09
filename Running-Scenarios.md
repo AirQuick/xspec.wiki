@@ -8,7 +8,7 @@ Two scripts are provided that will perform this pipeline for you:
 - [xspec.bat](https://github.com/xspec/xspec/blob/master/bin/xspec.bat) a Windows batch script
 - [xspec.sh](https://github.com/xspec/xspec/blob/master/bin/xspec.sh) a bash script for Mac and Linux
 
-Note that you will have to set up the environment variables to match the location of Saxon on your system. Make sure that you follow the installation instructions for [Mac/Linux](Installation-on-Mac-and-Linux.md) or [Windows](Installation-on-Windows.md) before running the script. To run the batch/shell scripts, run the following command from the `xspec` root directory.
+Note that you will have to set up the environment variables to match the location of Saxon on your system. Make sure that you follow the installation instructions for [Mac/Linux](Installation-on-Mac-and-Linux) or [Windows](Installation-on-Windows) before running the script. To run the batch/shell scripts, run the following command from the `xspec` root directory.
 
 For Mac/Linux:
 
