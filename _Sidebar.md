@@ -16,6 +16,7 @@
 * [[Running with Ant]]
 * [[Running with Maven]]
 * [[Running with Emacs]]
+* [[Running with XProc]]
 
 **Continuous Integration**
 * [[Integration with Jenkins]]
