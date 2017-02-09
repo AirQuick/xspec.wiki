@@ -12,7 +12,7 @@ In order to run XSpec tests with XProc an XProc implementation needs to be insta
     ```
     java -version
     ``` 
-3. Make sure XSPec is available in a local path (e.g. ```/tmp/xspec``` for Linux or ```C:\xspec``` for Windows).
+3. Make sure XSPec is available in a local path (e.g. ```/tmp/xspec``` for Linux/MacOS or ```C:\xspec``` for Windows).
 4. Run an XSpec test as follows:
 
     For Linux/MacOS:
