@@ -19,17 +19,17 @@ In order to run XSpec tests with XProc an XProc implementation needs to be insta
     ```bash
     java -cp /tmp/xmlcalabash/xmlcalabash-1.1.15-97.jar com.xmlcalabash.drivers.Main \
          -i source=/tmp/xspec/test/xspec-55.xspec \
-         xspec-home=file:///tmp/xspec/ 
-         -o result=/tmp/xspec/test/xspec/xspec-55-report.html 
+         xspec-home=file:///tmp/xspec/ \
+         -o result=/tmp/xspec/test/xspec/xspec-55-report.html \
          /tmp/xspec/src/harnesses/saxon/saxon-xslt-harness.xproc
     ```
 
     For Windows:
     ```winbatch
-    java -cp C:\xmlcalabash\xmlcalabash-1.1.15-97.jar com.xmlcalabash.drivers.Main 
-          -i source=C:\xspec\test\xspec-72.xspec 
-          xspec-home=file://C:\xspec\ 
-          -o result=C:\xspec\test\xspec\xspec-72-report.html 
+    java -cp C:\xmlcalabash\xmlcalabash-1.1.15-97.jar com.xmlcalabash.drivers.Main ^
+          -i source=C:\xspec\test\xspec-72.xspec ^
+          xspec-home=file://C:\xspec\ ^
+          -o result=C:\xspec\test\xspec\xspec-72-report.html ^
           C:\tmp\xspec\src\harnesses\saxon\saxon-xslt-harness.xproc
     ```
 
