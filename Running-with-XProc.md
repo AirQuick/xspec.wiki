@@ -64,3 +64,4 @@ In order to run XSpec tests with XProc an XProc implementation needs to be insta
     INFO : src/harnesses/saxon/saxon-xslt-harness.xproc:41:44:      FAILED
     INFO : src/harnesses/saxon/saxon-xslt-harness.xproc:58:33:passed: 5 / pending: 0 / failed: 1 / total: 6
     ```
+   And the HTML report file is created in the location specified by `-o result=`.
