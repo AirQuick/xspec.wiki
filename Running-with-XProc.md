@@ -18,19 +18,19 @@ In order to run XSpec tests with XProc an XProc implementation needs to be insta
     For Linux/MacOS:
     ```bash
     java -cp /tmp/xmlcalabash/xmlcalabash-1.1.15-97.jar com.xmlcalabash.drivers.Main \
-         -i source=/tmp/xspec/test/xspec-55.xspec \
+         -i source=/tmp/xspec/tutorial/escape-for-regex.xspec \
          xspec-home=file:///tmp/xspec/ \
-         -o result=/tmp/xspec/test/xspec/xspec-55-report.html \
+         -o result=/tmp/xspec/tutorial/escape-for-regex-result.html \
          /tmp/xspec/src/harnesses/saxon/saxon-xslt-harness.xproc
     ```
 
     For Windows:
     ```winbatch
     java -cp C:\xmlcalabash\xmlcalabash-1.1.15-97.jar com.xmlcalabash.drivers.Main ^
-          -i source=C:\xspec\test\xspec-72.xspec ^
+          -i source=C:/xspec/tutorial/escape-for-regex.xspec ^
           xspec-home=file:///C:/xspec/ ^
-          -o result=C:\xspec\test\xspec\xspec-72-report.html ^
-          C:\tmp\xspec\src\harnesses\saxon\saxon-xslt-harness.xproc
+          -o result=C:/xspec/tutorial/escape-for-regex-result.html ^
+          C:\xspec\src\harnesses\saxon\saxon-xslt-harness.xproc
     ```
 
     where:
@@ -49,7 +49,17 @@ In order to run XSpec tests with XProc an XProc implementation needs to be insta
 
     ```
     INFO : file:/tmp/xspec/src/harnesses/saxon/saxon-xslt-harness.xproc:41:44:Testing with SAXON HE 9.7.0.11
-    INFO : file:/tmp/xspec/src/harnesses/saxon/saxon-xslt-harness.xproc:41:44:When processing text in UTF-8
-    INFO : file:/tmp/xspec/src/harnesses/saxon/saxon-xslt-harness.xproc:41:44:the encoding is correct
-    INFO : file:/tmp/xspec/src/harnesses/saxon/saxon-xslt-harness.xproc:58:33:passed: 1 / pending: 0 / failed: 0 / total: 1
+    INFO : file:/tmp/xspec/src/harnesses/saxon/saxon-xslt-harness.xproc:41:44:No escaping
+    INFO : file:/tmp/xspec/src/harnesses/saxon/saxon-xslt-harness.xproc:41:44:Must not be escaped at all
+    INFO : file:/tmp/xspec/src/harnesses/saxon/saxon-xslt-harness.xproc:41:44:Test simple patterns
+    INFO : file:/tmp/xspec/src/harnesses/saxon/saxon-xslt-harness.xproc:41:44:..When encountering parentheses
+    INFO : file:/tmp/xspec/src/harnesses/saxon/saxon-xslt-harness.xproc:41:44:escape them.
+    INFO : file:/tmp/xspec/src/harnesses/saxon/saxon-xslt-harness.xproc:41:44:..When encountering a whitespace character class
+    INFO : file:/tmp/xspec/src/harnesses/saxon/saxon-xslt-harness.xproc:41:44:escape the backslash
+    INFO : file:/tmp/xspec/src/harnesses/saxon/saxon-xslt-harness.xproc:41:44:result should have one more character than source
+    INFO : file:/tmp/xspec/src/harnesses/saxon/saxon-xslt-harness.xproc:41:44:When processing a list of phrases
+    INFO : file:/tmp/xspec/src/harnesses/saxon/saxon-xslt-harness.xproc:41:44:All phrase elements should remain
+    INFO : file:/tmp/xspec/src/harnesses/saxon/saxon-xslt-harness.xproc:41:44:Strings should be escaped and status attributes should be added
+    INFO : file:/tmp/xspec/src/harnesses/saxon/saxon-xslt-harness.xproc:41:44:      FAILED
+    INFO : file:/tmp/xspec/src/harnesses/saxon/saxon-xslt-harness.xproc:58:33:passed: 5 / pending: 0 / failed: 1 / total: 6
     ```
