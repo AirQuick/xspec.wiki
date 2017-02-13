@@ -28,7 +28,7 @@ In order to run XSpec tests with XProc an XProc implementation needs to be insta
     ```winbatch
     java -cp C:\xmlcalabash\xmlcalabash-1.1.15-97.jar com.xmlcalabash.drivers.Main ^
           -i source=C:\xspec\test\xspec-72.xspec ^
-          xspec-home=file://C:\xspec\ ^
+          xspec-home=file:///C:/xspec/ ^
           -o result=C:\xspec\test\xspec\xspec-72-report.html ^
           C:\tmp\xspec\src\harnesses\saxon\saxon-xslt-harness.xproc
     ```
@@ -41,7 +41,7 @@ In order to run XSpec tests with XProc an XProc implementation needs to be insta
 
     ```-o result``` is the output port where the HTML report will be stored
 
-    ```xspec-home``` is the location of the XSpec installation
+    ```xspec-home``` is the absolute URI of the XSpec installation
 
     ```saxon-xslt-harness.xproc``` is the Saxon XProc harness    
 
