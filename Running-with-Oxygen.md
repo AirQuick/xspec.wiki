@@ -2,4 +2,4 @@ XSpec is integrated with the <a href="http://www.oxygenxml.com" target="_blank">
 
 Oxygen published a <a href="https://www.youtube.com/watch?v=4O2DaFxE9qE&feature=youtu.be&t=39m47s" target="_blank">webinar on testing XSLT stylesheets with XSpec</a>.
 
-<a href="http://www.youtube.com/watch?v=4O2DaFxE9qE&feature=youtu.be&t=39m47s" target="_blank"><img src="http://img.youtube.com/vi/4O2DaFxE9qE/0.jpg" alt="Oxygen Webinar - Test your XSLT stylesheet with XSpec" width="800"/></a>
+<a href="http://oxygenxml.com/events/2017/webinar_unit_testing_xslt_with_xspec_and_oxygen.html" target="_blank"><img src="http://img.youtube.com/vi/PkpkWdXb_fk/0.jpg" alt="Oxygen Webinar - Unit testing XSLT with XSpec and oXygen" width="800"/></a>
