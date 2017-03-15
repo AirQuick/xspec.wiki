@@ -20,7 +20,7 @@ In order to run XSpec tests with XProc an XProc implementation needs to be insta
     ```bash
     java -cp /tmp/xmlcalabash/xmlcalabash-1.1.15-97.jar com.xmlcalabash.drivers.Main \
          -i source=tutorial/escape-for-regex.xspec \
-         xspec-home=file:///tmp/xspec/ \
+         -p xspec-home=file:///tmp/xspec/ \
          -o result=tutorial/escape-for-regex-result.html \
          src/harnesses/saxon/saxon-xslt-harness.xproc
     ```
@@ -29,7 +29,7 @@ In order to run XSpec tests with XProc an XProc implementation needs to be insta
     ```winbatch
     java -cp C:\xmlcalabash\xmlcalabash-1.1.15-97.jar com.xmlcalabash.drivers.Main ^
           -i source=tutorial/escape-for-regex.xspec ^
-          xspec-home=file:///C:/xspec/ ^
+          -p xspec-home=file:///C:/xspec/ ^
           -o result=tutorial/escape-for-regex-result.html ^
           src\harnesses\saxon\saxon-xslt-harness.xproc
     ```
@@ -42,26 +42,26 @@ In order to run XSpec tests with XProc an XProc implementation needs to be insta
 
     ```-o result``` is the output port where the HTML report will be stored
 
-    ```xspec-home``` is the absolute URI of the XSpec installation
+    ```-p xspec-home``` is the absolute URI of the XSpec installation
 
     ```saxon-xslt-harness.xproc``` is the Saxon XProc harness    
 
    The output result from the command line may look like this:
 
     ```
-    INFO : src/harnesses/saxon/saxon-xslt-harness.xproc:41:44:Testing with SAXON HE 9.7.0.11
-    INFO : src/harnesses/saxon/saxon-xslt-harness.xproc:41:44:No escaping
-    INFO : src/harnesses/saxon/saxon-xslt-harness.xproc:41:44:Must not be escaped at all
-    INFO : src/harnesses/saxon/saxon-xslt-harness.xproc:41:44:Test simple patterns
-    INFO : src/harnesses/saxon/saxon-xslt-harness.xproc:41:44:..When encountering parentheses
-    INFO : src/harnesses/saxon/saxon-xslt-harness.xproc:41:44:escape them.
-    INFO : src/harnesses/saxon/saxon-xslt-harness.xproc:41:44:..When encountering a whitespace character class
-    INFO : src/harnesses/saxon/saxon-xslt-harness.xproc:41:44:escape the backslash
-    INFO : src/harnesses/saxon/saxon-xslt-harness.xproc:41:44:result should have one more character than source
-    INFO : src/harnesses/saxon/saxon-xslt-harness.xproc:41:44:When processing a list of phrases
-    INFO : src/harnesses/saxon/saxon-xslt-harness.xproc:41:44:All phrase elements should remain
-    INFO : src/harnesses/saxon/saxon-xslt-harness.xproc:41:44:Strings should be escaped and status attributes should be added
-    INFO : src/harnesses/saxon/saxon-xslt-harness.xproc:41:44:      FAILED
-    INFO : src/harnesses/saxon/saxon-xslt-harness.xproc:58:33:passed: 5 / pending: 0 / failed: 1 / total: 6
+    INFO : src/harnesses/saxon/saxon-xslt-harness.xproc:41:46:Testing with SAXON HE 9.7.0.11
+    INFO : src/harnesses/saxon/saxon-xslt-harness.xproc:41:46:No escaping
+    INFO : src/harnesses/saxon/saxon-xslt-harness.xproc:41:46:Must not be escaped at all
+    INFO : src/harnesses/saxon/saxon-xslt-harness.xproc:41:46:Test simple patterns
+    INFO : src/harnesses/saxon/saxon-xslt-harness.xproc:41:46:..When encountering parentheses
+    INFO : src/harnesses/saxon/saxon-xslt-harness.xproc:41:46:escape them.
+    INFO : src/harnesses/saxon/saxon-xslt-harness.xproc:41:46:..When encountering a whitespace character class
+    INFO : src/harnesses/saxon/saxon-xslt-harness.xproc:41:46:escape the backslash
+    INFO : src/harnesses/saxon/saxon-xslt-harness.xproc:41:46:result should have one more character than source
+    INFO : src/harnesses/saxon/saxon-xslt-harness.xproc:41:46:When processing a list of phrases
+    INFO : src/harnesses/saxon/saxon-xslt-harness.xproc:41:46:All phrase elements should remain
+    INFO : src/harnesses/saxon/saxon-xslt-harness.xproc:41:46:Strings should be escaped and status attributes should be added
+    INFO : src/harnesses/saxon/saxon-xslt-harness.xproc:41:46: FAILED
+    INFO : src/harnesses/harness-lib.xpl:267:45:passed: 5 / pending: 0 / failed: 1 / total: 6 
     ```
    And the HTML report file is created in the location specified by `-o result=`.
