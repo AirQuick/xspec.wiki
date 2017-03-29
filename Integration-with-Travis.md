@@ -36,7 +36,7 @@ The following example taken from the XSpec project illustrates how to run XSpec 
     done
     ```
        
-    This shell script outputs the name of the successful XSpec test executed. If an XSpec fails, the script stops and provides the name of failing test with the error message stored in ```result.log```
+    This shell script outputs the name of the successful XSpec test executed. If an XSpec fails, the script stops, provides the name of failing test and output the error message stored in log file ```result.log```
 3. Push to your GitHub repository the following files:
     
     - ```.travis.yml```: this must be pushed to the root of the GitHub repository you want to test. You can have different ```.travis.yml``` for different branches. 
