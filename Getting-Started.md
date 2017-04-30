@@ -71,7 +71,7 @@ If everything worked, there should be a new `xspec` subdirectory in `~/xspec/tut
 
   * **`escape-for-regex.xsl`**: the XSpec test in XSLT form.
   * **`escape-for-regex-result.xml`**: the test results in XML format.
-  * **`escape-for-regex.html`**: the human-readable HTML test report.  Most of the time, this is the only file out of these three that you'll care about.
+  * **`escape-for-regex-result.html`**: the human-readable HTML test report.  Most of the time, this is the only file out of these three that you'll care about.
 
 ## Dive into the XSpec tests
 
