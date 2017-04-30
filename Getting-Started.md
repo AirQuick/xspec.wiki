@@ -224,4 +224,4 @@ There are many ways to integrate XSpec into your workflow.  Here are a few tips:
     ```
 
     This works well when you don't want to clutter up your project folders with XSpec results.
-  * XSpec is integrated in the [Oxygen XML editor](https://www.oxygenxml.com/doc/ug-editor/topics/xslt-unit-test-xspec.html).
+  * XSpec is integrated in the [Oxygen XML editor](Running-with-Oxygen).
