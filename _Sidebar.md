@@ -11,6 +11,10 @@
 * [[Running Scenarios]]
 * [[Code Coverage]]
 
+**Schematron**
+* [[Getting Started with XSpec and Schematron]]
+* [[Writing Scenarios for Schematron]]
+
 **Tools Integration**
 * [[Running with Oxygen]]
 * [[Running with Ant]]
