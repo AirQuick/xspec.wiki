@@ -155,7 +155,7 @@ The two following ```x:expect-assert``` work in the opposite way and make sure t
 
 For more details about Schematron support in XSpec check the following resources:
 
-- Vincent Lizzi gave a [presentation on Schematron support in XSpec](https://github.com/xspec/xspec/files/961629/Schematron.XSpec.pptx) in an open session at [JATS-Con 2017](https://jats.nlm.nih.gov/jats-con/2017/schedule2017.html)
+- Vincent Lizzi gave a [presentation on Schematron support in XSpec](https://github.com/xspec/xspec/files/961629/Schematron.XSpec.pptx) in an open session at [JATS-Con 2017](https://jats.nlm.nih.gov/jats-con/2017/schedule2017.html). Watch [his presentation](https://videocast.nih.gov/Summary.asp?File=23267&bhcp=1&start=10350) to know more about Schematron support in XSpec.
 - [Writing Scenarios for Schematron](Writing-Scenarios-for-Schematron)
 - [Other Tutorial Examples](https://github.com/xspec/xspec/tree/master/tutorial/schematron)
 
