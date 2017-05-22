@@ -11,7 +11,7 @@ Make sure that XSpec is installed correctly by running the help message at the e
 
 ## Your First Test Suite for Schematron
 
-The [tutorial directory](https://github.com/xspec/xspec/tree/master/tutorial/schematron) contains an sample of Schematron rules [demo-01.sch](https://github.com/xspec/xspec/blob/master/tutorial/schematron/demo-01.sch), an XML file [demo-01.xml](https://github.com/xspec/xspec/blob/master/tutorial/schematron/demo-01.xml) to apply the Schematron rules to, and an XSpec test [demo-01.xspec](https://github.com/xspec/xspec/blob/master/tutorial/schematron/demo-01.xspec) to test the Schematron rules. 
+The [tutorial directory](https://github.com/xspec/xspec/tree/master/tutorial/schematron) contains a sample Schematron schema [demo-01.sch](https://github.com/xspec/xspec/blob/master/tutorial/schematron/demo-01.sch), an XML file [demo-01.xml](https://github.com/xspec/xspec/blob/master/tutorial/schematron/demo-01.xml) to apply the Schematron to, and an XSpec test [demo-01.xspec](https://github.com/xspec/xspec/blob/master/tutorial/schematron/demo-01.xspec) to test the Schematron. 
 
 ## Running the Test Suite for Schematron
 
@@ -147,9 +147,12 @@ The XSpec file contains one top-level scenario with two nested scenarios testing
 
 The first scenario labelled as ```article should have a title``` contains an ```x:expect-not-assert``` making sure that an assert is not thrown when the Schematron rule with ```id="a001"``` is applied to the XML file (i.e. the ```article``` element should have a ```title``` element).
 
-The second scenario labelled as ```section should have a title``` contains one ```x:expect-not-assert``` and two ```x:expect-assert```. The ```x:expect-not-assert``` applies the rule with ```id="a002"``` to the node in the XML file located with the XPath expression ```/article[1]/section[1]``` and makes sure that an assert is not thrown (i.e. the ```section``` element should have a ```title``` element at that location). 
+The second scenario labelled as ```section should have a title``` contains one ```x:expect-not-assert``` and two ```x:expect-assert```. This scenario tests the assert with ```id="a002"``` more than once to show that the assert is thrown when XML is invalid according to the rule, and is not thrown when XML is valid according to the rule.
 
-The two following ```x:expect-assert``` work in the opposite way and make sure that an assert is thrown at the given locations specified by the XPath expressions (i.e. the ```section``` element should NOT have a ```title``` element at those locations).  
+The ```x:expect-not-assert``` makes sure that the assert with ```id="a002"``` is not thrown at the node in the XML file located with the XPath expression ```/article[1]/section[1]``` (i.e. the ```section``` element has a ```title``` element at that location so this assert should not be thrown here). 
+
+The two following ```x:expect-assert``` work in the opposite way and make sure that an assert is thrown at the given locations specified by the XPath expressions (i.e. these ```section``` elements do not have a ```title``` element so the assert should be thrown at these locations). 
+
 
 ## Going Further
 
