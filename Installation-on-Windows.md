@@ -43,11 +43,12 @@ For this installation the Saxon JAR (e.g. `saxon9he.jar`) is assumed to be in `C
    ```
    Saxon script not found, invoking JVM directly instead.
    
-   Usage: xspec [-t|-q|-c|-j|-h] filename [coverage]
+   Usage: xspec [-t|-q|-s|-c|-j|-h] filename [coverage]
    
      filename   the XSpec document
      -t         test an XSLT stylesheet (the default)
-     -q         test an XQuery module (mutually exclusive with -t)
+     -q         test an XQuery module (mutually exclusive with -t and -s)
+     -s         test a Schematron schema (mutually exclusive with -t and -q)
      -c         output test coverage report
      -j         output JUnit report
      -h         display this help message
