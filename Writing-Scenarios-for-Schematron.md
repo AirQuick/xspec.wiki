@@ -1,5 +1,3 @@
-## Writing Scenarios for Schematron
-
 ## Requirements
 
 Make sure that XSpec is installed correctly by running the help message at the end of the installation process:
@@ -56,7 +54,7 @@ Parameters that are specified in the `x:param` elements are passed into the Sche
 <x:param name="phase">thephase</x:param>
 ```
 
-Tests are defined using `x:scenario` elements. Each scenario should have a label that describes it. Scenarios can be nested, shared, [focused, or pending](https://github.com/xspec/xspec/wiki/Writing-Scenarios#focusing-your-efforts).
+Tests are defined using `x:scenario` elements. Each scenario should have a label that describes it. Scenarios can be [nested](https://github.com/xspec/xspec/wiki/Writing-Scenarios#nesting-scenarios), shared, [focused, or pending](https://github.com/xspec/xspec/wiki/Writing-Scenarios#focusing-your-efforts).
 
 ```xml
 <x:scenario label="description">
@@ -98,7 +96,9 @@ For example, say you expect an `assert` with `id` a0001 to be thrown at XPath lo
 
 Although not required, it is helpful if the `assert` and `report` elements in the Schematron being tested have an `id` attribute. Test scenarios can be more specific by using the `id` attribute to match expectations to `assert` and `report` elements in the Schematron. The file [quickfix.sch](https://github.com/xspec/xspec/blob/master/tutorial/schematron/quickfix.sch) included with the demos is a Schematron Quick Fix that can be used in oXygen to quickly add the `id` attribute to assert and report elements.
 
-It is possible to import scenarios from a separate file. This allows more flexibility for organizing your test cases. To import scenarios from another file use the `x:import` element and specify the XSpec file to import using the `href` attribute:
+It is good practice to test each Schematron `assert` and `report` at least twice: once using XML that is valid according to the rule and once using XML that should cause the `assert` or `report` to be thrown (XML that is invalid according to the rule). Use `x:expect-not-assert` and `x:expect-not-report` to verify that a Schematron passes validation on XML that is valid according to the `assert` or `report`. Use `x:expect-assert` and `x:expect-report` to verify that a Schematron identifies XML that causes the `assert` or `report` to be thrown (XML that is invalid according to the rule). 
+
+Scenarios can be imported from a separate file. This allows more flexibility for organizing your test cases. To import scenarios from another file use the `x:import` element and specify the XSpec file to import using the `href` attribute:
 
 ```xml
 <x:import href="filename.xspec"/>
@@ -106,4 +106,4 @@ It is possible to import scenarios from a separate file. This allows more flexib
 
 Anything that can be done in XSpec can be done in a XSpec test for Schematron. It is possible to test XSLT function definitions (`xsl:function`) that are embedded in a Schematron. A test scenario can also check the SVRL output of Schematron for specific things.
 
-When the test file is executed by XSpec, each scenario will be evaluated by using the Schematron to validate the context XML and then checking the validation result to find out if the result matches the assertions. 
+When the test file is executed by XSpec, each scenario will be evaluated by using the Schematron to validate the context XML and then checking the validation result to find out if the result matches the expectations. 
