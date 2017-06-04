@@ -11,6 +11,9 @@
 * [[Running Scenarios]]
 * [[Code Coverage]]
 
+**XQuery**
+* [[Getting Started with XSpec and XQuery]]
+
 **Schematron**
 * [[Getting Started with XSpec and Schematron]]
 * [[Writing Scenarios for Schematron]]
@@ -21,6 +24,7 @@
 * [[Running with Maven]]
 * [[Running with Emacs]]
 * [[Running with XProc]]
+* [[Running with BaseX]]
 
 **Continuous Integration**
 * [[Integration with Jenkins]]
