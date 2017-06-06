@@ -1,3 +1,3 @@
-**XSpec is a unit test and Behaviour Driven Development (BDD) framework for XSLT and XQuery.**
+**XSpec is a unit test and behaviour-driven development (BDD) framework for XSLT, XQuery, and Schematron.**
 
 Welcome to the XSpec wiki. Please choose your topic from the sidebar on the right.
