@@ -3,26 +3,26 @@
 [BaseX](http://basex.org/) is an open source XML database engine and XPath/XQuery 3.1 processor. BaseX can be run as [standalone](http://docs.basex.org/wiki/Standalone_Mode), [web application](http://docs.basex.org/wiki/Web_Application), [database server](http://docs.basex.org/wiki/Database_Server), [GUI application](http://docs.basex.org/wiki/Graphical_User_Interface), etc. 
 
 ## Dependencies
-In order to run XSpec tests with BaseX an XProc implementation needs to be installed first. [XML Calabash](http://xmlcalabash.com/) is used here as an example, follow [these instructions](https://github.com/xspec/xspec/wiki/Running-with-XProc) to set up XML Calabash and store the XML Calabash jar file in a local directory (e.g. `/tmp/xmlcalabash` for Linux/MacOS or `C:\xmlcalabash` for Windows). 
+In order to run XSpec tests with BaseX an XProc implementation needs to be installed first. [XML Calabash](http://xmlcalabash.com/) is used here as an example, follow [these instructions](https://github.com/xspec/xspec/wiki/Running-with-XProc) to set up XML Calabash and store the XML Calabash jar file in a local directory (e.g. `~/xml/xmlcalabash` for Linux/MacOS or `C:\xmlcalabash` for Windows). 
 
 ## Run an XSpec test for XQuery with BaseX standalone
 
-1. Download the [.jar file of BaseX](http://files.basex.org/maven/org/basex/basex/8.6.4/basex-8.6.4.jar) (BaseX 8.6.4 is used here) and store it in a local directory (e.g. ```/tmp/basex``` for Linux/MacOS or ```C:\basex``` for Windows).  
+1. Download the [.jar file of BaseX](http://files.basex.org/maven/org/basex/basex/8.6.4/basex-8.6.4.jar) (BaseX 8.6.4 is used here) and store it in a local directory (e.g. ```~/xml/basex``` for Linux/MacOS or ```C:\basex``` for Windows).  
 2. Make sure Java 1.7 or better is installed, e.g.:
 
     ```
     java -version
     ``` 
-3. Make sure XSpec is available in a local path (e.g. ```/tmp/xspec``` for Linux/MacOS or ```C:\xspec``` for Windows).
+3. Make sure XSpec is available in a local path (e.g. ```~/xml/xspec``` for Linux/MacOS or ```C:\xspec``` for Windows).
 4. Navigate to your XSpec directory.
 5. Run an XSpec test for XQuery as follows:
 
     For Linux/MacOS:
     ```bash
-	java -cp /tmp/xmlcalabash/xmlcalabash-1.1.16-97.jar com.xmlcalabash.drivers.Main \
+	java -cp ~/xml/xmlcalabash/xmlcalabash-1.1.16-97.jar com.xmlcalabash.drivers.Main \
      	-i source=tutorial/xquery-tutorial.xspec \
-     	-p xspec-home=file:///tmp/xspec/ \
-     	-p basex-jar=/tmp/basex/basex-8.6.4.jar \
+     	-p xspec-home=file:///home/myself/xml/xspec/ \
+     	-p basex-jar=/home/myself/xml/basex/basex-8.6.4.jar \
      	-o result=tutorial/xquery-tutorial-result.html \
      	src/harnesses/basex/basex-standalone-xquery-harness.xproc
     ```
