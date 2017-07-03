@@ -34,3 +34,4 @@
 **Under the hood**
 * [[How XSpec works]]
 * [[Compilation]]
+* [[Environment Variables]]
