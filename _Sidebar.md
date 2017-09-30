@@ -30,6 +30,7 @@
 * [[Integration with Jenkins]]
 * [[Integration with Travis]]
 * [[Integration with TeamCity]]
+* [[Integration with Bitbucket Pipelines]]
 
 **Under the hood**
 * [[How XSpec works]]
