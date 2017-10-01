@@ -51,3 +51,6 @@ The following example illustrates how to run XSpec tests in a Pipelines build fo
     - `run-xspec-tests.sh`: ideally this should be pushed to the same directory where your XSpec tests are located.
     - your XSpec tests
 
+Here is an output of a successful build with XSpec tests on Pipelines:
+
+![Integration with Bitbucket Pipelines](images/integration-with-bitbucket-pipelines.png "Integration with Bitbucket Pipelines")
