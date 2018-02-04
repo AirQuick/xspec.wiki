@@ -1,12 +1,19 @@
+## Contents
+
+- [Introduction](#introduction)
+- [Running XSpec tests from your Ant build file](#running-xspec-tests-from-your-ant-build-file)
+- [Running XSpec's Ant build file from the command line](#running-xspecs-ant-build-file-from-the-command-line)
+- [Useful Properties](#useful-properties)
+
 ## Introduction
 
-[Apache Ant](http://ant.apache.org/) is a Java library and command-line tool usually used to compile and build software applications - particularly Java applications. However, Ant can be used to pilot any type of process which can be described in terms of targets and tasks". Ant's syntax is based on XML and an Ant build file is itself a well-formed XML file. 
+[Apache Ant](http://ant.apache.org/) is a Java library and command line tool typically used to compile and build software applications - particularly Java applications. However, Ant can be used to pilot any type of process which can be described in terms of targets and tasks. Ant's syntax is based on XML and an Ant build file is itself a well-formed XML file. 
 
 You can incorporate running XSpec tests into your own Ant build process or you can use Ant to run the XSpec tests from the command line similarly to how you run one of the provided scripts.
 
-XSpec **requires Ant 1.8 or later**.
+XSpec **requires Ant 1.9.1 or later**.
 
-## XSpec from your Ant build file
+## Running XSpec tests from your Ant build file
 
 There are two ways to run XSpec from within your Ant build file:
 
@@ -23,10 +30,10 @@ The simplest way is to just import XSpec's file:
 <import file="../../xspec/build.xml" />
 ```
 
-When you need to override (by predefining) the properties used in XSpec's `build.xml` (e.g., when your Saxon jar file has a different location from the default) you can either:
+When you need to override (by predefining) the properties used in XSpec's `build.xml` (e.g. when your Saxon jar file has a different location from the default) you can either:
 
 - Define the properties individually in your own build file; or
-- Define a xspec.properties property that refers to a property file that will be used by XSpec's `build.xml`.
+- Define a `xspec.properties` property that refers to a property file that will be used by XSpec's `build.xml`.
 
 ```xml
 <property name="xspec.properties" location="../../system.properties" /> 
@@ -64,27 +71,81 @@ The more verbose way, which you will probably never need to do, is to call the `
 </target>
 ```
 
-## Ant on the command line
+## Running XSpec's Ant build file from the command line
 
-You can run a single XSpec test file using Ant on the command line from the installed XSpec directory:
+You can run a single XSpec test file using Ant on the command line from the installed XSpec directory. All you need to do is to pass the XSpec test filename and the location of the Saxon processor. 
 
+For example, to run the XSpec test for the XSLT file available in the tutorial directory, go to the directory where `build.xml` is located and run:
+
+**Linux/MacOS**
 ```shell
-ant -Dxspec.xml=filename
+ant -Dxspec.xml=tutorial/escape-for-regex.xspec -lib /path/to/saxon.jar
 ```
 
-You'll need to specify the filename of the XSpec test file each time.
-
-When you need to set other properties, e.g., when your Saxon jar isn't in the expected place, you can set them on the command line, too:
-
-```shell
-ant -Dxspec.xml=filename -Dsaxon.jar=/path/to/your/saxon.jar
+**Windows**
+```winbatch
+ant -Dxspec.xml=tutorial\escape-for-regex.xspec -lib C:\path\to\saxon.jar
 ```
 
-Since your Saxon jar doesn't move around nearly as often as you use XSpec, you can instead specify such more stable properties in a `xspec.properties` file in the installed XSpec directory.
+where the property option `-Dxspec.xml` is the location of the XSpec file and the option `-lib` is set to the Saxon jar file. 
+
+Note that this specific build fails because one test doesn't pass. If you want to complete the build even though there are failing tests, add the property option `Dxspec.fail=false`:
+
+**Linux/MacOS**
+```shell
+ant -Dxspec.xml=tutorial/escape-for-regex.xspec -lib /path/to/saxon.jar -Dxspec.fail=false
+```
+
+**Windows**
+```winbatch
+ant -Dxspec.xml=tutorial\escape-for-regex.xspec -lib C:\path\to\saxon.jar -Dxspec.fail=false
+```
+
+This time the build completes successfully and the XSpec report shows the successful and failing tests. 
+
+If you need to pass an XML catalog file, use the property option `-Dcatalog` with the location of the catalog file and add the path to the xml-resolver jar file:
+
+**Linux/MacOS**
+```shell
+ant -Dxspec.xml=tutorial/escape-for-regex.xspec \
+    -lib /path/to/saxon.jar \
+    -lib /path/to/xml-resolver.jar \
+    -Dcatalog=/path/to/catalog.xml
+```
+
+**Windows**
+```winbatch
+ant -Dxspec.xml=tutorial\escape-for-regex.xspec ^
+    -lib C:\path\to\saxon.jar ^
+    -lib C:\path\to\xml-resolver.jar ^
+    -Dcatalog=C:\path\to\catalog.xml
+```
+
+### Schematron options for the Ant build file
+
+The Ant build file can also be used to run [XSpec tests for Schematron](Getting-Started-with-XSpec-and-Schematron). For example, to run the XSpec test for the Schematron file available in the tutorial directory, go to the directory where `build.xml` is located and run:
+
+**Linux/MacOS**
+```shell
+ant -Dxspec.xml=tutorial/schematron/demo-02-PhaseA.xspec \
+    -lib /path/to/saxon.jar \
+    -Dtest.type=s
+```
+
+**Windows**
+```winbatch
+ant -Dxspec.xml=tutorial\escape-for-regex.xspec ^
+    -lib C:\path\to\saxon.jar ^
+    -Dtest.type=s
+```
+
+The only difference with the XSLT version is the `test.type` option set to `s` which allows to run a test for a Schematron file. 
+
+As in the examples given for the XSpec tests for XSLT, add the option `-Dxspec.fail=false` to complete the build even with failing tests and the option `-Dcatalog` and the path to the XML resolver to pass an XML catalog file. For other options, see the list of [useful properties](#useful-properties).
 
 ## Useful Properties
 
-The XSpec `build.xml` file contains reasonable default values for the properties that it uses -- except `xspec.xml` since that's the file with the XSpec tests.
+The XSpec `build.xml` file contains reasonable default values for the properties that it uses - except `xspec.xml` since that's the file with the XSpec tests.
 
 You can override the defaults by predefining the property:
 
@@ -92,12 +153,17 @@ You can override the defaults by predefining the property:
 - In a build file that imports XSpec's `build.xml`
 - In a `xspec.properties` file in the XSpec installation directory (the name of the file can be overloaded with the property `xspec.properties`)
 
-The useful properties are: 
+The useful properties are listed below and are passed to the Ant build script as option using the syntax `-Dproperty-value` unless otherwise specified. 
 
 | Name | Description |
 |:-----|:------------|
-| `xspec.xml` | Name of XSpec test file.  Required. |
-| `saxon.home` | Directory containing a `saxon.jar` file.  If your Saxon jar file isn't named `saxon.jar`, then you'll instead need to set `saxon.jar` to the full path to your Saxon JAR file. |
-| `saxon.jar` | Full filename of Saxon JAR file.  Defaults to `${saxon.home}/saxon.jar`. |
-| `xspec.properties` | Location of Ant properties file for use by XSpec.  Specify on the command line or in the calling build file since it's too late if you set this within the `xspec.properties` file. |
-| `xspec.dir` | Where to write the XSpec intermediate and result files. Defaults to a `xspec` directory created as a subdirectory of the directory containing the XSpec test file (i.e., as a subdirectory of the directory containing `xspec.xml`). |
+| `xspec.xml` | Name of XSpec test file.  **Required**. |
+| `test.typ` | Value `t` if XSpec describes an XSLT file, `s` if XSpec describes a Schematron file. **Optional**: the default value is `t`. |
+| `xspec.project.dir ` | Folder in which XSpec is installed. **Optional**: the default value is the directory containing this build file. |
+| `xspec.phase` | Schematron phase. Used only for testing Schematron. Can be `#ALL`. **Optional**: the default value is taken from the `phase` parameter in the XSpec file. |
+| `lib` | Additional jar libraries (e.g. for Saxon, XML resolver, etc.) or directory where they are located. This option is set as `-lib`. **Required**: path to Saxon jar is required, path to [xml-resolver](https://mvnrepository.com/artifact/xml-resolver/xml-resolver/1.2) jar is required when running XSpec tests with [XML catalogs](https://www.oasis-open.org/committees/download.php/14809/xml-catalogs.html). |
+| `clean.output.dir` | Value `true` to delete temporary files, value `false` to keep them. **Optional**: the default value is `false`. |
+| `xspec.fail` | Value `true` makes the build fail when one or more tests failed. **Optional**: the default value is `true`. |
+| `xspec.properties` | Location of Ant properties file for use by XSpec.  Specify on the command line or in the calling build file since it's too late if you set this within the `xspec.properties` file. **Optional**: the default value is `xspec.properties` within the root directory (i.e. where `build.xml` is located). |
+| `xspec.dir` | Where to write the XSpec intermediate and result files. **Optional**: it defaults to a `xspec` directory created as a subdirectory of the directory containing the XSpec test file (i.e. as a subdirectory of the directory containing `xspec.xml`). |
+
