@@ -134,7 +134,7 @@ ant -Dxspec.xml=tutorial/schematron/demo-02-PhaseA.xspec \
 
 **Windows**
 ```winbatch
-ant -Dxspec.xml=tutorial\escape-for-regex.xspec ^
+ant -Dxspec.xml=tutorial\schematron\demo-02-PhaseA.xspec ^
     -lib C:\path\to\saxon.jar ^
     -Dtest.type=s
 ```
