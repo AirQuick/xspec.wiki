@@ -4,6 +4,7 @@
 - [Running XSpec tests from your Ant build file](#running-xspec-tests-from-your-ant-build-file)
 - [Running XSpec's Ant build file from the command line](#running-xspecs-ant-build-file-from-the-command-line)
 - [Useful Properties](#useful-properties)
+- [Additional jar libraries](#additional-jar-libraries)
 
 ## Introduction
 
@@ -161,9 +162,16 @@ The useful properties are listed below and are passed to the Ant build script as
 | `test.type` | Value `t` if XSpec describes an XSLT file, `s` if XSpec describes a Schematron file. **Optional**: the default value is `t`. |
 | `xspec.project.dir ` | Folder in which XSpec is installed. **Optional**: the default value is the directory containing this build file. |
 | `xspec.phase` | Schematron phase. Used only for testing Schematron. Can be `#ALL`. **Optional**: the default value is taken from the `phase` parameter in the XSpec file. |
-| `lib` | Additional jar libraries (e.g. for Saxon, XML resolver, etc.) or directory where they are located. This option is set as `-lib`. **Required**: path to Saxon jar is required, path to [xml-resolver](https://mvnrepository.com/artifact/xml-resolver/xml-resolver/1.2) jar is required when running XSpec tests with [XML catalogs](https://www.oasis-open.org/committees/download.php/14809/xml-catalogs.html). |
 | `clean.output.dir` | Value `true` to delete temporary files, value `false` to keep them. **Optional**: the default value is `false`. |
 | `xspec.fail` | Value `true` makes the build fail when one or more tests failed. **Optional**: the default value is `true`. |
 | `xspec.properties` | Location of Ant properties file for use by XSpec.  Specify on the command line or in the calling build file since it's too late if you set this within the `xspec.properties` file. **Optional**: the default value is `xspec.properties` within the root directory (i.e. where `build.xml` is located). |
 | `xspec.dir` | Where to write the XSpec intermediate and result files. **Optional**: it defaults to a `xspec` directory created as a subdirectory of the directory containing the XSpec test file (i.e. as a subdirectory of the directory containing `xspec.xml`). |
 
+## Additional jar libraries
+
+If these jar files are not available to Ant by default, their path must be set as [`-lib` option](https://ant.apache.org/manual/running.html#libs).
+
+| Jar | Description |
+|:-----|:------------|
+| Saxon | **Required**. |
+| [XML resolver](https://mvnrepository.com/artifact/xml-resolver/xml-resolver/1.2) | **Optional**: required only when running XSpec tests with [XML catalogs](https://www.oasis-open.org/committees/download.php/14809/xml-catalogs.html) |
