@@ -89,7 +89,7 @@ ant -Dxspec.xml=tutorial\escape-for-regex.xspec -lib C:\path\to\saxon.jar
 
 where the property option `-Dxspec.xml` is the location of the XSpec file and the option `-lib` is set to the Saxon jar file. 
 
-Note that this specific build fails because one test doesn't pass. If you want to complete the build even though there are failing tests, add the property option `Dxspec.fail=false`:
+Note that this specific build fails because one test doesn't pass. If you want to complete the build even though there are failing tests, add the property option `-Dxspec.fail=false`:
 
 **Linux/MacOS**
 ```shell
