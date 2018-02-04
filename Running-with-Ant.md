@@ -160,11 +160,11 @@ The useful properties are listed below and are passed to the Ant build script as
 |:-----|:------------|
 | `xspec.xml` | Name of XSpec test file.  **Required**. |
 | `test.type` | Value `t` if XSpec describes an XSLT file, `s` if XSpec describes a Schematron file. **Optional**: the default value is `t`. |
-| `xspec.project.dir ` | Folder in which XSpec is installed. **Optional**: the default value is the directory containing this build file. |
+| `xspec.project.dir ` | Folder in which XSpec is installed. **Optional**: the default value is the directory containing XSpec `build.xml` file. |
 | `xspec.phase` | Schematron phase. Used only for testing Schematron. Can be `#ALL`. **Optional**: the default value is taken from the `phase` parameter in the XSpec file. |
 | `clean.output.dir` | Value `true` to delete temporary files, value `false` to keep them. **Optional**: the default value is `false`. |
 | `xspec.fail` | Value `true` makes the build fail when one or more tests failed. **Optional**: the default value is `true`. |
-| `xspec.properties` | Location of Ant properties file for use by XSpec.  Specify on the command line or in the calling build file since it's too late if you set this within the `xspec.properties` file. **Optional**: the default value is `xspec.properties` within the root directory (i.e. where `build.xml` is located). |
+| `xspec.properties` | Location of Ant properties file for use by XSpec.  Specify on the command line or in the calling build file since it's too late if you set this within the `xspec.properties` file. **Optional**: the default value is `xspec.properties` file in the directory specified by `xspec.project.dir` property. |
 | `xspec.dir` | Where to write the XSpec intermediate and result files. **Optional**: it defaults to a `xspec` directory created as a subdirectory of the directory containing the XSpec test file (i.e. as a subdirectory of the directory containing `xspec.xml`). |
 
 ## Additional jar libraries
