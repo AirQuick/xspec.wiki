@@ -158,7 +158,7 @@ The useful properties are listed below and are passed to the Ant build script as
 | Name | Description |
 |:-----|:------------|
 | `xspec.xml` | Name of XSpec test file.  **Required**. |
-| `test.typ` | Value `t` if XSpec describes an XSLT file, `s` if XSpec describes a Schematron file. **Optional**: the default value is `t`. |
+| `test.type` | Value `t` if XSpec describes an XSLT file, `s` if XSpec describes a Schematron file. **Optional**: the default value is `t`. |
 | `xspec.project.dir ` | Folder in which XSpec is installed. **Optional**: the default value is the directory containing this build file. |
 | `xspec.phase` | Schematron phase. Used only for testing Schematron. Can be `#ALL`. **Optional**: the default value is taken from the `phase` parameter in the XSpec file. |
 | `lib` | Additional jar libraries (e.g. for Saxon, XML resolver, etc.) or directory where they are located. This option is set as `-lib`. **Required**: path to Saxon jar is required, path to [xml-resolver](https://mvnrepository.com/artifact/xml-resolver/xml-resolver/1.2) jar is required when running XSpec tests with [XML catalogs](https://www.oasis-open.org/committees/download.php/14809/xml-catalogs.html). |
