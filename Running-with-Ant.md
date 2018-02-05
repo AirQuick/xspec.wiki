@@ -131,7 +131,7 @@ You can override the defaults by predefining the property:
 - In a build file that imports XSpec's `build.xml`
 - In a `xspec.properties` file in the XSpec installation directory (the name of the file can be overloaded with the property `xspec.properties`)
 
-The useful properties are listed below and are passed to the Ant build script as option using the syntax `-Dproperty-value` unless otherwise specified. 
+The useful properties are listed below. 
 
 | Name | Description |
 |:-----|:------------|
