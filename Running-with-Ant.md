@@ -16,14 +16,7 @@ XSpec **requires Ant 1.9.1 or later**.
 
 ## Running XSpec tests from your Ant build file
 
-There are two ways to run XSpec from within your Ant build file:
-
-- Using the `xspec` macro
-- Calling the XSpec target in XSpec's build file 
-
-### Importing XSpec's build.xml file
-
-The essential feature is to tell Ant where to find XSpec's `build.xml`, which contains the property, macro and target definitions needed to run XSpec.
+To run XSpec from within your Ant build file, the essential step is to tell Ant where to find XSpec's `build.xml` which contains the property and target definitions needed to run XSpec.
 
 The simplest way is to just import XSpec's file:
 
@@ -31,7 +24,7 @@ The simplest way is to just import XSpec's file:
 <import file="../../xspec/build.xml" />
 ```
 
-When you need to override (by predefining) the properties used in XSpec's `build.xml` (e.g. when your Saxon jar file has a different location from the default) you can either:
+When you need to override (by predefining) the [properties](#useful-properties) used in XSpec's `build.xml`, you can either:
 
 - Define the properties individually in your own build file; or
 - Define a `xspec.properties` property that refers to a property file that will be used by XSpec's `build.xml`.
@@ -42,35 +35,19 @@ When you need to override (by predefining) the properties used in XSpec's `build
 <import file="${xspec.project.dir}/build.xml" />
 ```
 
-### The `xspec` macro
-
-This runs XSpec and produces the HTML report for a single XSpec file.
-
-You would typically put one or more `xspec` macros in a target named `test` (or similar) that you would execute whenever you need to run the tests:
+Once `build.xml` is imported, you're ready to call the `xspec` target in XSpec's `build.xml`:
 
 ```xml
 <target name="test">
-   <xspec xspec.xml="para.xspec"/>
-   <xspec xspec.xml="note.xspec"/>
-   <xspec xspec.xml="inline.xspec"/>
-   <xspec xspec.xml="table.xspec"/>
-</target>
-```
-
-### Calling XSpec build file target
-
-The more verbose way, which you will probably never need to do, is to call the `xspec` target in XSpec's `build.xml` directly:
-
-```xml
-<target name="test-old">
    <antcall target="xspec.xspec" inheritall="false">
-      <param name="xspec.xml"      location="${basedir}/table.xspec"/>
-      <param name="xspec.base.dir" location="${basedir}"/>
-      <param name="xspec.dir"      location="${basedir}"/>
-      <param name="xspec.base"     value="table"/>
+      <param name="xspec.xml" location="${basedir}/table.xspec"/>
    </antcall>
 </target>
 ```
+
+This runs XSpec and produces the HTML report for a single XSpec file.
+
+Optionally you can define a [macro](https://ant.apache.org/manual/Tasks/macrodef.html) with specific properties and execute it whenever you need to run the tests.
 
 ## Running XSpec's Ant build file from the command line
 
