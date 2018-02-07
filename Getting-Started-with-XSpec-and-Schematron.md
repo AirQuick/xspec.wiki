@@ -146,7 +146,7 @@ The second scenario labelled as ```section should have a title``` contains one `
 
 The ```x:expect-not-assert``` makes sure that the assert with ```id="a002"``` is not thrown at the node in the XML file located with the XPath expression ```/article[1]/section[1]``` (i.e. the ```section``` element has a ```title``` element at that location so this assert should not be thrown here). 
 
-The ```x:expect-assert``` works in the opposite way and make sure that an assert is thrown at the given location specified by the XPath expression (i.e. this ```section``` element does not have a ```title``` element so the assert should be thrown at this location). 
+The ```x:expect-assert``` works in the opposite way and makes sure that an assert is thrown at the given location specified by the XPath expression (i.e. this ```section``` element does not have a ```title``` element so the assert should be thrown at this location). 
 
 
 ## Going Further
