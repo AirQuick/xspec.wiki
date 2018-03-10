@@ -143,6 +143,7 @@ The useful properties are listed below.
 | `xspec.fail` | Value `true` makes the build fail when one or more tests failed. **Optional**: the default value is `true`. |
 | `xspec.properties` | Location of Ant properties file for use by XSpec.  Specify on the command line or in the calling build file since it's too late if you set this within the `xspec.properties` file. **Optional**: the default value is `xspec.properties` file in the directory specified by `xspec.project.dir` property. |
 | `xspec.dir` | Where to write the XSpec intermediate and result files. **Optional**: it defaults to a `xspec` directory created as a subdirectory of the directory containing the XSpec test file (i.e. as a subdirectory of the directory containing `xspec.xml`). |
+| `catalog` | Location of [XML catalog](https://www.oasis-open.org/committees/download.php/14809/xml-catalogs.html) file. **Optional**. |
 
 ## Additional jar libraries
 
@@ -151,4 +152,4 @@ If these jar files are not available to Ant by default, their path must be set a
 | Jar | Description |
 |:-----|:------------|
 | Saxon | **Required**. |
-| [XML resolver](https://mvnrepository.com/artifact/xml-resolver/xml-resolver/1.2) | **Optional**: required only when running XSpec tests with [XML catalogs](https://www.oasis-open.org/committees/download.php/14809/xml-catalogs.html) |
+| [XML resolver](https://mvnrepository.com/artifact/xml-resolver/xml-resolver/1.2) | **Optional**: required only when running XSpec tests with the effective `catalog` property |
