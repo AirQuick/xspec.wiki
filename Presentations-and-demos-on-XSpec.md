@@ -1,0 +1,9 @@
+Here is a list of presentations and demos featuring XSpec at conferences, workshops, trainings, etc. Slides, papers, and code are available in the [xspec-presentations repository](https://github.com/xspec/xspec-presentations).
+
+Title | Presenter | Conference | Location | Date | Materials 
+--- | ---- | -- | --- | --- | ---
+XSpec | Vincent Lizzi | JATS-Con 2018 | U.S. National Library of Medicine, Bethesda, Maryland, US | 18 April 2018 | 
+Testing Schematron with XSpec | Sandro Cirulli | XML Prague 2018 | University of Economics, Prague, Czech Republic | 8 February 2018 | [Slides](https://github.com/xspec/xspec-presentations/blob/master/2018/xmlprague/schematron-users-meetup.pdf)
+XSpec Users Meetup | Sandro Cirulli, Alex Jitianu, Christophe Marchand, Matthieu Ricaud-Dussarget | XML Prague 2018 | University of Economics, Prague, Czech Republic | 8 February 2018 | [Slides](https://github.com/xspec/xspec-presentations/blob/master/2018/xmlprague/xspec-users-meetup.pdf)
+XSpec v0.5.0 | Sandro CIrulli | XML London 2017 | University College London, London, UK | 11 June 2017 | [Paper](https://github.com/xspec/xspec-presentations/blob/master/2017/xmllondon/paper.pdf), [Presentation](https://github.com/xspec/xspec-presentations/blob/master/2017/xmllondon/presentation.pdf)
+

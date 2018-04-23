@@ -37,3 +37,4 @@
 * [[Compilation]]
 * [[Environment Variables]]
 * [[Deploy XSpec artifact to Maven Central]]
+* [[Presentations and demos on XSpec]]
