@@ -2,7 +2,7 @@ Here is a list of presentations and demos featuring XSpec at conferences, worksh
 
 Title | Presenter | Conference | Location | Date | Materials 
 --- | ---- | -- | --- | --- | ---
-XSpec | Vincent Lizzi | [JATS-Con 2018](https://jats.nlm.nih.gov/jats-con) | U.S. National Library of Medicine, Bethesda, Maryland, US | 18 April 2018 | 
+XSpec | Vincent Lizzi | [JATS-Con 2018](https://jats.nlm.nih.gov/jats-con) | U.S. National Library of Medicine, Bethesda, Maryland, US | 18 April 2018 | [Slides and files](https://github.com/xspec/xspec-presentations/tree/master/2018/JATS-Con)
 Testing Schematron with XSpec | Sandro Cirulli | [XML Prague 2018](http://www.xmlprague.cz/day1-2018/#schematron) | University of Economics, Prague, Czech Republic | 8 February 2018 | [Slides](https://github.com/xspec/xspec-presentations/blob/master/2018/xmlprague/schematron-users-meetup.pdf)
 XSpec Users Meetup | Sandro Cirulli, Alex Jitianu, Christophe Marchand, Matthieu Ricaud-Dussarget | [XML Prague 2018](http://www.xmlprague.cz/day1-2018/#xspec) | University of Economics, Prague, Czech Republic | 8 February 2018 | [Slides](https://github.com/xspec/xspec-presentations/blob/master/2018/xmlprague/xspec-users-meetup.pdf)
 Testing Schematron using XSpec | Vincent Lizzi | [Balisage: The Markup Conference 2017](http://www.balisage.net/Proceedings/vol19/cover.html) | Washington, DC | 1 August 2017 | [Paper](https://doi.org/10.4242/BalisageVol19.Lizzi01)
