@@ -8,4 +8,4 @@ XSpec Users Meetup | Sandro Cirulli, Alex Jitianu, Christophe Marchand, Matthieu
 Testing Schematron using XSpec | Vincent Lizzi | [Balisage: The Markup Conference 2017](http://www.balisage.net/Proceedings/vol19/cover.html) | Washington, DC | 1 August 2017 | [Paper](https://doi.org/10.4242/BalisageVol19.Lizzi01)
 XSpec v0.5.0 | Sandro Cirulli | [XML London 2017](http://xmllondon.com/programme) | University College London, London, UK | 11 June 2017 | [Paper](https://github.com/xspec/xspec-presentations/blob/master/2017/xmllondon/paper.pdf), [Presentation](https://github.com/xspec/xspec-presentations/blob/master/2017/xmllondon/presentation.pdf)
 Schematron + XSpec | Vincent Lizzi | [JATS-Con 2017](https://jats.nlm.nih.gov/jats-con) | U.S. National Library of Medicine, Bethesda, Maryland, US | 26 April 2017 | [Slides](https://github.com/xspec/xspec-presentations/raw/master/2017/JATS-Con/Schematron%20%2B%20XSpec.pptx) 
-
+Testing XSLT with XSpec | Jeni Tennison | [XML Prague 2011](http://www.xmlprague.cz/) | Prague, Czech Republic | March 2011 | [Presentation](https://www.youtube.com/watch?v=iPOntyq6JiE)
