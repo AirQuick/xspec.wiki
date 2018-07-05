@@ -15,7 +15,7 @@ The description of the behaviour of a stylesheet lives within an XSpec document,
 
 The document element is a `x:description` element, whose `stylesheet` attribute holds a relative URI pointing to the stylesheet that the XSpec document describes. You can also specify:
 
-  * a `version` attribute that gives the version of the stylesheet the XSpec document describes
+  <!-- * a `version` attribute that gives the version of the stylesheet the XSpec document describes -->
   * a `xslt-version` attribute that gives the version of XSLT the stylesheet uses; if you don't specify it, this defaults to 2.0
 
 The `x:description` element contains a number of `x:scenario` elements, each of which describes a particular scenario that's being tested. Each `x:scenario` element has a `label` attribute that describes the scenario in human language. For example:
