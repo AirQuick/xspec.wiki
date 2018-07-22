@@ -10,6 +10,7 @@
 * [[Writing Scenarios]]
 * [[Running Scenarios]]
 * [[Code Coverage]]
+* [[XML Catalog support]]
 
 **XQuery**
 * [[Getting Started with XSpec and XQuery]]
