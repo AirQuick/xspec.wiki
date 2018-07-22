@@ -4,7 +4,7 @@ In order to use XML Catalogs with XSpec an XML Catalog Resolver must be included
 
 The examples below use files that are available in the `test/catalog` folder in the GitHub repository.
 
-## Using XML Catalog with xspec.bat and xspec.sh
+## Using an XML Catalog with xspec.bat and xspec.sh
 
 The new `-catalog` option in `xspec.bat` and `xspec.sh` will be available in XSpec version 1.1.0, and it can be used now by downloading or cloning the `master` branch from the GitHub repository.
 
@@ -50,7 +50,7 @@ export XML_CATALOG=test/catalog/catalog-01-catalog.xml
 bin/xspec.sh test/catalog/catalog-01-xslt.xspec
 ```
 
-## Using XML Catalog with Ant
+## Using an XML Catalog with Ant
 
 An XML Catalog can be used when running XSpec with Ant. The location of the XML catalog must be provided using the `catalog` property.
 
