@@ -1,4 +1,4 @@
-The following environment variables can be used to configure xspec.bat and xspec.sh.
+The following environment variables can be used to configure `xspec.bat` and `xspec.sh`.
 
 Environment Variable | Description
 --- | ---
