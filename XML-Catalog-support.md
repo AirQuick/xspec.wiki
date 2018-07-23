@@ -72,4 +72,4 @@ ant -Dxspec.xml=test/catalog/catalog-01-xslt.xspec \
  -lib C:/path/to/xml-resolver-1.2.jar
 ```
 
-If you do not want to have to provide the -lib parameter, the xml-resolver jar and the Saxon jar may be placed in the Ant user libraries folder. On Mac/Linux the Ant user libraries folder is located at `~/.ant/lib`. On Windows the Ant user libraries folder is located at `C:\Users\username\.ant\lib`.
+If you want to omit the `-lib` parameters, you can place the xml-resolver jar and the Saxon jar in one of [the Ant library folders](https://ant.apache.org/manual/running.html#libs) such as `~/.ant/lib` on Mac/Linux or `%USERPROFILE%\.ant\lib` on Windows.
