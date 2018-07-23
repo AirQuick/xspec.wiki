@@ -14,12 +14,12 @@ For this installation the Saxon JAR (e.g. `saxon9he.jar`) is assumed to be in `~
    git clone https://github.com/xspec/xspec.git
    ```
    For this installation XSpec is assumed to be cloned to `~/xspec`.
-2. Set up the Saxon environment variables. You can either set `$SAXON_HOME` to the location of the Saxon jar file:
+2. Set up the Saxon environment variables. You can either set `SAXON_HOME` to the location of the Saxon jar file:
 
    ```bash
    export SAXON_HOME=~/saxon
    ```
-   or alternatively set `$SAXON_CP` to the full classpath containing the Saxon jar file:
+   or alternatively set `SAXON_CP` to the full classpath containing the Saxon jar file:
 
    ```bash
    export SAXON_CP=~/saxon/saxon9he.jar
@@ -57,4 +57,4 @@ For this installation the Saxon JAR (e.g. `saxon9he.jar`) is assumed to be in `~
 
 Congratulations! You have successfully installed XSpec!
 
-To make the XSpec script more portable and invoke it from anywhere, set the environment variable `$XSPEC_HOME` to the location where XSpec is stored and add a script invoking xspec.sh in `/usr/bin`.
+To make the XSpec script more portable and invoke it from anywhere, set the environment variable `XSPEC_HOME` to the location where XSpec is stored and add a script invoking xspec.sh in `/usr/bin`.
