@@ -30,11 +30,11 @@ In order to run XSpec tests with BaseX an XProc implementation needs to be insta
     For Windows:
     ```winbatch
     java -cp C:\xmlcalabash\xmlcalabash-1.1.16-97.jar com.xmlcalabash.drivers.Main ^
-     	-i source=tutorial\xquery-tutorial.xspec ^
-		-p xspec-home=file:///C:\xspec\ ^
-     	-p basex-jar=C:\basex\basex-8.6.4.jar ^
-     	-o result=tutorial\xquery-tutorial-result.html ^
-     	src\harnesses\basex\basex-standalone-xquery-harness.xproc
+         -i source=tutorial/xquery-tutorial.xspec ^
+         -p xspec-home=file:///C:/xspec/ ^
+         -p basex-jar=C:\basex\basex-8.6.4.jar ^
+         -o result=tutorial/xquery-tutorial-result.html ^
+         src\harnesses\basex\basex-standalone-xquery-harness.xproc
     ```
 
     where:
