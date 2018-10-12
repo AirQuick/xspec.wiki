@@ -23,6 +23,7 @@ Here is a list of articles, videos, and other material that feature XSpec.
 
 Title | Author | Publication | Date
 --- | --- | --- | ---
+[XSpec Unit Testing for XSLT and Schematron](https://www.oxygenxml.com/events/2018/webinar_xspec_unit_testing_for_xslt_and_schematron.html) | Alex Jitianu | Webinar by oXygen | 10 October 2018
 [XSpec in oXygen XML Editor](https://www.oxygenxml.com/doc/versions/20.0/ug-editor/search.html?searchQuery=XSpec) | | oXygen XML Editor 20 documentation | 2018
 [Article XSLT example in XSpec](https://www.youtube.com/watch?v=AJHxjJHLyHA) | Daniel Persson | YouTube | 17 December 2017
 [What is XSpec? An introduction to XSpec, a unit testing framework for XML technologies](https://www.xml.com/articles/2017/03/15/what-xspec/) | Sandro Cirulli | XML.com | 15 March 2017
