@@ -6,7 +6,7 @@ The examples below use files that are available in the `test/catalog` folder in 
 
 ## Using an XML Catalog with xspec.bat and xspec.sh
 
-The new `-catalog` option in `xspec.bat` and `xspec.sh` will be available in XSpec version 1.1.0, and it can be used now by downloading or cloning the `master` branch from the GitHub repository.
+The options for using an XML Catalog with `xspec.bat` and `xspec.sh` were introduced in XSpec version 1.1.0. If you are using an older version of XSpec you will need to update to at least version 1.1.0 in order to use the XML Catalog options.
 
 If you have installed XSpec by setting the SAXON_HOME environment variable, the xml-resolver jar should be named `xml-resolver-1.2.jar` and placed in the same folder as the Saxon jar.
 
