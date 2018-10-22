@@ -121,6 +121,26 @@ The only difference with the XSLT version is the `test.type` option set to `s` w
 
 As in the examples given for the XSpec tests for XSLT, add the option `-Dxspec.fail=false` to complete the build even with failing tests and the option `-Dcatalog` and the path to the XML resolver to pass an XML catalog file. For other options, see the list of [useful properties](#useful-properties).
 
+### Running XQuery tests on Ant
+
+To run [XSpec tests for XQuery](Getting-Started-with-XSpec-and-XQuery) on Ant, specify `test.type=q`.
+
+For example, to run the XSpec test for the XQuery file available in the tutorial directory, go to the directory where `build.xml` is located and run:
+
+**Linux/MacOS**
+```shell
+ant -Dxspec.xml=tutorial/xquery-tutorial.xspec \
+    -lib /path/to/saxon.jar \
+    -Dtest.type=q
+```
+
+**Windows**
+```winbatch
+ant -Dxspec.xml=tutorial\xquery-tutorial.xspec ^
+    -lib C:\path\to\saxon.jar ^
+    -Dtest.type=q
+```
+
 ## Useful Properties
 
 The XSpec `build.xml` file contains reasonable default values for the properties that it uses - except `xspec.xml` since that's the file with the XSpec tests.
