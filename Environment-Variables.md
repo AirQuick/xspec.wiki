@@ -10,6 +10,7 @@ SCHEMATRON_XSLT_INCLUDE | Location of an XSLT to use for the first step of compi
 SCHEMATRON_XSLT_EXPAND | Location of an XSLT to use for the second step of compiling a Schematron schema. The default is `iso_abstract_expand.xsl`
 SCHEMATRON_XSLT_COMPILE | Location of an XSLT to use for the third step of compiling a Schematron schema. The default is `iso_svrl_for_xslt2.xsl`
 XML_CATALOG | Location of an XML Catalog file.
+SAXON_CUSTOM_OPTIONS | Command-line arguments passed to Saxon. For example, `-expand:off -val:lax`. This variable takes effect only when running the test. It has no effect when compiling the test or formatting the test result.
 
 1. Either SAXON_CP or SAXON_HOME must be provided. SAXON_CP has precedence over SAXON_HOME.
 
