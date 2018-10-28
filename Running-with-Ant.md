@@ -164,6 +164,7 @@ The useful properties are listed below.
 | `xspec.properties` | Location of Ant properties file for use by XSpec.  Specify on the command line or in the calling build file since it's too late if you set this within the `xspec.properties` file. **Optional**: the default value is `xspec.properties` file in the directory specified by `xspec.project.dir` property. |
 | `xspec.dir` | Where to write the XSpec intermediate and result files. **Optional**: it defaults to a `xspec` directory created as a subdirectory of the directory containing the XSpec test file (i.e. as a subdirectory of the directory containing `xspec.xml`). |
 | `catalog` | Location of [XML catalog](https://www.oasis-open.org/committees/download.php/14809/xml-catalogs.html) file. **Optional**. |
+| `saxon.custom.options` | Command-line arguments passed to Saxon. For example, `-expand:off -val:lax`. This property takes effect only when running the test. It has effect when compiling the test or formatting the test result. **Optional**. |
 
 ## Additional jar libraries
 
