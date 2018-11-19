@@ -3,6 +3,7 @@
 - [Introduction](#introduction)
 - [Running XSpec tests from your Ant build file](#running-xspec-tests-from-your-ant-build-file)
 - [Running XSpec's Ant build file from the command line](#running-xspecs-ant-build-file-from-the-command-line)
+- [Using Ant to run multiple XSpec tests](#using-ant-to-run-multiple-xspec-tests)
 - [Useful Properties](#useful-properties)
 - [Additional jar libraries](#additional-jar-libraries)
 
@@ -140,6 +141,30 @@ ant -Dxspec.xml=tutorial\xquery-tutorial.xspec ^
     -lib C:\path\to\saxon.jar ^
     -Dtest.type=q
 ```
+
+## Using Ant to run multiple XSpec tests
+
+XSpec repository uses Ant for regression and unit testing itself with multiple .xspec files.
+
+```shell
+$ ./run-xspec-tests-ant.sh -silent
+Buildfile: /.../xspec/test/ant/build.xml
+Testing generate-tests-utils.xspec [t]
+passed: 62 / pending: 0 / failed: 0 / total: 62
+Testing generate-x-utils.xspec [q]
+passed: 23 / pending: 0 / failed: 0 / total: 23
+Testing generate-x-utils.xspec [t]
+passed: 23 / pending: 0 / failed: 0 / total: 23
+Testing generate-xspec-tests.xspec [t]
+passed: 6 / pending: 0 / failed: 0 / total: 6
+Testing sch-location-compare.xspec [t]
+passed: 15 / pending: 0 / failed: 0 / total: 15
+Testing schematron-01.xspec [s]
+passed: 3 / pending: 0 / failed: 0 / total: 3
+...
+```
+
+See [the test directory](https://github.com/xspec/xspec/tree/master/test/ant) for details. It would give you an idea to implement your own.
 
 ## Useful Properties
 
