@@ -61,16 +61,6 @@ The second method is related to the concept of a <a href="http://en.wikipedia.or
 
 The `x:context` element can also have a `mode` attribute that supplies the mode to apply templates in.
 
-Note that when using curly braces inside attribute values for processing a URL within `x:context`, the curly braces need to be escaped (i.e. doubled) as [it is expected in XSLT](https://www.w3.org/TR/xslt20/#attribute-value-templates):
-```xml
-<x:scenario label="when processing a URL as attribute value">
-    <x:context>
-       <element attribute="{{http://www.example.com}}"/>
-    </x:context>
-   ...
-</x:scenario>
-```
-
 ## Function Scenarios
 
 Function scenarios hold a `x:call` element with a `function` attribute whose content is a qualified name that is the same as the qualified name of the function you want to call. The `x:call` element should hold a number of `x:param` elements, one for each of the arguments to the function.
