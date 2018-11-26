@@ -15,7 +15,9 @@ Code coverage in XSpec requires the following dependencies to work properly:
 
 ## Tutorial
 
-The code coverage report is generated when the `-c` option is included when running XSpec. This is an example of code coverage with the provided tutorial example included in XSpec:
+The code coverage report is generated when the `-c` option is included when running XSpec command line or the `xspec.coverage.enabled` property is set to `true` when running XSpec with [Ant](Running-with-Ant).
+
+This is an example of code coverage with the provided tutorial example included in XSpec:
 
 ```shell
 $ bin/xspec.sh -c tutorial/escape-for-regex.xspec    
