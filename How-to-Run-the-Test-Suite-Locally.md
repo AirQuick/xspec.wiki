@@ -1,0 +1,67 @@
+XSpec is automatically tested via Travis and AppVeyor every time a pull request is submitted or merged into the master branch. Contributors can also run the test suite locally before submitting a pull request, this usually avoids breaking tests and speeds up the review process. 
+
+## Windows
+
+The following configuration was tested on a Windows virtual machine downloaded from the [Microsoft website](https://developer.microsoft.com/en-us/microsoft-edge/tools/vms/) and started it in [VirtualBox](https://www.virtualbox.org/). Windows VM are available for testing and are valid for 90 days. The set up was done on a Windows 7 32-bit system but the same procedure should be valid on Windows 8 and Windows 10 virtual machine as well as on Windows running natively on bare metal 64-bit machines.
+
+This is the list of dependencies that need to be downloaded (for the current version used in XSpec, check the relevant version number in [appveyor.yaml](https://github.com/xspec/xspec/blob/master/appveyor.yml)):
+
+- [JAVA JDK 8](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
+- [SAXON HE](https://sourceforge.net/projects/saxon/files/Saxon-HE/)
+- [Ant](https://ant.apache.org/bindownload.cgi)
+- [XML Calabash](https://github.com/ndw/xmlcalabash1/releases)
+- [XML Resolver](http://central.maven.org/maven2/xml-resolver/xml-resolver/1.2/xml-resolver-1.2.jar)
+- [Jing](http://central.maven.org/maven2/com/thaiopensource/jing/20091111/jing-20091111.jar)
+- [BaseX](http://files.basex.org/maven/org/basex/basex/)
+
+When available, it it recommended to download and extract the full zip files rather than just the .jar file as there are often additional dependencies. 
+
+Once all the tools are installed in their own directories, the corresponding environment variables need to be set. To set up system environment variables in Windows 7, click on the Start menu, search for system environment variables and click on `Edit the system environment variables`. The System Properties window opens up, select the tab `Advanced`, and click on `Environment Variables`. Click on `New` and set up the environment variables as in the table below (example values are provided). Note that `Path` is likely to exist already on the system so select it, click on `Edit`, go to the end, add a `;` to add a new value, and set it. 
+
+
+Variable name | Example variable value |
+--- | --- | 
+JAVA_HOME | C:\Program Files\Java\jdk1.8.0_181 |
+SAXON_JAR | C:\saxon\saxon9he.jar |
+ANT_HOME | C:\apache-ant-1.9.9 |
+Path | %ANT_HOME%\bin; | 
+XMLCALABASH_JAR | C:\xmlcalabash\xmlcalabash-1.1.21-97.jar |
+XML_RESOLVER_JAR | C:\xml-commons-resolver-1.2\xml-resolver-1.2.jar |
+JING_JAR | C:\jing\jing.jar |
+BASEX_JAR | C:\basex\BaseX.jar |
+
+You can check that the dependencies are installed correctly with the following commands from the Windows command line:
+
+```console
+# check values of all environment variables
+set
+# check Java JDK
+java -version
+# check Saxon
+java -cp %SAXON_JAR% net.sf.saxon.Version
+# check ant
+ant -version
+# check XML Calabash
+java -cp %XMLCALABASH_JAR% com.xmlcalabash.drivers.Main --version
+# check XML Resolver
+java -cp %XML_RESOLVER_JAR% org.apache.xml.resolver.Version
+# check Jing
+java -jar %JING_JAR%
+# check BaseX
+java -jar %BASEX_JAR%
+```
+
+You should now be able to run the XSpec test suites on your machine. Go to the xspec directory on the branch you want to test, navigate to the directory `test`, and run the following scripts for executing the full test suite:
+
+```console
+run-bats.cmd
+run-xspec-tests-ant.cmd
+cd end-to-end
+run-e2e-tests.cmd
+```
+
+If you are missing a dependency, the test suite should be able to tell you what is missing or skip some tests.
+
+## Linux/MacOS
+
+TO BE DONE (feel free to contribute)
