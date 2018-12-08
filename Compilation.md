@@ -436,10 +436,12 @@ declare function local:d4e4($t:result as item()*)
 ## Variable value
 
 Here is an example of three variables, one using `@select`, one
-using content, and one using `@href`.  As with `xsl:variable`,
-they must use one and exactly one of these attributes.  The href attribute is
+using content, and one using `@href`.  The `href` attribute is
 to load a document from a file (relative to the test suite
-document).  The resulting variables must appear once in the code
+document). As with `x:param`,
+content and `@href` are mutually exclusive. The `@select` attribute can appear alone or in combination with either content or `@href`.
+
+The resulting variables must appear once in the code
 generated for the `scenario` element and once in the code
 generated for the `expect` element (well, define more precisely
 the scope of the variables, I think we should be able to put them
