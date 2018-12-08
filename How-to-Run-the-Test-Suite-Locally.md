@@ -7,7 +7,7 @@ The following configuration was tested on a Windows virtual machine downloaded f
 This is the list of dependencies that need to be downloaded (for the current version used in XSpec, check the relevant version number in [appveyor.yaml](https://github.com/xspec/xspec/blob/master/appveyor.yml)):
 
 - [Java SE Runtime Environment 8](https://www.oracle.com/technetwork/java/javase/downloads/jre8-downloads-2133155.html)
-- [SAXON HE](https://sourceforge.net/projects/saxon/files/Saxon-HE/)
+- [Saxon-HE for Java](https://sourceforge.net/projects/saxon/files/Saxon-HE/) (or [PE or EE for Java](http://www.saxonica.com/download/java.xml) if you have a license)
 - [Ant](https://ant.apache.org/bindownload.cgi)
 - [XML Calabash](https://github.com/ndw/xmlcalabash1/releases)
 - [XML Resolver](http://central.maven.org/maven2/xml-resolver/xml-resolver/1.2/xml-resolver-1.2.jar)
