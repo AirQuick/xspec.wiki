@@ -21,7 +21,7 @@ Once all the tools are installed in their own directories, the corresponding env
 
 Variable name | Example variable value |
 --- | --- | 
-Path | C:\apache-ant-1.9.8\bin; | 
+Path | C:\other\paths;**C:\apache-ant-1.9.8\bin** | 
 SAXON_JAR | C:\saxon\saxon9he.jar |
 XMLCALABASH_JAR | C:\xmlcalabash\xmlcalabash-1.1.21-97.jar |
 XML_RESOLVER_JAR | C:\xml-commons-resolver-1.2\xml-resolver-1.2.jar |
