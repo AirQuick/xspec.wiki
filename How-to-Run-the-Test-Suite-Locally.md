@@ -58,14 +58,48 @@ java -jar "%BASEX_JAR%"
 
 You should now be able to run the XSpec test suites on your machine. Go to the xspec directory on the branch you want to test, navigate to the directory `test`, and run the following scripts for executing the full test suite:
 
-```console
+#### Bats tests
+
+```winbatch
 run-bats.cmd
-run-xspec-tests-ant.cmd
-cd end-to-end
-run-e2e-tests.cmd
 ```
 
+This test suite ensures that XSpec behaves as expected under specific conditions.
+
+It should end with `EXIT_CODE=0`.
 If you are missing a dependency, the test suite should be able to tell you what is missing or skip some tests.
+
+```console
+C:\xspec\test>run-bats.cmd
+=== START TEST CASES ================================================
+...
+=== END TEST CASES ==================================================
+EXIT_CODE=0
+```
+
+#### XSpec tests
+
+```winbatch
+run-xspec-tests-ant.cmd
+```
+
+This test suite ensures that `test/*.xspec` files produce no Failure result on Schematron/XQuery/XSLT, which ensures there is no regression in the core logic of XSpec (`src/compiler` in particular). See [README](https://github.com/xspec/xspec/tree/master/test/ant) for details.
+
+It should end with `BUILD SUCCESSFUL`.
+
+```console
+C:\xspec\test>run-xspec-tests-ant.cmd
+...
+Buildfile: C:\xspec\test\ant\build.xml
+...
+BUILD SUCCESSFUL
+Total time: 1 minute 3 seconds
+```
+
+#### End-to-end tests
+```winbatch
+end-to-end\run-e2e-tests.cmd
+```
 
 ## Linux/MacOS
 
