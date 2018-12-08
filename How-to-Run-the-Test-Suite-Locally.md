@@ -30,23 +30,30 @@ BASEX_JAR | C:\basex\BaseX.jar |
 
 You can check that the dependencies are installed correctly with the following commands from the Windows command line:
 
-```console
-# check values of all environment variables
+```winbatch
+rem check values of all environment variables
 set
-# check Java
+
+rem check Java
 java -version
-# check Saxon
-java -cp %SAXON_JAR% net.sf.saxon.Version
-# check ant
+
+rem check Saxon
+java -cp "%SAXON_JAR%" net.sf.saxon.Version
+
+rem check ant
 ant -version
-# check XML Calabash
-java -cp %XMLCALABASH_JAR% com.xmlcalabash.drivers.Main --version
-# check XML Resolver
-java -cp %XML_RESOLVER_JAR% org.apache.xml.resolver.Version
-# check Jing
-java -jar %JING_JAR%
-# check BaseX
-java -jar %BASEX_JAR%
+
+rem check XML Calabash
+java -jar "%XMLCALABASH_JAR%"
+
+rem check XML Resolver
+java -cp "%XML_RESOLVER_JAR%" org.apache.xml.resolver.Version
+
+rem check Jing
+java -jar "%JING_JAR%"
+
+rem check BaseX
+java -jar "%BASEX_JAR%"
 ```
 
 You should now be able to run the XSpec test suites on your machine. Go to the xspec directory on the branch you want to test, navigate to the directory `test`, and run the following scripts for executing the full test suite:
