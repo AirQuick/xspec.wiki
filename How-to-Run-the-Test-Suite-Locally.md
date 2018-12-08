@@ -83,7 +83,7 @@ EXIT_CODE=0
 run-xspec-tests-ant.cmd
 ```
 
-This test suite ensures that `test/*.xspec` files produce no Failure result on Schematron/XQuery/XSLT, which ensures there is no regression in the core logic of XSpec (`src/compiler` in particular). See [README](https://github.com/xspec/xspec/tree/master/test/ant) for details.
+This test suite ensures that `test\*.xspec` files produce no Failure result on Schematron/XQuery/XSLT, which ensures there is no regression in the core logic of XSpec (`src\compiler` in particular). See [README](https://github.com/xspec/xspec/tree/master/test/ant) for details.
 
 It should end with `BUILD SUCCESSFUL`.
 
@@ -98,7 +98,19 @@ Total time: 1 minute 3 seconds
 
 #### End-to-end tests
 ```winbatch
-end-to-end\run-e2e-tests.cmd
+cd end-to-end
+run-e2e-tests.cmd
+```
+
+This test suite ensures that `test\end-to-end\cases\*.xspec` files produce the report files as expected on Schematron/XQuery/XSLT. See [README](https://github.com/xspec/xspec/tree/master/test/end-to-end) for details.
+
+It should emit `OK` lines (no `FAILED` line).
+
+```console
+C:\xspec\test\end-to-end>run-e2e-tests.cmd
+...
+OK: Compared file:/C:/xspec/test/.../xspec-xslt2-result.html with file:/C:/xspec/test/.../xspec-xslt2-result-norm.html
+OK: Compared file:/C:/xspec/test/.../xspec-xslt2-junit.xml with file:/C:/xspec/test/.../xspec-xslt2-junit-norm.xml
 ```
 
 ## Linux/MacOS
