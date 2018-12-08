@@ -16,7 +16,7 @@ This is the list of dependencies that need to be downloaded (for the current ver
 
 When available, it it recommended to download and extract the full zip files rather than just the .jar file as there are often additional dependencies. 
 
-Once all the tools are installed in their own directories, the corresponding environment variables need to be set. To set up system environment variables in Windows 7, click on the Start menu, search for system environment variables and click on `Edit the system environment variables`. The System Properties window opens up, select the tab `Advanced`, and click on `Environment Variables`. Click on `New` and set up the environment variables as in the table below (example values are provided). Note that `Path` is likely to exist already on the system so select it, click on `Edit`, go to the end, add a `;` to add a new value, and set it. 
+Once all the tools are installed in their own directories, the corresponding environment variables need to be set. To set up system environment variables in Windows 7, click on the Start menu, search for `environment variables` and click on `Edit environment variables for your account`. The Environment Variables window opens up. Click on `New` and set up the environment variables as in the table below (example values are provided). Note that `Path` is likely to exist already on the system so select it, click on `Edit`, go to the end, add a `;` to add a new value, and set it. 
 
 
 Variable name | Example variable value |
