@@ -11,7 +11,7 @@ This is the list of dependencies that need to be downloaded (for the current ver
 - [Ant](https://ant.apache.org/bindownload.cgi)
 - [XML Calabash](https://github.com/ndw/xmlcalabash1/releases)
 - [XML Resolver](http://central.maven.org/maven2/xml-resolver/xml-resolver/1.2/xml-resolver-1.2.jar)
-- [Jing](http://central.maven.org/maven2/com/thaiopensource/jing/20091111/jing-20091111.jar)
+- [Jing](https://github.com/relaxng/jing-trang/releases)
 - [BaseX](http://files.basex.org/maven/org/basex/basex/)
 
 When available, it it recommended to download and extract the full zip files rather than just the .jar file as there are often additional dependencies. 
