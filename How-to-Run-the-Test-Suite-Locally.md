@@ -6,7 +6,7 @@ The following configuration was tested on a Windows virtual machine downloaded f
 
 This is the list of dependencies that need to be downloaded (for the current version used in XSpec, check the relevant version number in [appveyor.yaml](https://github.com/xspec/xspec/blob/master/appveyor.yml)):
 
-- [JAVA JDK 8](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
+- [Java SE Runtime Environment 8](https://www.oracle.com/technetwork/java/javase/downloads/jre8-downloads-2133155.html)
 - [SAXON HE](https://sourceforge.net/projects/saxon/files/Saxon-HE/)
 - [Ant](https://ant.apache.org/bindownload.cgi)
 - [XML Calabash](https://github.com/ndw/xmlcalabash1/releases)
@@ -21,7 +21,6 @@ Once all the tools are installed in their own directories, the corresponding env
 
 Variable name | Example variable value |
 --- | --- | 
-JAVA_HOME | C:\Program Files\Java\jdk1.8.0_181 |
 SAXON_JAR | C:\saxon\saxon9he.jar |
 ANT_HOME | C:\apache-ant-1.9.9 |
 Path | %ANT_HOME%\bin; | 
@@ -35,7 +34,7 @@ You can check that the dependencies are installed correctly with the following c
 ```console
 # check values of all environment variables
 set
-# check Java JDK
+# check Java
 java -version
 # check Saxon
 java -cp %SAXON_JAR% net.sf.saxon.Version
