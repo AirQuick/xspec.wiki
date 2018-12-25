@@ -19,8 +19,8 @@ The code coverage report is generated when the `-c` option is included when runn
 
 This is an example of code coverage with the provided tutorial example included in XSpec:
 
-```shell
-$ bin/xspec.sh -c tutorial/escape-for-regex.xspec    
+```console
+$ bin/xspec.sh -c tutorial/coverage/demo.xspec
 Saxon script not found, invoking JVM directly instead.
 
 Creating Test Stylesheet...
@@ -28,11 +28,11 @@ Creating Test Stylesheet...
 Running Tests...
 Collecting test coverage data; suppressing progress report...
 ****************************************
-controller=net.sf.saxon.Controller@680362a
+controller=net.sf.saxon.Controller@d29f28
 
 Formatting Report...
-passed: 5 / pending: 0 / failed: 1 / total: 6
-Report available at tutorial/xspec/escape-for-regex-coverage.html
+passed: 1 / pending: 0 / failed: 0 / total: 1
+Report available at tutorial/coverage/xspec/demo-coverage.html
 Done.
 ```
 
