@@ -277,7 +277,7 @@ rule).
 
 Those examples show only what is related to the call of the SUT in
 the template (or function) generated from the scenario (see the
-section "Simple scenario").
+section "[Simple scenario](#simple-scenario)").
 
 ### Test suite
 
