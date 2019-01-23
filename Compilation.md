@@ -363,6 +363,12 @@ section "Simple scenario").
 </xsl:variable>
 ```
 
+### Query
+
+```
+TODO: ...
+```
+
 ## Variables
 
 This is not implemented yet, but this is an example of what they
