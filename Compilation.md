@@ -487,7 +487,7 @@ let $content as element() := <elem/>
 This shows where variables are generated regarding their scope.
 It is worth noting the first definition of this was to generate
 variables several times if needed, e.g. if they were in scope in
-a scenario and expectations (see the revision [r78](https://code.google.com/p/xspec/source/detail?r=78) of this page
+a scenario and expectations (see the revision r78, a revision before changed by [r79](https://groups.google.com/forum/#!topic/xspec-dev/K25fP9Zb--4), of this page
 for an example).  But this would lead to several evaluations of
 the same thing (which could lead to being less efficient, and to
 subtle bugs in case of side-effects). So instead, variables are
