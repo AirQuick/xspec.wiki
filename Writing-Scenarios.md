@@ -201,7 +201,7 @@ To specify an arbitrary XPath test, use the `test` attribute on `x:expect`. For 
 </x:scenario>
 ```
 
-Within the XPath expression, you can use the variable `$x:result` to access the result of the test (i.e. the result of calling the function or the template, or of applying the template rule).  In addition, if the result is a sequence of nodes, it is wrapped in a document node and this document is set as the context node of the expression.
+Within the XPath expression, you can use the variable `$x:result` to access the result of the test (i.e. the result of calling the function or the template, or of applying the template rule).  In addition, if the result is a sequence of nodes (except attribute and namespace nodes), it is wrapped in a document node and this document is set as the context node of the expression. (This context node is not available on XQuery.)
 
 You can also combine the `test` attribute with the content of the `x:expect` element if you want to just test a portion of the result. For example:
 
