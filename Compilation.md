@@ -145,7 +145,7 @@ declare function local:d4e4($t:result as item()*)
 
 Show the structure of a compiled scenario, both in XSLT and
 XQuery.  The general idea is to generate a template for the
-scenario (or a function in XQuery), that calls the SUT and puts
+scenario (or a function in XQuery), that calls the [SUT](#sut) and puts
 the result in a variable (`$x:result` in XSLT and
 `$local:result` in XQuery).  A separate template (or function in
 XQuery) is generated for each expectation, and those templates (or
