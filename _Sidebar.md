@@ -35,7 +35,6 @@
 
 **Under the hood**
 * [[How XSpec works]]
-* [[Compilation]]
 * [[Environment Variables]]
 * [[Deploy XSpec artifact to Maven Central]]
 * [[How to Run the Test Suite Locally]]
