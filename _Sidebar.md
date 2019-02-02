@@ -36,6 +36,7 @@
 **Under the hood**
 * [[How XSpec works]]
 * [[Environment Variables]]
+* [[pom.xml version]]
 * [[Deploy XSpec artifact to Maven Central]]
 * [[How to Run the Test Suite Locally]]
 * [[Presentations and demos on XSpec]]
