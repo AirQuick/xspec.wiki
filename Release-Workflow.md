@@ -3,6 +3,7 @@ This is the workflow for releasing a new version of XSpec:
 1. Write release notes
 1. Create a pull request incrementing the version of `pom.xml` and merge it into `master`
 1. Publish the release
+1. Deploy the XSpec artifact to Maven Central following [these instructions](https://github.com/xspec/xspec/wiki/Deploy-XSpec-artifact-to-Maven-Central)
 1. Close the project related to the new release
 1. Promote the release
 1. Create a project for the new release
