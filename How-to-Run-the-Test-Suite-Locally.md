@@ -98,7 +98,7 @@ Total time: 1 minute 3 seconds
 
 Alternatively you can run the test suite on oXygen.
 
-1. Open `[XSepc]/test/ant/build.xml` in oXygen.
+1. Open `test\ant\build.xml` in oXygen.
 1. In the **Transformation Scenarios** pane, select **ANT (with Saxon 9 EE XSLT support)** and apply it. (You may want to duplicate it and set `-silent` in **Additional arguments**.)
 
 ### End-to-end tests
