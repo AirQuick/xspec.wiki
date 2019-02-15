@@ -58,7 +58,7 @@ java -jar "%BASEX_JAR%"
 
 You should now be able to run the XSpec test suites on your machine. Go to the xspec directory on the branch you want to test, navigate to the directory `test`, and run the following scripts for executing the full test suite:
 
-#### Bats tests
+### Bats tests
 
 ```winbatch
 run-bats.cmd
@@ -77,7 +77,7 @@ C:\xspec\test>run-bats.cmd
 EXIT_CODE=0
 ```
 
-#### XSpec tests
+### XSpec tests
 
 ```winbatch
 run-xspec-tests-ant.cmd
@@ -96,7 +96,12 @@ BUILD SUCCESSFUL
 Total time: 1 minute 3 seconds
 ```
 
-#### End-to-end tests
+Alternatively you can run the test suite on oXygen.
+
+1. Open `[XSepc]/test/ant/build.xml` in oXygen.
+1. In the **Transformation Scenarios** pane, select **ANT (with Saxon 9 EE XSLT support)** and apply it. (You may want to duplicate it and set `-silent` in **Additional arguments**.)
+
+### End-to-end tests
 ```winbatch
 cd end-to-end
 run-e2e-tests.cmd
