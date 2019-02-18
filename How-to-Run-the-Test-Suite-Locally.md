@@ -103,20 +103,26 @@ Alternatively you can run the test suite on oXygen.
 
 ### End-to-end tests
 ```winbatch
-cd end-to-end
-run-e2e-tests.cmd
+test\end-to-end\run-e2e-tests.cmd
 ```
 
 This test suite ensures that `test\end-to-end\cases\*.xspec` files produce the report files as expected on Schematron/XQuery/XSLT. See [README](https://github.com/xspec/xspec/tree/master/test/end-to-end) for details.
 
-It should emit `OK` lines (no `FAILED` line).
+It should end with `BUILD SUCCESSFUL`.
 
 ```console
-C:\xspec\test\end-to-end>run-e2e-tests.cmd
+C:\xspec\test>end-to-end\run-e2e-tests.cmd
 ...
-OK: Compared file:/C:/xspec/test/.../xspec-xslt2-result.html with file:/C:/xspec/test/.../xspec-xslt2-result-norm.html
-OK: Compared file:/C:/xspec/test/.../xspec-xslt2-junit.xml with file:/C:/xspec/test/.../xspec-xslt2-junit-norm.xml
+Buildfile: C:\xspec\test\end-to-end\ant\run-e2e-tests\build.xml
+...
+BUILD SUCCESSFUL
+Total time: 52 seconds
 ```
+
+Alternatively you can run the test suite on oXygen.
+
+1. Open `test\end-to-end\ant\run-e2e-tests\build.xml` in oXygen.
+1. In the **Transformation Scenarios** pane, select **ANT (with Saxon 9 EE XSLT support)** and apply it. (You may want to duplicate it and set `-silent` in **Additional arguments**.)
 
 ## Linux/MacOS
 
