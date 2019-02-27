@@ -190,7 +190,9 @@ The useful properties are listed below.
 | `xspec.dir` | Where to write the XSpec intermediate and result files. **Optional**: it defaults to a `xspec` directory created as a subdirectory of the directory containing the XSpec test file (i.e. as a subdirectory of the directory containing `xspec.xml`). |
 | `catalog` | Location of [XML catalog](https://www.oasis-open.org/committees/download.php/14809/xml-catalogs.html) file. **Optional**. |
 | `saxon.custom.options` | Command-line arguments passed to Saxon. For example, `-expand:off -val:lax`. This property takes effect only when running the test. It has no effect when compiling the test or formatting the test result. **Optional**. |
+| `xspec.result.html` | File path of the test result HTML. **Optional**: the default value is `[XSpec test file name without suffix]-result.html` file in the directory specified by `xspec.dir` property. |
 | `xspec.coverage.enabled` | Value `true` to enable [code coverage](Code-Coverage). **Optional**: the default value is `false`. |
+| `xspec.coverage.html` | File path of the coverage report HTML. **Optional**: the default value is  `[XSpec test file name without suffix]-coverage.html` file in the directory specified by `xspec.dir` property. |
 
 ## Additional jar libraries
 
