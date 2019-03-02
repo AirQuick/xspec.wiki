@@ -9,6 +9,7 @@
 - [Focusing Your Efforts](#focusing-your-efforts)
 - [Global Parameters](#global-parameters)
 - [Attributes in Content](#attributes-in-content)
+- [Whitespace-only Text Nodes](#whitespace-only-text-nodes)
 
 ## Introduction
 
@@ -404,3 +405,33 @@ or you may need to escape (i.e. double) the curly braces:
   ...
 </x:scenario>
 ```
+
+## Whitespace-only Text Nodes
+
+By default, XSpec discards whitespace-only text nodes when loading user-specified content such as `x:param`.
+
+In this example
+```xml
+<x:param name="p">
+  <span>&#x09;&#x0A;&#x0D;&#x20;</span>
+</x:param>
+```
+`$p` is not `&#x0A;&#x20;&#x20;<span>&#x09;&#x0A;&#x0D;&#x20;</span>&#x0A;` but `<span/>`.
+
+XSpec keeps a whitespace-only text node intact only when one of the following conditions is met:
+* Its nearest ancestor element with `@xml:space` has `@xml:space="preserve"`. For example,
+  ```xml
+  <x:context xml:space="preserve"><span>&#x09;&#x0A;&#x0D;&#x20;</span></x:context>
+  ```
+* Its parent element name is specified in `/x:description/@preserve-space`. For example,
+  ```xml
+  <x:description preserve-space="code pre">
+  ...
+    <x:param>
+      <pre>&#x09;&#x0A;&#x0D;&#x20;</pre>
+    </x:param>
+  ```
+* It's in a document loaded via `@href`. For example,
+  ```xml
+  <x:param href="space.xml" />
+  ```
