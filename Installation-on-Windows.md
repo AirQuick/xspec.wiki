@@ -10,7 +10,7 @@ For this installation the Saxon JAR (e.g. `saxon9he.jar`) is assumed to be in `C
 
 1. Clone the master branch of XSpec from GitHub:
 
-   ```bash
+   ```winbatch
    git clone https://github.com/xspec/xspec.git
    ```
    For this installation XSpec is assumed to be cloned to `C:\xspec`.
@@ -29,6 +29,12 @@ For this installation the Saxon JAR (e.g. `saxon9he.jar`) is assumed to be in `C
    ```winbatch
    set SAXON_
    ```
+
+   ```console
+   C:\>set SAXON_
+   SAXON_CP=C:\saxon\saxon9he.jar
+   ```
+
    `SAXON_CP` has precedence over `SAXON_HOME`.
 
    If you want to make the change permanent, set the environment variable in System Control Panel (or `setx` command).  
@@ -40,21 +46,22 @@ For this installation the Saxon JAR (e.g. `saxon9he.jar`) is assumed to be in `C
    ```
    The output should be the following usage summary: 
 
-   ```
+   ```console
    Saxon script not found, invoking JVM directly instead.
    
-   Usage: xspec [-t|-q|-s|-c|-j|-h] filename [coverage]
+   Usage: xspec [-t|-q|-s|-c|-j|-catalog file|-h] file [coverage]
    
-     filename   the XSpec document
-     -t         test an XSLT stylesheet (the default)
-     -q         test an XQuery module (mutually exclusive with -t and -s)
-     -s         test a Schematron schema (mutually exclusive with -t and -q)
-     -c         output test coverage report
-     -j         output JUnit report
-     -h         display this help message
-     coverage   deprecated, use -c instead
+     file           the XSpec document
+     -t             test an XSLT stylesheet (the default)
+     -q             test an XQuery module (mutually exclusive with -t and -s)
+     -s             test a Schematron schema (mutually exclusive with -t and -q)
+     -c             output test coverage report (XSLT only)
+     -j             output JUnit report
+     -catalog file  use XML Catalog file to locate resources
+     -h             display this help message
+     coverage       deprecated, use -c instead
    ```
 
 Congratulations! You have successfully installed XSpec!
 
-To make the XSpec script more portable and invoke it from anywhere, add `C:\xspec\bin` to your system path. To move xspec.bat out of the XSpec installation directory, you must set the environment variable `XSPEC_HOME` to the location where XSpec is stored.
+To make the XSpec script more portable and invoke it from anywhere, add `C:\xspec\bin` to your system path. To move `xspec.bat` out of the XSpec installation directory, you must set the environment variable `XSPEC_HOME` to the location where XSpec is stored.
