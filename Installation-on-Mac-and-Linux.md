@@ -40,21 +40,22 @@ For this installation the Saxon JAR (e.g. `saxon9he.jar`) is assumed to be in `~
    ```
    The output should be the following usage summary: 
 
-   ```
+   ```console
    Saxon script not found, invoking JVM directly instead.
    
-   Usage: xspec [-t|-q|-s|-c|-j|-h] filename [coverage]
+   Usage: xspec [-t|-q|-s|-c|-j|-catalog file|-h] file [coverage]
    
-     filename   the XSpec document
-     -t         test an XSLT stylesheet (the default)
-     -q         test an XQuery module (mutually exclusive with -t and -s)
-     -s         test a Schematron schema (mutually exclusive with -t and -q)
-     -c         output test coverage report
-     -j         output JUnit report
-     -h         display this help message
-     coverage   deprecated, use -c instead
+     file           the XSpec document
+     -t             test an XSLT stylesheet (the default)
+     -q             test an XQuery module (mutually exclusive with -t and -s)
+     -s             test a Schematron schema (mutually exclusive with -t and -q)
+     -c             output test coverage report (XSLT only)
+     -j             output JUnit report
+     -catalog file  use XML Catalog file to locate resources
+     -h             display this help message
+     coverage       deprecated, use -c instead
    ```
 
 Congratulations! You have successfully installed XSpec!
 
-To make the XSpec script more portable and invoke it from anywhere, set the environment variable `XSPEC_HOME` to the location where XSpec is stored and add a script invoking xspec.sh in `/usr/bin`.
+To make the XSpec script more portable and invoke it from anywhere, add a script invoking `xspec.sh` in `/usr/bin`. To move `xspec.sh` out of the XSpec installation directory, you must set the environment variable `XSPEC_HOME` to the location where XSpec is stored.
