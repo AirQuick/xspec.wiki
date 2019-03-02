@@ -11,6 +11,7 @@
 * [[Running Scenarios]]
 * [[Code Coverage]]
 * [[XML Catalog support]]
+* [[Environment Variables]]
 
 **XQuery**
 * [[Getting Started with XSpec and XQuery]]
@@ -35,7 +36,6 @@
 
 **Under the hood**
 * [[How XSpec works]]
-* [[Environment Variables]]
 * [[Release Workflow]]
 * [[Deploy XSpec artifact to Maven Central]]
 * [[How to Run the Test Suite Locally]]
