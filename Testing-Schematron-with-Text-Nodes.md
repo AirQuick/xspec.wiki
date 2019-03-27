@@ -111,3 +111,14 @@ passed: 2 / pending: 0 / failed: 0 / total: 2
 This time the 2nd `expect-report` is successful.
 
 Also note that SchXslt visits text nodes by default. You don't need to set global `x:param` in XSpec. That's why in the above example, `test1.xspec` (not `test2.xspec`) is used.
+
+On Ant, specify the Schematron implemenation via Ant properties:
+
+```console
+C:\test>ant -buildfile "...\build.xml" -lib "...\saxon9he.jar" -Dtest.type=s -Dxspec.xml="...\test1.xspec" -Dxspec.schematron.preprocessor.step1="C:\schxslt-1.0\src\main\resources\xslt\include.xsl" -Dxspec.schematron.preprocessor.step2="C:\schxslt-1.0\src\main\resources\xslt\expand.xsl" -Dxspec.schematron.preprocessor.step3="C:\schxslt-1.0\src\main\resources\xslt\compile-for-svrl.xsl"
+...
+     [java] report above-mentioned info
+     [java] report above-mentioned info /conbody[1]/p[1]/text()[1]
+...
+     [xslt] passed: 2 / pending: 0 / failed: 0 / total: 2
+```
