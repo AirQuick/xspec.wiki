@@ -19,6 +19,7 @@
 **Schematron**
 * [[Getting Started with XSpec and Schematron]]
 * [[Writing Scenarios for Schematron]]
+* [[Testing Schematron with Text Nodes]]
 
 **Tools Integration**
 * [[Running with Oxygen]]
