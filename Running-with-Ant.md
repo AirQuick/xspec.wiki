@@ -191,7 +191,10 @@ The useful properties are listed below.
 | `saxon.custom.options` | Command-line arguments passed to Saxon. For example, `-expand:off -val:lax`. This property takes effect only when running the test. It has no effect when compiling the test or formatting the test result. **Optional**. |
 | `xspec.result.html` | File path of the test result HTML. **Optional**: the default value is `[XSpec test file name without suffix]-result.html` file in the directory specified by `xspec.dir` property. |
 | `xspec.coverage.enabled` | Value `true` to enable [code coverage](Code-Coverage). **Optional**: the default value is `false`. |
-| `xspec.coverage.html` | File path of the coverage report HTML. **Optional**: the default value is  `[XSpec test file name without suffix]-coverage.html` file in the directory specified by `xspec.dir` property. |
+| `xspec.coverage.html` | File path of the coverage report HTML. **Optional**: the default value is `[XSpec test file name without suffix]-coverage.html` file in the directory specified by `xspec.dir` property. |
+| `xspec.schematron.preprocessor.step1` | File path of an XSLT for the 1st step of compiling a Schematron schema. **Optional**: the default value is adapted to the Schematron implementation bundled with XSpec. |
+| `xspec.schematron.preprocessor.step2` | File path of an XSLT for the 2nd step of compiling a Schematron schema. **Optional**: the default value is adapted to the Schematron implementation bundled with XSpec. |
+| `xspec.schematron.preprocessor.step3` | File path of an XSLT for the 3rd step of compiling a Schematron schema. **Optional**: the default value is adapted to the Schematron implementation bundled with XSpec. |
 
 ## Additional jar libraries
 
