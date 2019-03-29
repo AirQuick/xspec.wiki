@@ -431,6 +431,12 @@ XSpec keeps a whitespace-only text node intact only when one of the following co
       <pre>&#x09;&#x0A;&#x0D;&#x20;</pre>
     </x:param>
   ```
+* Its parent element is `x:text`. For example,
+  ```xml
+  <x:expect label="Expects a whitespace-only text node">
+    <x:text>&#x09;&#x0A;&#x0D;&#x20;</x:text>
+  </x:expect>
+  ```
 * It's in a document loaded via `@href`. For example,
   ```xml
   <x:param href="space.xml" />
