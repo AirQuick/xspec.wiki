@@ -91,7 +91,7 @@ The 2nd `expect-report` still fails, because it has `@location` and the *skeleto
 
 To get `@location` work with text nodes, you have to fix the *skeleton* Schematron implementation privately or use another implementation of Schematron.
 
-For example, you can use another Schematron implementation called [SchXslt](https://github.com/dmj/schxslt):
+For example, you can use another Schematron implementation called [SchXslt](https://github.com/schxslt/schxslt):
 
 ```console
 C:\test>set SCHEMATRON_XSLT_INCLUDE=C:\schxslt-1.0\src\main\resources\xslt\include.xsl
