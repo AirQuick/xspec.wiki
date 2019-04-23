@@ -379,7 +379,7 @@ Note that global parameters and global variables in your stylesheet are evaluate
 ```xml
 <xsl:stylesheet ...>
    <xsl:param name="p" select="foo" />
-   <xsl:variable name="v" select="//bar" />
+   <xsl:variable name="v" select="base-uri()" />
 ```
 
 `$p` and `$v` rely on `.` to exist. Testing this stylesheet will fail, unless you supply `<x:param name="p">` and `<x:param name="v">` in XSpec.
