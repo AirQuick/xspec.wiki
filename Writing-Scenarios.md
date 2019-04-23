@@ -374,6 +374,16 @@ With the current implementation, it isn't possible to have different scenarios u
 </xsl:template>
 ```
 
+Note that global parameters and global variables in your stylesheet are evaluated without context item. (`.` is absent.) For example:
+
+```xml
+<xsl:stylesheet ...>
+   <xsl:param name="p" select="foo" />
+   <xsl:variable name="v" select="//bar" />
+```
+
+`$p` and `$v` rely on `.` to exist. Testing this stylesheet will fail, unless you supply `<x:param name="p">` and `<x:param name="v">` in XSpec.
+
 ## Attributes in Content
 
 Attribute values in user content (such as `x:param` and `x:context`) work as [AVT](https://www.w3.org/TR/xslt20/#attribute-value-templates).
