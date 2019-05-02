@@ -269,6 +269,8 @@ You can also combine the `test` attribute with the content of the `x:expect` ele
 </x:scenario>
 ```
 
+Depending on the result, the context item (`.`) in the `test` attribute may not always exist and may be different from what you expect. In the `test` attribute, if you like to inspect the result as is, use `$x:result` instead of the context item (`.`).
+
 ## Nesting Scenarios
 
 You can nest scenarios inside each other. The nested scenarios inherit the context or call from its ancestor scenarios. All the scenarios in a particular tree have to be of the same type (matching, function or named). Usually only the lowest level of the scenarios will contain any expectations. Here's an example:
