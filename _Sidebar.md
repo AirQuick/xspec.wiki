@@ -41,3 +41,4 @@
 * [[Deploy XSpec artifact to Maven Central]]
 * [[How to Run the Test Suite Locally]]
 * [[Presentations and demos on XSpec]]
+* [[Related Projects]]
