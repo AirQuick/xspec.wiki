@@ -34,7 +34,7 @@ Scenarios fall into four main types:
 - [matching scenarios](#matching-scenarios) describe the result of applying templates to a node in a particular mode (and with particular parameters)
 - [function scenarios](#function-scenarios) describe the results of calling a particular function with particular arguments
 - [named scenarios](#named-scenarios) describe the results of calling a particular named template with particular parameters
-- Schematron scenarios, covered in [Writing Scenarios for Schematron](https://github.com/xspec/xspec/wiki/Writing-Scenarios-for-Schematron)
+- Schematron scenarios, covered in [Writing Scenarios for Schematron](Writing-Scenarios-for-Schematron)
 
 ## Matching Scenarios
 
