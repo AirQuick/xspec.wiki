@@ -3,7 +3,7 @@
 [BaseX](http://basex.org/) is an open source XML database engine and XPath/XQuery 3.1 processor. BaseX can be run as [standalone](http://docs.basex.org/wiki/Standalone_Mode), [web application](http://docs.basex.org/wiki/Web_Application), [database server](http://docs.basex.org/wiki/Database_Server), [GUI application](http://docs.basex.org/wiki/Graphical_User_Interface), etc. 
 
 ## Dependencies
-In order to run XSpec tests with BaseX an XProc implementation needs to be installed first. [XML Calabash](http://xmlcalabash.com/) is used here as an example, follow [these instructions](https://github.com/xspec/xspec/wiki/Running-with-XProc) to set up XML Calabash and store the XML Calabash jar file in a local directory (e.g. `~/xml/xmlcalabash` for Linux/MacOS or `C:\xmlcalabash` for Windows). 
+In order to run XSpec tests with BaseX an XProc implementation needs to be installed first. [XML Calabash](http://xmlcalabash.com/) is used here as an example, follow [these instructions](Running-with-XProc) to set up XML Calabash and store the XML Calabash jar file in a local directory (e.g. `~/xml/xmlcalabash` for Linux/MacOS or `C:\xmlcalabash` for Windows). 
 
 ## Run an XSpec test for XQuery with BaseX standalone
 
