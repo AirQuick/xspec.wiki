@@ -8,6 +8,7 @@
 - [Nesting Scenarios](#nesting-scenarios)
 - [Focusing Your Efforts](#focusing-your-efforts)
 - [Global Parameters](#global-parameters)
+- [XSpec Variables](#xspec-variables)
 - [Attributes in Content](#attributes-in-content)
 - [Whitespace-only Text Nodes](#whitespace-only-text-nodes)
 
@@ -386,6 +387,69 @@ Note that global parameters and global variables in your stylesheet are evaluate
 ```
 
 `$p` and `$v` rely on `.` to exist. Testing this stylesheet will fail, unless you supply `<x:param name="p">` and `<x:param name="v">` in XSpec.
+
+## XSpec Variables
+
+You can define variables that are specific to your XSpec description document, as opposed to overrides of variables in the code you are testing. Reasons for using XSpec variables can include reusing data within the XSpec file and naming intermediate results for clarity.
+
+To define an XSpec variable, use the `x:variable` element as a child of `x:description` or `x:scenario`. Each variable has a required `name` attribute. Consider putting XSpec variable names in your own namespace, although doing so is not required. To specify a data type, use the optional `as` attribute.
+
+Define the value of the variable using one of these approaches:
+
+- Use the `select` attribute alone to provide an XPath expression that specifies the value
+- Use attributes `href` and, optionally, `select` to point to a node in an existing document
+- Embed XML within the `x:variable` element
+- Embed XML within the `x:variable` element and select a node within that XML using the `select` attribute 
+
+Here are some examples of variable definitions, assuming you have bound a namespace to the prefix `myv`.
+
+```xml
+<x:variable name="myv:mystring" select="'text'" as="xs:string"/>
+<x:variable name="myv:mydoc" href="mydoc.xml" as="document-node()?"/>
+<x:variable name="myv:mysections" href="mydoc.xml" select="//section" as="element()*"/>
+<x:variable name="myv:mypara" as="element(p)">
+  <p><span>text</span></p>
+</x:variable>
+<x:variable name="myv:myspan" select="//span" as="element(span)">
+  <p><span>text</span></p>
+</x:variable>
+```
+
+After defining a variable, you can refer to it by name (prefixed with `$`) in XPath expressions in the same XSpec file. Valid locations where you can refer to XSpec variables include:
+
+- `select` attribute in `x:context`, `x:param`, `x:expect`, and `x:variable`
+- `test` attribute in `x:expect`
+- An attribute value template in user content, such as `<x:context><mycontext role="{$myv:myvariable}"/></x:context>`
+
+Here is an example showing several references to XSpec variables. The example assumes you have declared namespaces (with prefixes `my` for code, `myv` for XSpec variables, and `db` for elements in the XML content), defined the `my:select-figure` function, and created a suitable `mydoc.xml` XML document with a section containing several child `figure` elements.
+
+```xml
+<x:scenario label="select-figure function">
+  <x:variable name="myv:topic" as="element(db:section)"
+    href="mydoc.xml" select="//db:section[@xml:id = 'topicwithimages']"/>
+  <x:scenario label="with one nonempty argument">
+    <x:call function="my:select-figure">
+      <x:param select="$myv:topic"/>
+      <x:param select="''"/>
+    </x:call>
+    <x:variable name="myv:last-figure" as="element(db:figure)"
+      select="($myv:topic/db:figure)[last()]"/>
+    <x:expect label="selects the last figure in the section"
+      test="deep-equal($x:result, $myv:last-figure)"/>
+  </x:scenario>
+  <x:scenario label="with two nonempty arguments">
+    <x:variable name="myv:sample-id" select="'scatterplot'" as="xs:string"/>
+    <x:call function="my:select-figure">
+      <x:param select="$myv:topic"/>
+      <x:param select="$myv:sample-id"/>
+    </x:call>
+    <x:expect label="selects the figure with specified ID"
+      select="$myv:topic/db:figure[@xml:id = $myv:sample-id]"/>
+  </x:scenario>
+</x:scenario>
+```
+
+Due to inheritance, you can refer to any XSpec variables that are defined in the same scenario, an ancestor scenario, or at the top level.
 
 ## Attributes in Content
 
