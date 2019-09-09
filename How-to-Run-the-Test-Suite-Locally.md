@@ -107,7 +107,7 @@ Alternatively you can run the test suite on oXygen.
 
 ### End-to-end tests
 ```winbatch
-test\end-to-end\run-e2e-tests.cmd
+end-to-end\run-e2e-tests.cmd
 ```
 
 This test suite ensures that `test\end-to-end\cases\*.xspec` files produce the report files as expected on Schematron/XQuery/XSLT. See [README](https://github.com/xspec/xspec/tree/master/test/end-to-end) for details.
