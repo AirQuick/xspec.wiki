@@ -136,4 +136,71 @@ Alternatively you can run the test suite on oXygen.
 
 ## Linux/MacOS
 
-TO BE DONE (feel free to contribute)
+The configuration and the steps to run the test suite are similar to [Windows](#Windows).
+
+You need one more dependency:
+
+* [Bats](https://github.com/bats-core/bats-core)
+
+Check the dependencies with the following commands:
+
+```bash
+# check Bats
+bats --version
+
+# check Java
+java -version
+
+# check Saxon
+java -cp "${SAXON_JAR}" net.sf.saxon.Version
+
+# check ant
+ant -version
+
+# check XML Calabash
+java -jar "${XMLCALABASH_JAR}"
+
+# check XML Resolver
+java -cp "${XML_RESOLVER_JAR}" org.apache.xml.resolver.Version
+
+# check Jing
+java -jar "${JING_JAR}"
+
+# check BaseX
+java -jar "${BASEX_JAR}"
+
+# check BaseX server start and stop
+$(dirname -- "${BASEX_JAR}")/bin/basexhttp -S
+$(dirname -- "${BASEX_JAR}")/bin/basexhttpstop
+```
+
+Navigate to the directory `test`, and run the following scripts for executing the full test suite:
+
+### Bats tests
+
+```console
+$ ./run-bats.sh
+...
+75 tests, 0 failures
+```
+
+### XSpec tests
+
+```console
+$ ./run-xspec-tests-ant.sh
+Buildfile: .../xspec/test/ant/build.xml
+...
+BUILD SUCCESSFUL
+Total time: 3 minutes 55 seconds
+```
+
+### End-to-end tests
+
+```console
+$ ./end-to-end/run-e2e-tests.sh
+Buildfile: .../xspec/test/end-to-end/ant/run-e2e-tests/build.xml
+...
+BUILD SUCCESSFUL
+Total time: 2 minutes 31 seconds
+```
+
