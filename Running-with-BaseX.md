@@ -57,3 +57,36 @@ In order to run XSpec tests with BaseX an XProc implementation needs to be insta
 	INFO : src/harnesses/harness-lib.xpl:267:45:passed: 1 / pending: 0 / failed: 0 / total: 1
     ```
    And the HTML report file is created in the location specified by `-o result=`.
+
+## Run an XSpec test for XQuery with BaseX server
+
+To run XSpec with BaseX server using its RESTful API, run XProc just like [the steps with BaseX standalone](#run-an-xspec-test-for-xquery-with-basex-standalone) but with these differences:
+
+* Instead of `basex-jar` parameter, provide `endpoint`, `username`, `password` and `auth-method`
+* Instead of `basex-standalone-xquery-harness.xproc` harness, use `basex-server-xquery-harness.xproc`
+
+For Linux/MacOS:
+```bash
+java -cp ~/xml/xmlcalabash/xmlcalabash-1.1.16-97.jar com.xmlcalabash.drivers.Main \
+     -i source=tutorial/xquery-tutorial.xspec \
+     -p xspec-home=file:///home/myself/xml/xspec/ \
+     -p endpoint=http://localhost:8984/rest \
+     -p username=admin \
+     -p password=admin \
+     -p auth-method=Basic \
+     -o result=tutorial/xquery-tutorial-result.html \
+     src/harnesses/basex/basex-server-xquery-harness.xproc
+```
+
+For Windows:
+```winbatch
+java -cp C:\xmlcalabash\xmlcalabash-1.1.16-97.jar com.xmlcalabash.drivers.Main ^
+     -i source=tutorial/xquery-tutorial.xspec ^
+     -p xspec-home=file:///C:/xspec/ ^
+     -p endpoint=http://localhost:8984/rest ^
+     -p username=admin ^
+     -p password=admin ^
+     -p auth-method=Basic ^
+     -o result=tutorial/xquery-tutorial-result.html ^
+     src\harnesses\basex\basex-server-xquery-harness.xproc
+```
