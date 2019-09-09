@@ -54,6 +54,10 @@ java -jar "%JING_JAR%"
 
 rem check BaseX
 java -jar "%BASEX_JAR%"
+
+rem check BaseX server start and stop
+"%BASEX_JAR%\..\bin\basexhttp.bat" -S
+"%BASEX_JAR%\..\bin\basexhttpstop.bat"
 ```
 
 You should now be able to run the XSpec test suites on your machine. Go to the xspec directory on the branch you want to test, navigate to the directory `test`, and run the following scripts for executing the full test suite:
