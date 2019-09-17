@@ -11,6 +11,7 @@
 - [XSpec Variables](#xspec-variables)
 - [Attributes in Content](#attributes-in-content)
 - [Whitespace-only Text Nodes](#whitespace-only-text-nodes)
+- [Testing Dynamic Errors](#testing-dynamic-errors)
 
 ## Introduction
 
@@ -518,3 +519,39 @@ XSpec keeps a whitespace-only text node intact only when one of the following co
   ```xml
   <x:param href="space.xml" />
   ```
+## Testing Dynamic Errors
+
+**Coming soon. Not available yet.**
+
+With `<x:scenario catch="yes">`, its descendant-or-self scenarios will catch dynamic errors when invoking the tested module. The standard error variables including `$err:code` and `$err:description` are collected in `$x:result?err` as a map. For example, `$x:result?err?code` stores `$err:code`.  If the tested module didn't throw an error, `$x:result` contains its return items intact as usual.
+
+Using `@catch` requires XSLT 3.0 or XQuery 3.1 (*only* when you set `catch="yes"`). For Schematron, `@catch` will work just like XSLT, although it won't make sense.
+
+Stylesheet:
+```xml
+<xsl:template name="my-template-with-error">
+  <xsl:sequence
+    select="error(
+      xs:QName('error-code-of-my-template'),
+      'error description of my template',
+      ('error', 'object', 'of', 'my', 'template')
+      )" />
+</xsl:template>
+```
+
+XSpec:
+```xml
+<x:description ... xslt-version="3.0">
+  <x:scenario catch="yes" label="Testing an error">
+    <x:call template="my-template-with-error" />
+    <x:expect label="err:code" test="$x:result?err?code"
+      select="xs:QName('error-code-of-my-template')" />
+    <x:expect label="err:description" test="$x:result?err?description"
+      select="'error description of my template'" />
+    <x:expect label="err:value" test="$x:result?err?value treat as xs:string+"
+       select="'error', 'object', 'of', 'my', 'template'" />
+  </x:scenario>
+</x:scenario>
+```
+
+`@catch` is a rather new feature and its details are subject to change. Any feedback is welcome.
