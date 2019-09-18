@@ -2,6 +2,7 @@
 * [[What is XSpec]]?
 
 **Installation**
+* [[Requirements]]
 * [[Installation on Mac and Linux]]
 * [[Installation on Windows]]
 
