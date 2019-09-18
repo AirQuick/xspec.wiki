@@ -1,3 +1,9 @@
+## Requirements
+
+Make sure [requirements](requirements) are complete.
+
+## Installation
+
 For this installation the Saxon JAR (e.g. `saxon9he.jar`) is assumed to be in `C:\saxon`. 
 
 1. Clone the master branch of XSpec from GitHub:
