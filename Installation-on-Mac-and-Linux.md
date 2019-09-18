@@ -1,5 +1,3 @@
-## Mac/Linux Installation
-
 For this installation the Saxon JAR (e.g. `saxon9he.jar`) is assumed to be in `~/saxon`. 
 
 1. Clone the master branch of XSpec from GitHub:
