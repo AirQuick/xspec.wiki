@@ -1,4 +1,23 @@
-XSpec requires [Java JRE](https://docs.oracle.com/goldengate/1212/gg-winux/GDRAD/java.htm#BGBFJHAB) and the Saxon XSLT and XQuery processor. Saxon can be downloaded from:
+## Java
+
+XSpec requires Java Runtime Environment.
+
+XSpec is tested on Java 8.
+
+
+## Saxon
+
+XSpec requires Saxon XSLT and XQuery processor running on Java.
+
+Saxon can be downloaded from:
 
 - [Saxon HE](http://sourceforge.net/projects/saxon/files/Saxon-HE) (open source)
 - [Saxon PE/EE](http://saxonica.com/download/download_page.xml) (commercial products)
+
+XSpec is tested on Saxon 9.9, 9.8 and 9.7.
+
+### Saxon 9.7 (or less) is deprecated
+
+XSpec is not fully tested on Saxon 9.7.
+
+For the moment, XSpec is partially tested on 9.7. However, at some point in the near future, XSpec will stop being tested at all on 9.7. It is highly likely XSpec will stop functioning on 9.7 HE then.
