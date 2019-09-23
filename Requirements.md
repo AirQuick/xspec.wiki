@@ -2,7 +2,7 @@
 
 XSpec requires Java Runtime Environment.
 
-XSpec is tested on Java 8.
+XSpec is tested on Java 8 (recommended) and 11.
 
 
 ## Saxon
@@ -14,7 +14,7 @@ Saxon can be downloaded from:
 - [Saxon HE](http://sourceforge.net/projects/saxon/files/Saxon-HE) (open source)
 - [Saxon PE/EE](http://saxonica.com/download/download_page.xml) (commercial products)
 
-XSpec is tested on Saxon 9.9, 9.8 and 9.7.
+XSpec is tested on Saxon 9.9 (recommended), 9.8 and 9.7.
 
 ### Saxon 9.7 (or less) is deprecated
 
