@@ -28,36 +28,44 @@ XML_RESOLVER_JAR | C:\xml-commons-resolver-1.2\xml-resolver-1.2.jar |
 JING_JAR | C:\jing\jing.jar |
 BASEX_JAR | C:\basex\BaseX.jar |
 
-You can check that the dependencies are installed correctly with the following commands from the Windows command line:
+You can check that the dependencies are installed correctly with `test\ci\print-env.cmd` from the Windows command line:
 
-```winbatch
-rem check values of all environment variables
-set
+(Some lines omitted for brevity.)
 
-rem check Java
-java -version
+```console
+C:\xspec>test\ci\print-env.cmd
 
-rem check Saxon
-java -cp "%SAXON_JAR%" net.sf.saxon.Version
+=== Print Java version
+openjdk version "1.8.0_222"
 
-rem check ant
-ant -version
+=== Print Ant version
+Apache Ant(TM) version 1.10.5 compiled on July 10 2018
 
-rem check XML Calabash
-java -jar "%XMLCALABASH_JAR%"
+=== Print Saxon version
+SAXON-HE 9.9.1.5J from Saxonica (build 090514)
 
-rem check XML Resolver
-java -cp "%XML_RESOLVER_JAR%" org.apache.xml.resolver.Version
+=== Check XML Calabash
+XML Calabash version 1.1.27, an XProc processor.
 
-rem check Jing
-java -jar "%JING_JAR%"
+=== Print XML Resolver version
+XmlResolver 1.2
 
-rem check BaseX
-java -jar "%BASEX_JAR%"
+=== Check Jing
+Jing version 20181222
 
-rem check BaseX server start and stop
-"%BASEX_JAR%\..\bin\basexhttp.bat" -S
-"%BASEX_JAR%\..\bin\basexhttpstop.bat"
+=== Check BaseX
+BaseX 8.6.4 [Standalone]
+
+=== Check BaseX server start and stop
+HTTP Server was started (port: 8984).
+HTTP Server was stopped (port: 8984).
+
+=== Print environment variables
+BASEX_JAR=C:\Users\VSSADM~1\AppData\Local\Temp\xspec\basex\basex\BaseX.jar
+JING_JAR=C:\Users\VSSADM~1\AppData\Local\Temp\xspec\jing\jing.jar
+SAXON_JAR=C:\Users\VSSADM~1\AppData\Local\Temp\xspec\saxon\saxon9he.jar
+XMLCALABASH_JAR=C:\Users\VSSADM~1\AppData\Local\Temp\xspec\xmlcalabash\xmlcalabash-1.1.27-99\xmlcalabash-1.1.27-99.jar
+XML_RESOLVER_JAR=C:\Users\VSSADM~1\AppData\Local\Temp\xspec\xml-resolver\resolver.jar
 ```
 
 You should now be able to run the XSpec test suites on your machine. Go to the xspec directory on the branch you want to test, navigate to the directory `test`, and run the following scripts for executing the full test suite:
@@ -142,36 +150,48 @@ You need one more dependency:
 
 * [Bats](https://github.com/bats-core/bats-core)
 
-Check the dependencies with the following commands:
+Check the dependencies with `test/ci/print-env.sh`:
 
-```bash
-# check Bats
-bats --version
 
-# check Java
-java -version
+(Some lines omitted for brevity.)
 
-# check Saxon
-java -cp "${SAXON_JAR}" net.sf.saxon.Version
+```console
+$ ./test/ci/print-env.sh
 
-# check ant
-ant -version
+=== Print Java version
+java version "1.8.0_151"
 
-# check XML Calabash
-java -jar "${XMLCALABASH_JAR}"
+=== Print Ant version
+Apache Ant(TM) version 1.10.5 compiled on July 10 2018
 
-# check XML Resolver
-java -cp "${XML_RESOLVER_JAR}" org.apache.xml.resolver.Version
+=== Print Saxon version
+SAXON-HE 9.9.1.5J from Saxonica (build 090514)
 
-# check Jing
-java -jar "${JING_JAR}"
+=== Check XML Calabash
+XML Calabash version 1.1.27, an XProc processor.
 
-# check BaseX
-java -jar "${BASEX_JAR}"
+=== Print XML Resolver version
+XmlResolver 1.2
 
-# check BaseX server start and stop
-$(dirname -- "${BASEX_JAR}")/bin/basexhttp -S
-$(dirname -- "${BASEX_JAR}")/bin/basexhttpstop
+=== Check Jing
+Jing version 20181222
+
+=== Check BaseX
+BaseX 8.6.4 [Standalone]
+
+=== Check BaseX server start and stop
+HTTP Server was started (port: 8984).
+HTTP Server was stopped (port: 8984).
+
+=== Print Bats version
+Bats 0.4.0
+
+=== Print environment variables
+JING_JAR=/tmp/xspec/jing/jing.jar
+XMLCALABASH_JAR=/tmp/xspec/xmlcalabash/xmlcalabash-1.1.27-99/xmlcalabash-1.1.27-99.jar
+XML_RESOLVER_JAR=/tmp/xspec/xml-resolver/resolver.jar
+BASEX_JAR=/tmp/xspec/basex/basex/BaseX.jar
+SAXON_JAR=/tmp/xspec/saxon/saxon9he.jar
 ```
 
 Navigate to the directory `test`, and run the following scripts for executing the full test suite:
