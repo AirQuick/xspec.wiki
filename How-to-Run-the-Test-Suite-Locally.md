@@ -150,6 +150,14 @@ You need one more dependency:
 
 * [Bats](https://github.com/bats-core/bats-core)
 
+```shell
+# for XSpec
+sudo apt install default-jre
+
+# for testing XSpec
+sudo apt install bats
+```
+
 Check the dependencies with `test/ci/print-env.sh`:
 
 
