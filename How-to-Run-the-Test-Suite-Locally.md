@@ -136,12 +136,6 @@ Alternatively you can run the test suite on oXygen.
 1. Open `test\end-to-end\ant\run-e2e-tests\build.xml` in oXygen.
 1. In the **Transformation Scenarios** pane, select **ANT (with Saxon 9 EE XSLT support)** and apply it. (You may want to duplicate it and set `-silent` in **Additional arguments**.)
 
-### Tips
-* Do not try to run all the test suite commands in parallel in multiple shell windows, as the commands can interfere with each other.
-* Do not press Ctrl+c before the tests finish running. That could cause intermediate files to remain in your workspace, which could cause your next test run to fail.
-* If you earlier ran tests manually without removing the temporary `xspec\test\xspec` folder for intermediate files (e.g., because you wanted to examine those files), then remove the inner `xspec` folder before running the test suite as described in this topic. Otherwise, the temporary folder still in place from before can interfere with the test suite process.
-* If you have in-progress test files with file names ending with `.xspec`, they might get run as part of the test suite. If you expect them to fail and don't want those failures to interfere with the test suite results, you can mark failing scenarios as pending or rename the files to avoid ending with `.xspec`.
-
 ## Linux/MacOS
 
 The configuration and the steps to run the test suite are similar to [Windows](#Windows).
@@ -231,4 +225,10 @@ Buildfile: .../xspec/test/end-to-end/ant/run-e2e-tests/build.xml
 BUILD SUCCESSFUL
 Total time: 2 minutes 31 seconds
 ```
+
+## Tips
+* Do not try to run all the test suite commands in parallel in multiple shell windows, as the commands can interfere with each other.
+* Do not press Ctrl+c before the tests finish running. That could cause intermediate files to remain in your workspace, which could cause your next test run to fail.
+* If you earlier ran tests manually without removing the temporary `xspec/test/xspec` folder for intermediate files (e.g., because you wanted to examine those files), then remove the inner `xspec` folder before running the test suite as described in this topic. Otherwise, the temporary folder still in place from before can interfere with the test suite process.
+* If you have in-progress test files with file names ending with `.xspec`, they might get run as part of the test suite. If you expect them to fail and don't want those failures to interfere with the test suite results, you can mark failing scenarios as pending or rename the files to avoid ending with `.xspec`.
 
