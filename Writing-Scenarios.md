@@ -521,8 +521,6 @@ XSpec keeps a whitespace-only text node intact only when one of the following co
   ```
 ## Testing Dynamic Errors
 
-**Coming soon. Not available yet.**
-
 With `<x:scenario catch="yes">`, its descendant-or-self scenarios will catch dynamic errors when invoking the tested module. The standard error variables including `$err:code` and `$err:description` are collected in `$x:result?err` as a map. For example, `$x:result?err?code` stores `$err:code`.  If the tested module didn't throw an error, `$x:result` contains its return items intact as usual.
 
 Using `@catch` requires XSLT 3.0 or XQuery 3.1 (*only* when you set `catch="yes"`). For Schematron, `@catch` will work just like XSLT, although it won't make sense.
