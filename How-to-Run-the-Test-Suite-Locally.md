@@ -28,6 +28,21 @@ XML_RESOLVER_JAR | C:\xml-commons-resolver-1.2\xml-resolver-1.2.jar |
 JING_JAR | C:\jing\jing.jar |
 BASEX_JAR | C:\basex\BaseX.jar |
 
+To download the dependencies and set up the required environment variables for the current command prompt, you can use `test\ci\install-deps.cmd` (requires Windows 10 1803 or later):
+
+```winbatch
+rem Specify versions...
+set ANT_VERSION=1.10.5
+set SAXON_VERSION=9.9.1-5
+set JING_VERSION=20181222
+set XMLCALABASH_VERSION=1.1.27-99
+set BASEX_VERSION=8.6.4
+
+rem ...and install test dependencies for this command prompt
+test\ci\install-deps.cmd
+```
+
+
 You can check that the dependencies are installed correctly with `test\ci\print-env.cmd` from the Windows command line:
 
 (Some lines omitted for brevity.)
@@ -152,8 +167,24 @@ sudo apt install default-jre
 sudo apt install bats
 ```
 
-Check the dependencies with `test/ci/print-env.sh`:
+To download the dependencies and set up the required environment variables for the current terminal, you can use `test/ci/install-deps.sh`:
 
+```shell
+# for downloading test dependency
+sudo apt install curl
+
+# Specify versions...
+ANT_VERSION=1.10.5
+SAXON_VERSION=9.9.1-5
+JING_VERSION=20181222
+XMLCALABASH_VERSION=1.1.27-99
+BASEX_VERSION=8.6.4
+
+# ...and install test dependencies for this terminal
+source ./test/ci/install-deps.sh
+```
+
+Check the dependencies with `test/ci/print-env.sh`:
 
 (Some lines omitted for brevity.)
 
