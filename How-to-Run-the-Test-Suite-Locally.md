@@ -185,7 +185,7 @@ XML_RESOLVER_JAR=C:\Users\VSSADM~1\AppData\Local\Temp\xspec\xml-resolver\resolve
 After installing the [prerequisites](#installing-prerequisites) and the [dependencies](#installing-dependencies), you should now be able to run the XSpec test suites on your machine. Go to the xspec directory on the branch you want to test, navigate to the directory `test`, and run the following scripts for executing the full test suite:
 
 - [Bats tests](#bats-tests)
-- [XSpec tests](#xspec-test)
+- [XSpec tests](#xspec-tests)
 - [End-to-end tests](#end-to-end-tests)
 
 ### Bats tests
