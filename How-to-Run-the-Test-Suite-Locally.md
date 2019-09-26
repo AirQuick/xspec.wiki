@@ -63,7 +63,7 @@ BASEX_JAR | /tmp/basex/BaseX.jar | C:\basex\BaseX.jar |
 
 ### Linux/MacOS
 
-To download the dependencies and set up the required environment variables for the current terminal, you can use `test/ci/install-deps.sh`:
+To download the dependencies and set up the required environment variables for the current terminal, you can use `test/ci/install-deps.sh`. Be sure to run it with `source`:
 
 ```shell
 # for downloading test dependency
