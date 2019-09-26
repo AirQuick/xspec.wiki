@@ -13,7 +13,7 @@ XSpec is automatically tested via Travis, Azure Pipelines and AppVeyor every tim
 
 As always, Java Runtime Environment must be installed.
 
-#### Linux/MacOS
+#### Linux
 
 ```shell
 sudo apt install default-jre
@@ -27,7 +27,7 @@ Download the installer from [Java SE Runtime Environment 8](https://www.oracle.c
 
 For Linux/MacOS, you need [Bats](https://github.com/bats-core/bats-core):
 
-#### Linux/MacOS
+#### Linux
 
 ```shell
 sudo apt install bats
