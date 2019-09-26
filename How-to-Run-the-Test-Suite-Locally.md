@@ -1,5 +1,12 @@
 XSpec is automatically tested via Travis, Azure Pipelines and AppVeyor every time a pull request is submitted or merged into the master branch. Contributors can also run the test suite locally before submitting a pull request, this usually avoids breaking tests and speeds up the review process. 
 
+## Contents
+
+- [Installing Prerequisites](#installing-prerequisites)
+- [Installing Dependencies](#installing-dependencies)
+- [Running Test Suites](#running-test-suites)
+- [Tips](#tips)
+
 ## Installing Prerequisites
 
 ### Java
@@ -173,9 +180,13 @@ XMLCALABASH_JAR=C:\Users\VSSADM~1\AppData\Local\Temp\xspec\xmlcalabash\xmlcalaba
 XML_RESOLVER_JAR=C:\Users\VSSADM~1\AppData\Local\Temp\xspec\xml-resolver\resolver.jar
 ```
 
-## Running the Test Suites
+## Running Test Suites
 
-After installing the [prerequisites](#prerequisites) and the [dependencies](#dependencies), you should now be able to run the XSpec test suites on your machine. Go to the xspec directory on the branch you want to test, navigate to the directory `test`, and run the following scripts for executing the full test suite:
+After installing the [prerequisites](#installing-prerequisites) and the [dependencies](#installing-dependencies), you should now be able to run the XSpec test suites on your machine. Go to the xspec directory on the branch you want to test, navigate to the directory `test`, and run the following scripts for executing the full test suite:
+
+- [Bats tests](#bats-tests)
+- [XSpec tests](#xspec-test)
+- [End-to-end tests](#end-to-end-tests)
 
 ### Bats tests
 
