@@ -288,4 +288,7 @@ Instead of running the script, you can run the test suite on oXygen.
 * Do not press Ctrl+c before the tests finish running. That could cause intermediate files to remain in your workspace, which could cause your next test run to fail.
 * If you earlier ran tests manually without removing the temporary `xspec/test/xspec` folder for intermediate files (e.g., because you wanted to examine those files), then remove the inner `xspec` folder before running the test suite as described in this topic. Otherwise, the temporary folder still in place from before can interfere with the test suite process.
 * If you have in-progress test files with file names ending with `.xspec`, they might get run as part of the test suite. If you expect them to fail and don't want those failures to interfere with the test suite results, you can mark failing scenarios as pending or rename the files to avoid ending with `.xspec`.
-
+* By default, [XSpec tests](#xspec-tests) and [End-to-end tests](#end-to-end-tests) are multi-threaded. Multi-threading may intermingle the Ant log of different tests. To run the tests sequentially and get a straight log, specify `thread.count=1`:
+  ```winbatch
+  run-xspec-tests-ant.cmd -Dthread.count=1
+  ```
