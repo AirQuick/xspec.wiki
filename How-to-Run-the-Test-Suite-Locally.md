@@ -13,6 +13,9 @@ XSpec is automatically tested via Travis, Azure Pipelines and AppVeyor every tim
 
 As always, Java Runtime Environment must be installed.
 
+<details>
+<summary>Details</summary>
+
 #### Linux
 
 ```shell
@@ -23,9 +26,14 @@ sudo apt install default-jre
 
 Download the installer from [Java SE Runtime Environment 8](https://www.oracle.com/technetwork/java/javase/downloads/jre8-downloads-2133155.html) and run it to complete the installation.
 
+</details>
+
 ### Bats
 
 For Linux/macOS, you need [Bats](https://github.com/bats-core/bats-core):
+
+<details>
+<summary>Details</summary>
 
 #### Linux
 
@@ -36,6 +44,8 @@ sudo apt install bats
 #### Windows
 
 Bats is not necessary.
+
+</details>
 
 ## Installing Dependencies
 
@@ -65,6 +75,9 @@ BASEX_JAR | /tmp/basex/BaseX.jar | C:\basex\BaseX.jar |
 
 To download the dependencies and set up the required environment variables for the current terminal, you can use `test/ci/install-deps.sh`. Be sure to run it with `source`:
 
+<details>
+<summary>Details</summary>
+
 ```shell
 # for downloading test dependency
 sudo apt install curl
@@ -80,7 +93,12 @@ BASEX_VERSION=8.6.4
 source ./test/ci/install-deps.sh
 ```
 
+</details>
+
 Check the dependencies with `test/ci/print-env.sh`:
+
+<details>
+<summary>Details</summary>
 
 (Some lines omitted for brevity.)
 
@@ -123,9 +141,14 @@ BASEX_JAR=/tmp/xspec/basex/basex/BaseX.jar
 SAXON_JAR=/tmp/xspec/saxon/saxon9he.jar
 ```
 
+</details>
+
 ### Windows
 
 To download the dependencies and set up the required environment variables for the current command prompt, you can use `test\ci\install-deps.cmd` (requires Windows 10 1803 or later):
+
+<details>
+<summary>Details</summary>
 
 ```winbatch
 rem Specify versions...
@@ -139,8 +162,12 @@ rem ...and install test dependencies for this command prompt
 test\ci\install-deps.cmd
 ```
 
+</details>
 
 You can check that the dependencies are installed correctly with `test\ci\print-env.cmd` from the Windows command line:
+
+<details>
+<summary>Details</summary>
 
 (Some lines omitted for brevity.)
 
@@ -180,6 +207,8 @@ XMLCALABASH_JAR=C:\Users\VSSADM~1\AppData\Local\Temp\xspec\xmlcalabash\xmlcalaba
 XML_RESOLVER_JAR=C:\Users\VSSADM~1\AppData\Local\Temp\xspec\xml-resolver\resolver.jar
 ```
 
+</details>
+
 ## Running Test Suites
 
 After installing the [prerequisites](#installing-prerequisites) and the [dependencies](#installing-dependencies), you should now be able to run the XSpec test suites on your machine. Go to the xspec directory on the branch you want to test, navigate to the directory `test`, and run the following scripts for executing the full test suite:
@@ -192,6 +221,9 @@ After installing the [prerequisites](#installing-prerequisites) and the [depende
 
 This test suite ensures that XSpec behaves as expected under specific conditions.
 If you are missing a dependency, the test suite should be able to tell you what is missing or skip some tests.
+
+<details>
+<summary>Details</summary>
 
 #### Linux/macOS
 
@@ -213,11 +245,16 @@ C:\xspec\test>run-bats.cmd
 EXIT_CODE=0
 ```
 
+</details>
+
 ### XSpec tests
 
 This test suite ensures that `test/*.xspec` files produce no Failure result on Schematron/XQuery/XSLT, which ensures there is no regression in the core logic of XSpec (`src/compiler` in particular). See [README](https://github.com/xspec/xspec/tree/master/test/ant) for details.
 
 It should end with `BUILD SUCCESSFUL`.
+
+<details>
+<summary>Details</summary>
 
 #### Linux/macOS
 
@@ -247,11 +284,16 @@ Instead of running the script, you can run the test suite on oXygen.
 1. Open `test/ant/build.xml` in oXygen.
 1. In the **Transformation Scenarios** pane, select **ANT (with Saxon 9 EE XSLT support)** and apply it. (You may want to duplicate it and set `-silent` in **Additional arguments**.)
 
+</details>
+
 ### End-to-end tests
 
 This test suite ensures that `test\end-to-end\cases\*.xspec` files produce the report files as expected on Schematron/XQuery/XSLT. See [README](https://github.com/xspec/xspec/tree/master/test/end-to-end) for details.
 
 It should end with `BUILD SUCCESSFUL`.
+
+<details>
+<summary>Details</summary>
 
 #### Linux/macOS
 
@@ -280,6 +322,8 @@ Instead of running the script, you can run the test suite on oXygen.
 
 1. Open `test/end-to-end/ant/run-e2e-tests/build.xml` in oXygen.
 1. In the **Transformation Scenarios** pane, select **ANT (with Saxon 9 EE XSLT support)** and apply it. (You may want to duplicate it and set `-silent` in **Additional arguments**.)
+
+</details>
 
 ## Tips
 * Windows virtual machines for various hypervisers including [VirtualBox](https://www.virtualbox.org/) are available for testing. They are valid for 90 days and can be downloaded at the [Microsoft website](https://developer.microsoft.com/en-us/microsoft-edge/tools/vms/).
