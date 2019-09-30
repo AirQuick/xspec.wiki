@@ -25,7 +25,7 @@ Download the installer from [Java SE Runtime Environment 8](https://www.oracle.c
 
 ### Bats
 
-For Linux/MacOS, you need [Bats](https://github.com/bats-core/bats-core):
+For Linux/macOS, you need [Bats](https://github.com/bats-core/bats-core):
 
 #### Linux
 
@@ -52,7 +52,7 @@ Download and extract them. When available, it is recommended to download and ext
 
 Once all the dependencies are extracted in their own directories, the corresponding environment variables need to be set as in the table below (example values are provided):
 
-Variable name | Example variable value (Linux/MacOS) | Example variable value (Windows) |
+Variable name | Example variable value (Linux/macOS) | Example variable value (Windows) |
 --- | --- | --- |
 PATH | **/tmp/apache-ant-1.9.8/bin**:/other/paths | **C:\apache-ant-1.9.8\bin**;C:\other\paths | 
 SAXON_JAR | /tmp/saxon/saxon9he.jar | C:\saxon\saxon9he.jar |
@@ -61,7 +61,7 @@ XML_RESOLVER_JAR | /tmp/xml-commons-resolver-1.2/xml-resolver-1.2.jar | C:\xml-c
 JING_JAR | /tmp/jing/jing.jar | C:\jing\jing.jar |
 BASEX_JAR | /tmp/basex/BaseX.jar | C:\basex\BaseX.jar |
 
-### Linux/MacOS
+### Linux/macOS
 
 To download the dependencies and set up the required environment variables for the current terminal, you can use `test/ci/install-deps.sh`. Be sure to run it with `source`:
 
@@ -193,7 +193,7 @@ After installing the [prerequisites](#installing-prerequisites) and the [depende
 This test suite ensures that XSpec behaves as expected under specific conditions.
 If you are missing a dependency, the test suite should be able to tell you what is missing or skip some tests.
 
-#### Linux/MacOS
+#### Linux/macOS
 
 ```console
 $ ./run-bats.sh
@@ -219,7 +219,7 @@ This test suite ensures that `test/*.xspec` files produce no Failure result on S
 
 It should end with `BUILD SUCCESSFUL`.
 
-#### Linux/MacOS
+#### Linux/macOS
 
 ```console
 $ ./run-xspec-tests-ant.sh
@@ -253,7 +253,7 @@ This test suite ensures that `test\end-to-end\cases\*.xspec` files produce the r
 
 It should end with `BUILD SUCCESSFUL`.
 
-#### Linux/MacOS
+#### Linux/macOS
 
 ```console
 $ ./end-to-end/run-e2e-tests.sh
