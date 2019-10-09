@@ -98,6 +98,16 @@ Although not required, it is helpful if the `assert` and `report` elements in th
 
 It is good practice to test each Schematron `assert` and `report` at least twice: once using XML that is valid according to the rule and once using XML that should cause the `assert` or `report` to be thrown (XML that is invalid according to the rule). Use `x:expect-not-assert` and `x:expect-not-report` to verify that a Schematron passes validation on XML that is valid according to the `assert` or `report`. Use `x:expect-assert` and `x:expect-report` to verify that a Schematron identifies XML that causes the `assert` or `report` to be thrown (XML that is invalid according to the rule). 
 
+`@count` can be used to describe the number of times an `assert` or `report` is expected to be thrown.
+For example, if you expect one specific `assert` and no other `assert` to be thrown, you would write:
+
+```xml
+<x:scenario label="Only unknown-pi assert should be thrown">
+  <x:expect-assert id="unknown-pi" />
+  <x:expect-assert count="1" />
+</x:scenario>
+```
+
 Scenarios can be imported from a separate file. This allows more flexibility for organizing your test cases. To import scenarios from another file use the `x:import` element and specify the XSpec file to import using the `href` attribute:
 
 ```xml
