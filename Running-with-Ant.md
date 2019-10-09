@@ -19,10 +19,10 @@ XSpec **requires Ant 1.9.1 or later**.
 
 To run XSpec from within your Ant build file, the essential step is to tell Ant where to find XSpec's `build.xml` which contains the property and target definitions needed to run XSpec.
 
-The simplest way is to just import XSpec's file:
+The simplest way is to just include XSpec's file:
 
 ```xml
-<import file="../../xspec/build.xml" />
+<include file="../../xspec/build.xml" />
 ```
 
 When you need to override (by predefining) the [properties](#useful-properties) used in XSpec's `build.xml`, you can either:
@@ -33,10 +33,10 @@ When you need to override (by predefining) the [properties](#useful-properties) 
 ```xml
 <property name="xspec.properties" location="../../system.properties" /> 
 <property name="xspec.project.dir" location="../../xspec" /> 
-<import file="${xspec.project.dir}/build.xml" />
+<includde file="${xspec.project.dir}/build.xml" />
 ```
 
-Once `build.xml` is imported, you're ready to call the `xspec` target in XSpec's `build.xml`:
+Once `build.xml` is included/imported, you're ready to call the `xspec` target in XSpec's `build.xml`:
 
 ```xml
 <target name="test">
@@ -173,7 +173,7 @@ The XSpec `build.xml` file contains reasonable default values for the properties
 You can override the defaults by predefining the property:
 
 - On the Ant command line using `-Dname=value`
-- In a build file that imports XSpec's `build.xml`
+- In a build file that includes/imports XSpec's `build.xml`
 - In a `xspec.properties` file in the XSpec installation directory (the name of the file can be overloaded with the property `xspec.properties`)
 
 The useful properties are listed below. 
