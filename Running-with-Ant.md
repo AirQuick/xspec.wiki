@@ -25,6 +25,8 @@ The simplest way is to just include XSpec's file:
 <include file="../../xspec/build.xml" />
 ```
 
+(or use [`import`](http://ant.apache.org/manual/Tasks/import.html) if you *really* need and if you know its effect. In most cases, [`include`](http://ant.apache.org/manual/Tasks/include.html) will work just fine.)
+
 When you need to override (by predefining) the [properties](#useful-properties) used in XSpec's `build.xml`, you can either:
 
 - Define the properties individually in your own build file; or
