@@ -48,6 +48,8 @@ Once `build.xml` is included/imported, you're ready to call the `xspec` target i
 
 This runs XSpec and produces the HTML report for a single XSpec file.
 
+Note that when included/imported, the `xspec` target is usually seen prefixed with the project name (`xspec`). That's why `antcall` in the above example has `target="xspec.xspec"` instead of `target="xspec"`.
+
 Optionally you can define a [macro](https://ant.apache.org/manual/Tasks/macrodef.html) with specific properties and execute it whenever you need to run the tests.
 
 ## Running XSpec's Ant build file from the command line
