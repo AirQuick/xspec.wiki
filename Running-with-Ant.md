@@ -35,7 +35,7 @@ When you need to override (by predefining) the [properties](#useful-properties) 
 ```xml
 <property name="xspec.properties" location="../../system.properties" /> 
 <property name="xspec.project.dir" location="../../xspec" /> 
-<includde file="${xspec.project.dir}/build.xml" />
+<include file="${xspec.project.dir}/build.xml" />
 ```
 
 Once `build.xml` is included/imported, you're ready to call the `xspec` target in XSpec's `build.xml`:
