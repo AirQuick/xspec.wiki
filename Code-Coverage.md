@@ -4,14 +4,7 @@ According to [Wikipedia](https://en.wikipedia.org/wiki/Code_coverage), code cove
 
 ## Requirements
 
-Code coverage in XSpec requires the following dependencies to work properly:
-
-- [Saxon-EE or PE, version 9.5 or later](http://www.saxonica.com/download/download_page.xml) - code coverage makes use of extension functions which are only available with [Saxon-EE or PE](http://www.saxonica.com/html/documentation/functions/saxon/line-number.html) and with [9.5 or later](http://www.saxonica.com/html/documentation/functions/expath-file/path-to-uri.html).
-- [Java JRE 1.8](http://www.oracle.com/technetwork/java/javase/downloads/index.html) - check your version of Java with:
-
-    ```shell
-    java -version
-    ```
+Code coverage in XSpec requires [Saxon-EE or PE, version 9.5 or later](http://www.saxonica.com/download/download_page.xml) - code coverage makes use of extension functions which are only available with [Saxon-EE or PE](http://www.saxonica.com/html/documentation/functions/saxon/line-number.html) and with [9.5 or later](http://www.saxonica.com/html/documentation/functions/expath-file/path-to-uri.html).
 
 ## Tutorial
 
