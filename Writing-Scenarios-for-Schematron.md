@@ -76,7 +76,7 @@ Alternatively, context can be given as an XML fragment within the `context` elem
 
 Assertions specify the results that are expected when the context XML is validated by the Schematron. Assertions are written using any combination of ```x:expect-*``` elements to specify expected results of running the Schematron on the context XML. In particular:
 
-- `x:expect-valid` verifies that the Schematron is executed and passes validation. In the Schematron an `assert` or `report` can have a `role` attribute specifying that it is a warning or informational message and these are considered to be allowed for a passing validation. 
+- `x:expect-valid` verifies that the Schematron is executed and passes validation. In the Schematron an `assert` or `report` can have a `role` attribute specifying that it is an error (value `error` or `fatal`), a warning (value `warn` or `warning`) or an informational message (value `info` or `information`), or potentially other user-specified values. A role attribute not equal to `error` or `fatal` is considered to be allowed for a passing validation. These `role` values are all considered as case-insensitive.
 - `x:expect-assert` verifies that an `assert` is thrown.
 - `x:expect-not-assert` verifies that an `assert` is not thrown.
 - `x:expect-report` verifies that a `report` is thrown.
