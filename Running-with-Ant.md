@@ -213,7 +213,7 @@ ant -buildfile test\ant\build.xml ^
     -Dxspecfiles.dir.url.query="select=*.xspec;recurse=yes"
 ```
 
-Note that this test driver is developed only for XSpec repository's internal testing purposes. It is subject to change at any time and not recommended to be used for production purposes. But it would give you an idea to implement your own test driver.
+Note that this test driver is developed only for XSpec repository's internal testing purposes. It is subject to change at any time and not recommended for production purposes. But it would give you an idea of your own test driver implementation.
 
 ## Useful Properties
 
