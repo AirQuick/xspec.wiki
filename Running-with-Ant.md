@@ -60,47 +60,53 @@ You can run a single XSpec test file using Ant on the command line from the inst
 
 For example, to run the XSpec test for the XSLT file available in the tutorial directory, go to the directory where `build.xml` is located and run:
 
-**Linux/MacOS**
+**Linux/macOS**
 ```shell
-ant -Dxspec.xml=tutorial/escape-for-regex.xspec -lib /path/to/saxon.jar
+ant -lib /path/to/saxon.jar ^
+    -Dxspec.xml=tutorial/escape-for-regex.xspec
 ```
 
 **Windows**
 ```winbatch
-ant -Dxspec.xml=tutorial\escape-for-regex.xspec -lib C:\path\to\saxon.jar
+ant -lib C:\path\to\saxon.jar \
+    -Dxspec.xml=tutorial\escape-for-regex.xspec
 ```
 
 where the property option `-Dxspec.xml` is the location of the XSpec file and the option `-lib` is set to the Saxon jar file. 
 
 Note that this specific build fails because one test doesn't pass. If you want to complete the build even though there are failing tests, add the property option `-Dxspec.fail=false`:
 
-**Linux/MacOS**
+**Linux/macOS**
 ```shell
-ant -Dxspec.xml=tutorial/escape-for-regex.xspec -lib /path/to/saxon.jar -Dxspec.fail=false
+ant -lib /path/to/saxon.jar \
+    -Dxspec.xml=tutorial/escape-for-regex.xspec \
+    -Dxspec.fail=false
 ```
 
 **Windows**
 ```winbatch
-ant -Dxspec.xml=tutorial\escape-for-regex.xspec -lib C:\path\to\saxon.jar -Dxspec.fail=false
+ant -lib C:\path\to\saxon.jar ^
+    -Dxspec.xml=tutorial\escape-for-regex.xspec ^
+    -Dxspec.fail=false
 ```
 
 This time the build completes successfully and the XSpec report shows the successful and failing tests. 
 
 If you need to pass an XML catalog file, use the property option `-Dcatalog` with the location of the catalog file and add the path to the xml-resolver jar file:
 
-**Linux/MacOS**
+**Linux/macOS**
 ```shell
-ant -Dxspec.xml=tutorial/escape-for-regex.xspec \
-    -lib /path/to/saxon.jar \
+ant -lib /path/to/saxon.jar \
     -lib /path/to/xml-resolver.jar \
+    -Dxspec.xml=tutorial/escape-for-regex.xspec \
     -Dcatalog=/path/to/catalog.xml
 ```
 
 **Windows**
 ```winbatch
-ant -Dxspec.xml=tutorial\escape-for-regex.xspec ^
-    -lib C:\path\to\saxon.jar ^
+ant -lib C:\path\to\saxon.jar ^
     -lib C:\path\to\xml-resolver.jar ^
+    -Dxspec.xml=tutorial\escape-for-regex.xspec ^
     -Dcatalog=C:\path\to\catalog.xml
 ```
 
@@ -108,17 +114,17 @@ ant -Dxspec.xml=tutorial\escape-for-regex.xspec ^
 
 The Ant build file can also be used to run [XSpec tests for Schematron](Getting-Started-with-XSpec-and-Schematron). For example, to run the XSpec test for the Schematron file available in the tutorial directory, go to the directory where `build.xml` is located and run:
 
-**Linux/MacOS**
+**Linux/macOS**
 ```shell
-ant -Dxspec.xml=tutorial/schematron/demo-02-PhaseA.xspec \
-    -lib /path/to/saxon.jar \
+ant -lib /path/to/saxon.jar \
+    -Dxspec.xml=tutorial/schematron/demo-02-PhaseA.xspec \
     -Dtest.type=s
 ```
 
 **Windows**
 ```winbatch
-ant -Dxspec.xml=tutorial\schematron\demo-02-PhaseA.xspec ^
-    -lib C:\path\to\saxon.jar ^
+ant -lib C:\path\to\saxon.jar ^
+    -Dxspec.xml=tutorial\schematron\demo-02-PhaseA.xspec ^
     -Dtest.type=s
 ```
 
@@ -132,43 +138,82 @@ To run [XSpec tests for XQuery](Getting-Started-with-XSpec-and-XQuery) on Ant, s
 
 For example, to run the XSpec test for the XQuery file available in the tutorial directory, go to the directory where `build.xml` is located and run:
 
-**Linux/MacOS**
+**Linux/macOS**
 ```shell
-ant -Dxspec.xml=tutorial/xquery-tutorial.xspec \
-    -lib /path/to/saxon.jar \
+ant -lib /path/to/saxon.jar \
+    -Dxspec.xml=tutorial/xquery-tutorial.xspec \
     -Dtest.type=q
 ```
 
 **Windows**
 ```winbatch
-ant -Dxspec.xml=tutorial\xquery-tutorial.xspec ^
-    -lib C:\path\to\saxon.jar ^
+ant -lib C:\path\to\saxon.jar ^
+    -Dxspec.xml=tutorial\xquery-tutorial.xspec ^
     -Dtest.type=q
 ```
 
 ## Using Ant to run multiple XSpec tests
 
-XSpec repository uses Ant for regression and unit testing itself with multiple .xspec files.
+XSpec does not have a built-in support to run multiple XSpec tests. You need to implement your own test driver.
 
-```shell
-$ ./run-xspec-tests-ant.sh -silent
-Buildfile: /.../xspec/test/ant/build.xml
-Testing generate-tests-utils.xspec [t]
-passed: 62 / pending: 0 / failed: 0 / total: 62
-Testing generate-x-utils.xspec [q]
-passed: 23 / pending: 0 / failed: 0 / total: 23
-Testing generate-x-utils.xspec [t]
-passed: 23 / pending: 0 / failed: 0 / total: 23
-Testing generate-xspec-tests.xspec [t]
-passed: 6 / pending: 0 / failed: 0 / total: 6
-Testing sch-location-compare.xspec [t]
-passed: 15 / pending: 0 / failed: 0 / total: 15
-Testing schematron-01.xspec [s]
-passed: 3 / pending: 0 / failed: 0 / total: 3
+For example, XSpec repository tests itself using an Ant-based test driver. See [the test directory](https://github.com/xspec/xspec/tree/master/test/ant) for details.
+
+By default, this test driver runs all `test/*.xspec` files in parallel using all logical processors:
+
+**Linux/macOS**
+```console
+$ test/run-xspec-tests-ant.sh -quiet
 ...
+     [echo] Testing generate-tests-utils.xspec [t]
+     [echo] Testing generate-query-utils.xspec [q]
+...
+     [xslt] passed: 7 / pending: 0 / failed: 0 / total: 7
+     [echo] Testing generate-x-utils.xspec [q]
+     [xslt]  
+     [xslt] passed: 67 / pending: 0 / failed: 0 / total: 67
+     [echo] Testing generate-x-utils.xspec [t]
+     [xslt]  
+     [xslt] passed: 49 / pending: 0 / failed: 0 / total: 49
+...
+BUILD SUCCESSFUL
 ```
 
-See [the test directory](https://github.com/xspec/xspec/tree/master/test/ant) for details. It would give you an idea to implement your own.
+**Windows**
+```console
+C:\xspec>test\run-xspec-tests-ant.cmd -quiet
+...
+     [echo] Testing generate-x-utils.xspec [t]
+     [echo] Testing generate-query-utils.xspec [q]
+     [echo] Testing sch-location-compare.xspec [t]
+...
+     [xslt] passed: 15 / pending: 0 / failed: 0 / total: 15
+     [xslt] passed: 7 / pending: 0 / failed: 0 / total: 7
+     [xslt] passed: 3 / pending: 0 / failed: 0 / total: 3
+...
+BUILD SUCCESSFUL
+```
+
+If you want to experiment this test driver to test all `*.xspec` files recursively in `/tmp/test` (Linux/macOS) or `C:\test` (Windows), run this command line:
+
+**Linux/macOS**
+```shell
+ant -buildfile test/ant/build.xml \
+    -lib /path/to/saxon.jar \
+    -quiet \
+    -Dxspecfiles.dir="/tmp/test" \
+    -Dxspecfiles.dir.url.query="select=*.xspec;recurse=yes"
+```
+
+**Windows**
+```winbatch
+ant -buildfile test\ant\build.xml ^
+    -lib C:\path\to\saxon.jar ^
+    -quiet ^
+    -Dxspecfiles.dir="C:\test" ^
+    -Dxspecfiles.dir.url.query="select=*.xspec;recurse=yes"
+```
+
+Note that this test driver is developed only for XSpec repository's internal testing purposes. It is subject to change at any time and not recommended to be used for production purposes. But it would give you an idea to implement your own test driver.
 
 ## Useful Properties
 
