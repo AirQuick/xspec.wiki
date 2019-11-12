@@ -145,7 +145,7 @@ SAXON_JAR=/tmp/xspec/saxon/saxon9he.jar
 
 ### Windows
 
-To download the dependencies and set up the required environment variables for the current command prompt, you can use `test\ci\install-deps.cmd` (requires Windows 10 1803 or later):
+To download the dependencies and set up the required environment variables for the current command prompt, you can use `test\ci\install-deps.cmd` (requires Windows 10 1803 or later, or native `curl` and `7z` commands installed):
 
 <details>
 <summary>Details</summary>
