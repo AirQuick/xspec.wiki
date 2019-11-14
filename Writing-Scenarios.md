@@ -519,6 +519,22 @@ XSpec keeps a whitespace-only text node intact only when one of the following co
   ```xml
   <x:param href="space.xml" />
   ```
+  * To control whitespace-only text node in a document loaded via `@href`, you can use a Saxon-specific URI query parameter, `strip-space`. For example,
+    ```xml
+    <x:param href="space.xml?strip-space=yes" />
+    ```
+    By default, Saxon-specific URI query parameters including `strip-space` are not recognized. To enable the query parameters, you need to enable a Saxon-specific configuration option, `RECOGNIZE_­URI_­QUERY_­PARAMETERS`. To configure Saxon-specific configuration options, you can use `SAXON_CUSTOM_OPTIONS` environment variable (for command line) or `saxon.custom.options` (for Ant). For example,
+
+    Linux/macOS
+    ```shell
+    export SAXON_CUSTOM_OPTIONS=--recognize-uri-query-parameters:true
+    ```
+
+    Windows
+    ```winbatch
+    set SAXON_CUSTOM_OPTIONS=--recognize-uri-query-parameters:true
+    ```
+
 ## Testing Dynamic Errors
 
 With `<x:scenario catch="yes">`, its descendant-or-self scenarios will catch dynamic errors when invoking the tested module. The standard error variables including `$err:code` and `$err:description` are collected in `$x:result?err` as a map. For example, `$x:result?err?code` stores `$err:code`.  If the tested module didn't throw an error, `$x:result` contains its return items intact as usual.
