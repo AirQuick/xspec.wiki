@@ -152,7 +152,7 @@ If you want to specify the document node, specify so in `@select`
 </x:scenario>
 ```
 
-and then the parameter is a document node containing `<a><b><c>Text</c></b></a>` (type `document-node(element(a))`). `select="self::document-node()"` also results in the same parameter.
+and then the parameter is a document node containing `<a><b><c>Text</c></b></a>` (type `document-node(element(a))`). Specifying `select="self::document-node()"` also results in the same parameter.
 
 ## Named Scenarios
 
