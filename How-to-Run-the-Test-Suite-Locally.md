@@ -335,3 +335,13 @@ Instead of running the script, you can run the test suite on oXygen.
   ```winbatch
   run-xspec-tests-ant.cmd -Dthread.count=1
   ```
+* (Only for Windows) If you want to start Bats tests from a specific case and skip all its preceding cases, you can set its case number as the first parameter of `run-bats.cmd`:
+   ```console
+   C:\xspec>test\run-bats.cmd 88
+   === START TEST CASES ================================================
+   CASE #88: Trace listener should not hardcode output dir #655
+   ...
+   ...PASS
+   CASE #89: x:like errors
+   ...
+   ```
