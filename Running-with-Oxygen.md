@@ -4,32 +4,33 @@ Oxygen published a <a href="https://www.oxygenxml.com/events/2018/webinar_xspec_
 
 <a href="https://www.oxygenxml.com/events/2018/webinar_xspec_unit_testing_for_xslt_and_schematron.html" target="_blank"><img src="https://img.youtube.com/vi/Njo4tauHZbQ/maxresdefault.jpg" alt="Oxygen Webinar - XSpec Unit Testing for XSLT and Schematron" width="800"/></a>
 
-## Running the latest version of XSpec with oXygen
+## Running the latest version of XSpec with Oxygen
 
-Sometimes you may want to run the latest version of XSpec instead of the one integrated in Oxygen. There are several ways to do that:
+Sometimes you may want to run the latest version of XSpec instead of the built-in version. There are several ways to do that:
 
-* [Loading XSpec Framework via oXygen Add-on](#loading-xspec-framework-via-oxygen-add-on)
-* [Loading XSpec Framework via oXygen Project](#loading-xspec-framework-via-oxygen-project)
-* [Loading XSpec Framework via oXygen Global Preferences](#loading-xspec-framework-via-oxygen-global-preferences)
+* [Loading XSpec Framework via Oxygen Add-on](#loading-xspec-framework-via-oxygen-add-on)
+* [Loading XSpec Framework via Oxygen Project](#loading-xspec-framework-via-oxygen-project)
+* [Loading XSpec Framework via Oxygen Global Preferences](#loading-xspec-framework-via-oxygen-global-preferences)
 * [Configuring XSpec Transformation Scenario](#configuring-xspec-transformation-scenario)
+* [Overwriting the built-in XSpec Framework](#overwriting-the-built-in-xspec-framework) (not recommended)
 
 Select one of them best suited to your needs.
 
-### Loading XSpec Framework via oXygen Add-on
+### Loading XSpec Framework via Oxygen Add-on
 
 (not available yet)
 
-### Loading XSpec Framework via oXygen Project
+### Loading XSpec Framework via Oxygen Project
 
 (not available yet)
 
-### Loading XSpec Framework via oXygen Global Preferences
+### Loading XSpec Framework via Oxygen Global Preferences
 
 (not available yet)
 
 ### Configuring XSpec Transformation Scenario
 
-This way has the least impact on your oXygen environment. In this way, the latest version of XSpec takes effect only when you run a specific Transformation Scenario. The latest version of XSpec schema does not take effect in your oXygen editing environment.
+This way has the least impact on your Oxygen environment. In this way, the latest version of XSpec takes effect only when you run a specific Transformation Scenario. The latest version of XSpec schema does not take effect in your Oxygen editing environment.
 
 To use this method, you duplicate the built-in transformation scenario and specify an external XSpec to use with it.
 
@@ -63,3 +64,7 @@ directory**.
 1. Apply the new duplicated transformation scenario.
 
     ==> Oxygen runs XSpec and will open the test result report HTML in your default browser.
+
+### Overwriting the built-in XSpec Framework
+
+Copying this repository over to the built-in `[Oxygen installation]/frameworks/xspec` folder would work, but this is not recommended.
