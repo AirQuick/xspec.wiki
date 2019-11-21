@@ -6,15 +6,40 @@ Oxygen published a <a href="https://www.oxygenxml.com/events/2018/webinar_xspec_
 
 ## Running the latest version of XSpec with oXygen
 
-Sometimes you may want to run the latest version of XSpec instead of the one integrated in Oxygen. You can do so by duplicating the built-in transformation scenario and specify an external XSpec to use with it.
+Sometimes you may want to run the latest version of XSpec instead of the one integrated in Oxygen. There are several ways to do that:
 
-1. Clone this repository. For example, clone it into `/test/xspec/` or `C:\test\xspec\`.
+* [Loading XSpec Framework via oXygen Add-on](#loading-xspec-framework-via-oxygen-add-on)
+* [Loading XSpec Framework via oXygen Project](#loading-xspec-framework-via-oxygen-project)
+* [Loading XSpec Framework via oXygen Global Preferences](#loading-xspec-framework-via-oxygen-global-preferences)
+* [Configuring XSpec Transformation Scenario](#configuring-xspec-transformation-scenario)
 
-    For Mac/Linux:
+Select one of them best suited to your needs.
+
+### Loading XSpec Framework via oXygen Add-on
+
+(not available yet)
+
+### Loading XSpec Framework via oXygen Project
+
+(not available yet)
+
+### Loading XSpec Framework via oXygen Global Preferences
+
+(not available yet)
+
+### Configuring XSpec Transformation Scenario
+
+This way has the least impact on your oXygen environment. In this way, the latest version of XSpec takes effect only when you run a specific Transformation Scenario. The latest version of XSpec schema does not take effect in your oXygen editing environment.
+
+To use this method, you duplicate the built-in transformation scenario and specify an external XSpec to use with it.
+
+1. Clone this repository. For example, clone it into `/test/xspec/` (Linux/macOS) or `C:\test\xspec\` (Windows).
+
+    Linux/macOS:
     ```shell
     git clone https://github.com/xspec/xspec.git /test/xspec
     ```
-    For Windows:
+    Windows:
     ```winbatch
     git clone https://github.com/xspec/xspec.git C:\test\xspec
     ```
