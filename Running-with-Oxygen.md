@@ -8,19 +8,21 @@ Oxygen published a <a href="https://www.oxygenxml.com/events/2018/webinar_xspec_
 
 Sometimes you may want to run the latest version of XSpec instead of the built-in version. There are several ways to do that:
 
-* [Loading XSpec Framework via Oxygen Add-on](#loading-xspec-framework-via-oxygen-add-on)
-* [Loading XSpec Framework via Oxygen Project](#loading-xspec-framework-via-oxygen-project)
-* [Loading XSpec Framework via Oxygen Global Preferences](#loading-xspec-framework-via-oxygen-global-preferences)
+* [Loading XSpec via Oxygen Add-on](#loading-xspec-via-oxygen-add-on)
+* [Loading XSpec via Oxygen Project](#loading-xspec-via-oxygen-project)
+* [Loading XSpec via Oxygen Global Preferences](#loading-xspec-via-oxygen-global-preferences)
 * [Configuring XSpec Transformation Scenario](#configuring-xspec-transformation-scenario)
-* [Overwriting the built-in XSpec Framework](#overwriting-the-built-in-xspec-framework) (not recommended)
+* [Overwriting the built-in XSpec](#overwriting-the-built-in-xspec) (not recommended)
 
 Select one of them best suited to your needs.
 
-### Loading XSpec Framework via Oxygen Add-on
+Note that if you're using [**XSpec Helper view** add-on](https://github.com/xspec/oXygen-XML-editor-xspec-support), its companion framework add-on takes precedence over most of the proposed ways. Only [**Configuring XSpec Transformation Scenario**](#configuring-xspec-transformation-scenario) will work. The other ways proposed here will not take effect.
+
+### Loading XSpec via Oxygen Add-on
 
 (not available yet)
 
-### Loading XSpec Framework via Oxygen Project
+### Loading XSpec via Oxygen Project
 
 (not available yet)
 
@@ -43,7 +45,7 @@ To take this way, you clone this repository and configure Oxygen [project level 
 
 1. With the new project opened, select **Options** - **Preferences**.
 
-1. In **Preferences** - **Document Type Association** - **Locations**, select **Project Options**.
+1. In **Preferences** - **Document Type Association** - **Locations**, **Global Options** is selected by default. Select **Project Options**.
 
 1. Click **Add** to add the repository root directory (`/test/xspec` or `C:\test\xspec`) to **Additional frameworks directories**.
 
@@ -53,9 +55,34 @@ That's it. From now on, the cloned version of XSpec takes effect only when you'r
 
 This repository has a project file preconfigured in a way similar to the above steps. To try out the preconfigured project file, just select **Project** - **Open Project** to open `/test/xspec/xspec.xpr` or `C:\test\xspec\xspec.xpr` and the cloned XSpec should take effect.
 
-### Loading XSpec Framework via Oxygen Global Preferences
+### Loading XSpec via Oxygen Global Preferences
 
 (not available yet)
+
+This way has a global impact on your Oxygen environment. In this way, the latest version of XSpec always takes effect.
+
+To take this way, you clone this repository and configure Oxygen [global options](https://www.oxygenxml.com/doc/ug-editor/topics/preferences-storing.html) to load the cloned XSpec.
+
+1. Clone this repository. For example, clone it into `/test/xspec/` (Linux/macOS) or `C:\test\xspec\` (Windows).
+
+    Linux/macOS:
+    ```shell
+    git clone https://github.com/xspec/xspec.git /test/xspec
+    ```
+    Windows:
+    ```winbatch
+    git clone https://github.com/xspec/xspec.git C:\test\xspec
+    ```
+
+1. In Oxygen menu, select **Options** - **Preferences**.
+
+1. In **Preferences** - **Document Type Association** - **Locations**, select **Global Options** (usually selected by default).
+
+1. Click **Add** to add the repository root directory (`/test/xspec` or `C:\test\xspec`) to **Additional frameworks directories**.
+
+1. Click **OK** to close **Preferences**.
+
+That's it. From now on, the cloned version of XSpec always takes effect.
 
 ### Configuring XSpec Transformation Scenario
 
@@ -94,6 +121,6 @@ directory**.
 
     ==> Oxygen runs XSpec and will open the test result report HTML in your default browser.
 
-### Overwriting the built-in XSpec Framework
+### Overwriting the built-in XSpec
 
 Copying this repository over to the built-in `[Oxygen installation]/frameworks/xspec` folder would work, but this is not recommended.
