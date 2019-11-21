@@ -45,7 +45,7 @@ To take this way, you clone this repository and configure Oxygen [project level 
 
 1. With the new project opened, select **Options** - **Preferences**.
 
-1. In **Preferences** - **Document Type Association** - **Locations**, **Global Options** is selected by default. Select **Project Options**.
+1. In **Preferences** - **Document Type Association** - [**Locations**](https://www.oxygenxml.com/doc/ug-editor/topics/framework-location.html), select **Project Options**. (By default, **Global Options** is selected.)
 
 1. Click **Add** to add the repository root directory (`/test/xspec` or `C:\test\xspec`) to **Additional frameworks directories**.
 
@@ -76,7 +76,7 @@ To take this way, you clone this repository and configure Oxygen [global options
 
 1. In Oxygen menu, select **Options** - **Preferences**.
 
-1. In **Preferences** - **Document Type Association** - **Locations**, select **Global Options** (usually selected by default).
+1. In **Preferences** - **Document Type Association** - [**Locations**](https://www.oxygenxml.com/doc/ug-editor/topics/framework-location.html), make sure **Global Options** is selected.
 
 1. Click **Add** to add the repository root directory (`/test/xspec` or `C:\test\xspec`) to **Additional frameworks directories**.
 
