@@ -24,6 +24,35 @@ Select one of them best suited to your needs.
 
 (not available yet)
 
+This way has a limited impact on your Oxygen environment. In this way, the latest version of XSpec takes effect only when you're working with a specific project file opened.
+
+To take this way, you clone this repository and configure Oxygen [project level options](https://www.oxygenxml.com/doc/ug-editor/topics/preferences-storing.html) to load the cloned XSpec.
+
+1. Clone this repository. For example, clone it into `/test/xspec/` (Linux/macOS) or `C:\test\xspec\` (Windows).
+
+    Linux/macOS:
+    ```shell
+    git clone https://github.com/xspec/xspec.git /test/xspec
+    ```
+    Windows:
+    ```winbatch
+    git clone https://github.com/xspec/xspec.git C:\test\xspec
+    ```
+
+1. In Oxygen menu, select **Project** - **New Project** to create a new project file.
+
+1. With the new project opened, select **Options** - **Preferences**.
+
+1. In **Preferences** - **Document Type Association** - **Locations**, select **Project Options**.
+
+1. Click **Add** to add the repository root directory (`/test/xspec` or `C:\test\xspec`) to **Additional frameworks directories**.
+
+1. Click **OK** to close **Preferences**.
+
+That's it. From now on, the cloned version of XSpec takes effect only when you're working with the configured project file opened. When you switch to another project, the built-in version XSpec takes effect.
+
+This repository has a project file preconfigured in a way similar to the above steps. To try out the preconfigured project file, just select **Project** - **Open Project** to open `/test/xspec/xspec.xpr` or `C:\test\xspec\xspec.xpr` and the cloned XSpec should take effect.
+
 ### Loading XSpec Framework via Oxygen Global Preferences
 
 (not available yet)
@@ -32,7 +61,7 @@ Select one of them best suited to your needs.
 
 This way has the least impact on your Oxygen environment. In this way, the latest version of XSpec takes effect only when you run a specific Transformation Scenario. The latest version of XSpec schema does not take effect in your Oxygen editing environment.
 
-To use this method, you duplicate the built-in transformation scenario and specify an external XSpec to use with it.
+To take this way, you duplicate the built-in transformation scenario and specify an external XSpec to use with the duplicated transformation scenario.
 
 1. Clone this repository. For example, clone it into `/test/xspec/` (Linux/macOS) or `C:\test\xspec\` (Windows).
 
