@@ -24,8 +24,6 @@ Note that if you're using [**XSpec Helper view** add-on](https://github.com/xspe
 
 ### Loading XSpec via Oxygen Project
 
-(not available yet)
-
 This way has a limited impact on your Oxygen environment. In this way, the latest version of XSpec takes effect only when you're working with a specific project file opened.
 
 To take this way, you clone this repository and configure Oxygen [project level options](https://www.oxygenxml.com/doc/ug-editor/topics/preferences-storing.html) to load the cloned XSpec.
@@ -56,8 +54,6 @@ That's it. From now on, the cloned version of XSpec takes effect only when you'r
 This repository has a project file preconfigured in a way similar to the above steps. To try out the preconfigured project file, just select **Project** - **Open Project** to open `/test/xspec/xspec.xpr` or `C:\test\xspec\xspec.xpr` and the cloned XSpec should take effect.
 
 ### Loading XSpec via Oxygen Global Preferences
-
-(not available yet)
 
 This way has a global impact on your Oxygen environment. In this way, the latest version of XSpec always takes effect.
 
