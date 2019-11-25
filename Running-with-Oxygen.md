@@ -12,7 +12,7 @@ Sometimes you may want to run the latest version of XSpec instead of the built-i
 * [Loading XSpec via Oxygen Project](#loading-xspec-via-oxygen-project)
 * [Loading XSpec via Oxygen Global Preferences](#loading-xspec-via-oxygen-global-preferences)
 * [Configuring XSpec Transformation Scenario](#configuring-xspec-transformation-scenario)
-* [Overwriting the built-in XSpec](#overwriting-the-built-in-xspec) (not recommended)
+* [Overwriting the Built-In XSpec](#overwriting-the-built-in-xspec) (not recommended)
 
 Select one of them best suited to your needs.
 
