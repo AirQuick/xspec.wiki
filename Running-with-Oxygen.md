@@ -4,7 +4,7 @@ Oxygen published a <a href="https://www.oxygenxml.com/events/2018/webinar_xspec_
 
 <a href="https://www.oxygenxml.com/events/2018/webinar_xspec_unit_testing_for_xslt_and_schematron.html" target="_blank"><img src="https://img.youtube.com/vi/Njo4tauHZbQ/maxresdefault.jpg" alt="Oxygen Webinar - XSpec Unit Testing for XSLT and Schematron" width="800"/></a>
 
-## Running the latest version of XSpec with Oxygen
+## Running the Latest Version of XSpec with Oxygen
 
 Sometimes you may want to run the latest version of XSpec instead of the built-in version. There are several ways to do that:
 
@@ -24,9 +24,9 @@ Note that if you're using [**XSpec Helper view** add-on](https://github.com/xspe
 
 ### Loading XSpec via Oxygen Project
 
-This way has a limited impact on your Oxygen environment. In this way, the latest version of XSpec takes effect only when you're working with a specific project file opened.
+This approach has a limited impact on your Oxygen environment. In this approach, the latest version of XSpec takes effect only when you're working with a specific project file opened.
 
-To take this way, you clone this repository and configure Oxygen [project level options](https://www.oxygenxml.com/doc/ug-editor/topics/preferences-storing.html) to load the cloned XSpec.
+To take this approach, you clone this repository and configure Oxygen [project level options](https://www.oxygenxml.com/doc/ug-editor/topics/preferences-storing.html) to load the cloned XSpec.
 
 1. Clone this repository. For example, clone it into `/test/xspec/` (Linux/macOS) or `C:\test\xspec\` (Windows).
 
@@ -55,9 +55,9 @@ This repository has a project file preconfigured in a way similar to the above s
 
 ### Loading XSpec via Oxygen Global Preferences
 
-This way has a global impact on your Oxygen environment. In this way, the latest version of XSpec always takes effect.
+This approach has a global impact on your Oxygen environment, and the latest version of XSpec always takes effect.
 
-To take this way, you clone this repository and configure Oxygen [global options](https://www.oxygenxml.com/doc/ug-editor/topics/preferences-storing.html) to load the cloned XSpec.
+To take this approach, you clone this repository and configure Oxygen [global options](https://www.oxygenxml.com/doc/ug-editor/topics/preferences-storing.html) to load the cloned XSpec.
 
 1. Clone this repository. For example, clone it into `/test/xspec/` (Linux/macOS) or `C:\test\xspec\` (Windows).
 
@@ -78,13 +78,15 @@ To take this way, you clone this repository and configure Oxygen [global options
 
 1. Click **OK** to close **Preferences**.
 
+1. Restart Oxygen.
+
 That's it. From now on, the cloned version of XSpec always takes effect.
 
 ### Configuring XSpec Transformation Scenario
 
-This way has the least impact on your Oxygen environment. In this way, the latest version of XSpec takes effect only when you run a specific Transformation Scenario. The latest version of XSpec schema does not take effect in your Oxygen editing environment.
+This approach has the least impact on your Oxygen environment. In this approach, the latest version of XSpec takes effect only when you run a specific Transformation Scenario. The latest version of the XSpec schema does not take effect in your Oxygen editing environment.
 
-To take this way, you duplicate the built-in transformation scenario and specify an external XSpec to use with the duplicated transformation scenario.
+To take this approach, you duplicate the built-in transformation scenario and specify an external XSpec to use with your copy of the transformation scenario.
 
 1. Clone this repository. For example, clone it into `/test/xspec/` (Linux/macOS) or `C:\test\xspec\` (Windows).
 
@@ -113,10 +115,10 @@ directory**.
 
 1. Click **OK** to close the **Edit Ant Scenario** dialog.
 
-1. Apply the new duplicated transformation scenario.
+1. Apply the new transformation scenario.
 
-    ==> Oxygen runs XSpec and will open the test result report HTML in your default browser.
+Oxygen runs XSpec and opens the test result report HTML in your default browser.
 
-### Overwriting the built-in XSpec
+### Overwriting the Built-In XSpec
 
 Copying this repository over to the built-in `[Oxygen installation]/frameworks/xspec` folder would work, but this is not recommended.
