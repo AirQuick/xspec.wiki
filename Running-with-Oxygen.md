@@ -39,9 +39,9 @@ To take this approach, you clone this repository and configure Oxygen [project l
     git clone https://github.com/xspec/xspec.git C:\test\xspec
     ```
 
-1. In Oxygen menu, select **Project** - **New Project** to create a new project file.
+1. In Oxygen, open your existing project file, if you have one, or create a new project file by selecting **Project** - **New Project**.
 
-1. With the new project opened, select **Options** - **Preferences**.
+1. With your project opened, select **Options** - **Preferences**.
 
 1. In **Preferences** - **Document Type Association** - [**Locations**](https://www.oxygenxml.com/doc/ug-editor/topics/framework-location.html), select **Project Options**. (By default, **Global Options** is selected.)
 
