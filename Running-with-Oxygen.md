@@ -113,6 +113,8 @@ directory**.
 
 1. Depending on your Oxygen version, you may need to edit or add more [parameters](Running-with-Ant#useful-properties) such as `test.type` or `xspec.fail`.
 
+1. If you normally customize the standard **Run XSpec Test** scenario, such as to specify additional libraries, JVM options, or saxon.custom.options, do that now.
+
 1. Click **OK** to close the **Edit Ant Scenario** dialog.
 
 1. Apply the new transformation scenario.
