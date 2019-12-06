@@ -40,7 +40,7 @@ To take this approach, you install an Oxygen add-on published from this reposito
 
 1. Restart Oxygen. It may take some time.
 
-That's it. From now on, XSpec installed by the add-on always takes effect. The add-on will automatically let you update itself whenever a notable changes is made to the `master` branch.
+That's it. From now on, XSpec installed by the add-on always takes effect. The add-on will automatically let you update itself whenever a notable change is made to the `master` branch.
 
 ### Loading XSpec via Oxygen Project
 
