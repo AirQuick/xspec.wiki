@@ -20,7 +20,27 @@ Note that if you're using [**XSpec Helper view** add-on](https://github.com/xspe
 
 ### Loading XSpec via Oxygen Add-on
 
-(not available yet)
+This approach lets you automatically stay up-to-date with a recent snapshot of the `master` branch of this repository.
+
+To take this approach, you install an Oxygen add-on published from this repository.
+
+#### Installing Oxygen Add-on
+
+1. Oxygen menu - **Help** - **Install new add-ons**.
+
+1. Specify `https://github.com/xspec/xspec/raw/master/oxygen-addon.xml` in **Show add-ons from** box.
+
+1. Check **XSpec** and click **Next**.
+
+1. Check **I accept all the terms...** and click **Install**.
+
+1. "Not all selected add-ons have valid signatures..." warning pops up. Click **Continue anyway**.
+
+1. "To apply these changes, you must restart..." notification pops up. Click **OK**.
+
+1. Restart Oxygen. It may take some time.
+
+That's it. From now on, XSpec installed by the add-on always takes effect. The add-on will automatically let you update itself whenever a notable changes is made to the `master` branch.
 
 ### Loading XSpec via Oxygen Project
 
