@@ -24,8 +24,6 @@ This approach lets you automatically stay up-to-date with a recent snapshot of t
 
 To take this approach, you install an Oxygen add-on published from this repository.
 
-#### Installing Oxygen Add-on
-
 1. Oxygen menu - **Help** - **Install new add-ons**.
 
 1. Specify `https://github.com/xspec/xspec/raw/master/oxygen-addon.xml` in **Show add-ons from** box.
