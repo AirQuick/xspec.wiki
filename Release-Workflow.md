@@ -1,7 +1,7 @@
 This is the workflow for releasing a new version of XSpec:
 
 1. Prepare the release
-   1. Write release notes
+   1. Write release notes (draft)
    1. Create a pull request [removing](#updating-pomxml) `SNAPSHOT` from the version of `pom.xml` and merge it into `master`
 
 1. Release it
