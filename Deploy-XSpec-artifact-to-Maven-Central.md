@@ -6,9 +6,12 @@ Here are the instructions to set up and deploy an XSpec artifact to Maven Centra
 mvn -Prelease deploy
 ```
 
-[@cirulls](https://github.com/cirulls/) can help other contributors to do this setup for future releases (as the setup contains secrets it cannot be shared on GitHub).  
+After the successful completion of the command, the new artifact should appear within few minutes under [repo1.maven.org](https://repo1.maven.org/maven2/io/xspec/xspec/) and within few hours under 
+[search.maven.org](https://search.maven.org/search?q=g:io.xspec%20AND%20a:xspec&core=gav). 
 
 ## Instructions for first time setup
+
+[@cirulls](https://github.com/cirulls/) can help other contributors to do this setup for future releases (as the setup contains secrets it cannot be shared on GitHub).  
 
 The POM file to deploy the XSpec artifact to Maven Central is located [here](https://github.com/xspec/xspec/blob/master/pom.xml). 
 
