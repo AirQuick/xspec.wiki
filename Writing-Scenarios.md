@@ -519,7 +519,7 @@ XSpec keeps a whitespace-only text node intact only when one of the following co
   ```xml
   <x:param href="space.xml" />
   ```
-  * To control whitespace-only text node in a document loaded via `@href`, you can use a Saxon-specific URI query parameter, `strip-space`. For example,
+  * To control whitespace-only text nodes in a document loaded via `@href`, you can use a Saxon-specific URI query parameter, `strip-space`. For example,
     ```xml
     <x:param href="space.xml?strip-space=yes" />
     ```
