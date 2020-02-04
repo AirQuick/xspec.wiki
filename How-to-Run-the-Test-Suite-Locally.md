@@ -90,7 +90,7 @@ XMLCALABASH_VERSION=1.1.30-99
 BASEX_VERSION=9.3.1
 
 # ...and install test dependencies for this terminal
-source ./test/ci/install-deps.sh
+source test/ci/install-deps.sh
 ```
 
 </details>
@@ -103,7 +103,7 @@ Check the dependencies with `test/ci/print-env.sh`:
 (Some lines omitted for brevity.)
 
 ```console
-$ ./test/ci/print-env.sh
+$ test/ci/print-env.sh
 
 === Print Java version
 java version "1.8.0_151"
@@ -211,7 +211,7 @@ XML_RESOLVER_JAR=C:\Users\VSSADM~1\AppData\Local\Temp\xspec\xml-resolver\resolve
 
 ## Running Test Suites
 
-After installing the [prerequisites](#installing-prerequisites) and the [dependencies](#installing-dependencies), you should now be able to run the XSpec test suites on your machine. Go to the xspec directory on the branch you want to test, navigate to the directory `test`, and run the following scripts for executing the full test suite:
+After installing the [prerequisites](#installing-prerequisites) and the [dependencies](#installing-dependencies), you should now be able to run the XSpec test suites on your machine. Go to the xspec directory on the branch you want to test and run the following scripts for executing the full test suite:
 
 - [Bats tests](#bats-tests)
 - [XSpec tests](#xspec-tests)
@@ -228,7 +228,7 @@ If you are missing a dependency, the test suite should be able to tell you what 
 #### Linux/macOS
 
 ```console
-$ ./run-bats.sh
+$ test/run-bats.sh
 ...
 75 tests, 0 failures
 ```
@@ -238,7 +238,7 @@ $ ./run-bats.sh
 It should end with `EXIT_CODE=0`.
 
 ```console
-C:\xspec\test>run-bats.cmd
+C:\xspec>test\run-bats.cmd
 === START TEST CASES ================================================
 ...
 === END TEST CASES ==================================================
@@ -259,7 +259,7 @@ It should end with `BUILD SUCCESSFUL`.
 #### Linux/macOS
 
 ```console
-$ ./run-xspec-tests-ant.sh
+$ test/run-xspec-tests-ant.sh
 Buildfile: .../xspec/test/ant/build.xml
 ...
 BUILD SUCCESSFUL
@@ -269,7 +269,7 @@ Total time: 3 minutes 55 seconds
 #### Windows
 
 ```console
-C:\xspec\test>run-xspec-tests-ant.cmd
+C:\xspec>test\run-xspec-tests-ant.cmd
 ...
 Buildfile: C:\xspec\test\ant\build.xml
 ...
@@ -298,7 +298,7 @@ It should end with `BUILD SUCCESSFUL`.
 #### Linux/macOS
 
 ```console
-$ ./end-to-end/run-e2e-tests.sh
+$ test/end-to-end/run-e2e-tests.sh
 Buildfile: .../xspec/test/end-to-end/ant/run-e2e-tests/build.xml
 ...
 BUILD SUCCESSFUL
@@ -308,7 +308,7 @@ Total time: 2 minutes 31 seconds
 #### Windows
 
 ```console
-C:\xspec\test>end-to-end\run-e2e-tests.cmd
+C:\xspec>test\end-to-end\run-e2e-tests.cmd
 ...
 Buildfile: C:\xspec\test\end-to-end\ant\run-e2e-tests\build.xml
 ...
@@ -333,7 +333,7 @@ Instead of running the script, you can run the test suite on oXygen.
 * If you have in-progress test files with file names ending with `.xspec`, they might get run as part of the test suite. If you expect them to fail and don't want those failures to interfere with the test suite results, you can mark failing scenarios as pending or rename the files to avoid ending with `.xspec`.
 * By default, [XSpec tests](#xspec-tests) and [End-to-end tests](#end-to-end-tests) are multi-threaded. Multi-threading may intermingle the Ant log of different tests. To run the tests sequentially and get a straight log, specify `thread.count=1`:
   ```winbatch
-  run-xspec-tests-ant.cmd -Dthread.count=1
+  test\run-xspec-tests-ant.cmd -Dthread.count=1
   ```
 * (Only for Windows) If you want to start Bats tests from a specific case and skip all its preceding cases, you can set its case number as the first parameter of `run-bats.cmd`:
    ```console
