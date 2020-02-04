@@ -83,11 +83,11 @@ To download the dependencies and set up the required environment variables for t
 sudo apt install curl
 
 # Specify versions...
-ANT_VERSION=1.10.5
-SAXON_VERSION=9.9.1-5
+ANT_VERSION=1.10.7
+SAXON_VERSION=9.9.1-6
 JING_VERSION=20181222
-XMLCALABASH_VERSION=1.1.27-99
-BASEX_VERSION=8.6.4
+XMLCALABASH_VERSION=1.1.30-99
+BASEX_VERSION=9.3.1
 
 # ...and install test dependencies for this terminal
 source ./test/ci/install-deps.sh
@@ -109,13 +109,13 @@ $ ./test/ci/print-env.sh
 java version "1.8.0_151"
 
 === Print Ant version
-Apache Ant(TM) version 1.10.5 compiled on July 10 2018
+Apache Ant(TM) version 1.10.7 compiled on September 1 2019
 
 === Print Saxon version
-SAXON-HE 9.9.1.5J from Saxonica (build 090514)
+SAXON-HE 9.9.1.6J from Saxonica (build 120513)
 
 === Check XML Calabash
-XML Calabash version 1.1.27, an XProc processor.
+XML Calabash version 1.1.30, an XProc processor.
 
 === Print XML Resolver version
 XmlResolver 1.2
@@ -124,7 +124,7 @@ XmlResolver 1.2
 Jing version 20181222
 
 === Check BaseX
-BaseX 8.6.4 [Standalone]
+BaseX 9.3.1 [Standalone]
 
 === Check BaseX server start and stop
 HTTP Server was started (port: 8984).
@@ -135,7 +135,7 @@ Bats 0.4.0
 
 === Print environment variables
 JING_JAR=/tmp/xspec/jing/jing.jar
-XMLCALABASH_JAR=/tmp/xspec/xmlcalabash/xmlcalabash-1.1.27-99/xmlcalabash-1.1.27-99.jar
+XMLCALABASH_JAR=/tmp/xspec/xmlcalabash/xmlcalabash-1.1.30-99/xmlcalabash-1.1.30-99.jar
 XML_RESOLVER_JAR=/tmp/xspec/xml-resolver/resolver.jar
 BASEX_JAR=/tmp/xspec/basex/basex/BaseX.jar
 SAXON_JAR=/tmp/xspec/saxon/saxon9he.jar
@@ -152,11 +152,11 @@ To download the dependencies and set up the required environment variables for t
 
 ```winbatch
 rem Specify versions...
-set ANT_VERSION=1.10.5
-set SAXON_VERSION=9.9.1-5
+set ANT_VERSION=1.10.7
+set SAXON_VERSION=9.9.1-6
 set JING_VERSION=20181222
-set XMLCALABASH_VERSION=1.1.27-99
-set BASEX_VERSION=8.6.4
+set XMLCALABASH_VERSION=1.1.30-99
+set BASEX_VERSION=9.3.1
 
 rem ...and install test dependencies for this command prompt
 test\ci\install-deps.cmd
@@ -178,13 +178,13 @@ C:\xspec>test\ci\print-env.cmd
 openjdk version "1.8.0_222"
 
 === Print Ant version
-Apache Ant(TM) version 1.10.5 compiled on July 10 2018
+Apache Ant(TM) version 1.10.7 compiled on September 1 2019
 
 === Print Saxon version
-SAXON-HE 9.9.1.5J from Saxonica (build 090514)
+SAXON-HE 9.9.1.6J from Saxonica (build 120513)
 
 === Check XML Calabash
-XML Calabash version 1.1.27, an XProc processor.
+XML Calabash version 1.1.30, an XProc processor.
 
 === Print XML Resolver version
 XmlResolver 1.2
@@ -193,7 +193,7 @@ XmlResolver 1.2
 Jing version 20181222
 
 === Check BaseX
-BaseX 8.6.4 [Standalone]
+BaseX 9.3.1 [Standalone]
 
 === Check BaseX server start and stop
 HTTP Server was started (port: 8984).
@@ -203,7 +203,7 @@ HTTP Server was stopped (port: 8984).
 BASEX_JAR=C:\Users\VSSADM~1\AppData\Local\Temp\xspec\basex\basex\BaseX.jar
 JING_JAR=C:\Users\VSSADM~1\AppData\Local\Temp\xspec\jing\jing.jar
 SAXON_JAR=C:\Users\VSSADM~1\AppData\Local\Temp\xspec\saxon\saxon9he.jar
-XMLCALABASH_JAR=C:\Users\VSSADM~1\AppData\Local\Temp\xspec\xmlcalabash\xmlcalabash-1.1.27-99\xmlcalabash-1.1.27-99.jar
+XMLCALABASH_JAR=C:\Users\VSSADM~1\AppData\Local\Temp\xspec\xmlcalabash\xmlcalabash-1.1.30-99\xmlcalabash-1.1.30-99.jar
 XML_RESOLVER_JAR=C:\Users\VSSADM~1\AppData\Local\Temp\xspec\xml-resolver\resolver.jar
 ```
 
