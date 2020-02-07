@@ -230,7 +230,7 @@ The useful properties are listed below.
 | Name | Description |
 |:-----|:------------|
 | `xspec.xml` | Name of XSpec test file.  **Required**. |
-| `test.type` | Value `t` if XSpec describes an XSLT file, `s` if XSpec describes a Schematron file, `q` if XSpec describes an XQuery file. **Optional**: the default value is `t`. |
+| `test.type` | Value `t` (or `xslt`) if XSpec describes an XSLT file, `s` (or `schematron`) if XSpec describes a Schematron file, `q` (or `xquery`) if XSpec describes an XQuery file. **Optional**: the default value is `t`. |
 | `xspec.project.dir ` | Folder in which XSpec is installed. **Optional**: the default value is the directory containing XSpec `build.xml` file. |
 | `clean.output.dir` | Value `true` to delete temporary files, value `false` to keep them. **Optional**: the default value is `false`. |
 | `xspec.fail` | Value `true` makes the build fail when one or more tests failed. **Optional**: the default value is `true`. |
