@@ -2,10 +2,6 @@
 
 According to [Wikipedia](https://en.wikipedia.org/wiki/Code_coverage), code coverage is a measure (usually expressed in percentage) of the amount of source code tested by a test suite. XSpec supports code coverage for XSLT and provides a report highlighting the lines of code tested by an XSpec test.    
 
-## Requirements
-
-Code coverage in XSpec requires [Saxon-EE or PE](http://www.saxonica.com/download/download_page.xml) - code coverage makes use of [an extension function](http://www.saxonica.com/html/documentation/functions/saxon/line-number.html) which is only available with Saxon-EE or PE.
-
 ## Tutorial
 
 The code coverage report is generated when the `-c` option is included when running XSpec command line or the `xspec.coverage.enabled` property is set to `true` when running XSpec with [Ant](Running-with-Ant).
