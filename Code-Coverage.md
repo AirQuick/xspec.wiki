@@ -39,4 +39,4 @@ Each line is color-coded:
 
 ## Limitations
 
-Code coverage is currently supported only for XSLT. Code coverage for XQuery is [in development](https://github.com/xspec/xspec/issues/36).  
+Code coverage is currently supported only for XSLT. Code coverage for [XQuery](https://github.com/xspec/xspec/issues/36) and [Schematron](https://github.com/xspec/xspec/issues/416) calls for developement.
