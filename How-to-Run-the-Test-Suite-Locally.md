@@ -84,7 +84,7 @@ sudo apt install curl
 
 # Specify versions...
 ANT_VERSION=1.10.7
-SAXON_VERSION=9.9.1-6
+SAXON_VERSION=9.9.1-7
 JING_VERSION=20181222
 XMLCALABASH_VERSION=1.1.30-99
 BASEX_VERSION=9.3.1
@@ -112,7 +112,7 @@ java version "1.8.0_151"
 Apache Ant(TM) version 1.10.7 compiled on September 1 2019
 
 === Print Saxon version
-SAXON-HE 9.9.1.6J from Saxonica (build 120513)
+SAXON-HE 9.9.1.7J from Saxonica (build 030415)
 
 === Check XML Calabash
 XML Calabash version 1.1.30, an XProc processor.
@@ -153,7 +153,7 @@ To download the dependencies and set up the required environment variables for t
 ```winbatch
 rem Specify versions...
 set ANT_VERSION=1.10.7
-set SAXON_VERSION=9.9.1-6
+set SAXON_VERSION=9.9.1-7
 set JING_VERSION=20181222
 set XMLCALABASH_VERSION=1.1.30-99
 set BASEX_VERSION=9.3.1
@@ -181,7 +181,7 @@ openjdk version "1.8.0_222"
 Apache Ant(TM) version 1.10.7 compiled on September 1 2019
 
 === Print Saxon version
-SAXON-HE 9.9.1.6J from Saxonica (build 120513)
+SAXON-HE 9.9.1.7J from Saxonica (build 030415)
 
 === Check XML Calabash
 XML Calabash version 1.1.30, an XProc processor.
