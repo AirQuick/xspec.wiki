@@ -12,16 +12,19 @@ For this installation the Saxon JAR (e.g. `saxon9he.jar`) is assumed to be in `C
    git clone https://github.com/xspec/xspec.git
    ```
    For this installation XSpec is assumed to be cloned to `C:\xspec`.
-2. Open up a command prompt and set up the Saxon environment variables. You can either set `SAXON_HOME` to the location of the Saxon jar file:
 
-   ```winbatch
-   set SAXON_HOME=C:\saxon
-   ```
-   or alternatively set `SAXON_CP` to the full classpath containing the Saxon jar file:
+2. Open up a command prompt and set up the Saxon environment variable. You can either set `SAXON_CP` to the full classpath containing the Saxon jar file:
 
    ```winbatch
    set SAXON_CP=C:\saxon\saxon9he.jar
    ```
+
+   or alternatively set `SAXON_HOME` to the location of the Saxon jar file:
+
+   ```winbatch
+   set SAXON_HOME=C:\saxon
+   ```
+
    You can check that the environment variable is set with:
 
    ```winbatch
