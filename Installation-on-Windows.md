@@ -47,7 +47,7 @@ For this installation the Saxon JAR (e.g. `saxon9he.jar`) is assumed to be in `C
    ```console
    Saxon script not found, invoking JVM directly instead.
    
-   Usage: xspec [-t|-q|-s|-c|-j|-catalog file|-h] file [coverage]
+   Usage: xspec [-t|-q|-s|-c|-j|-catalog file|-h] file
    
      file           the XSpec document
      -t             test an XSLT stylesheet (the default)
@@ -57,7 +57,6 @@ For this installation the Saxon JAR (e.g. `saxon9he.jar`) is assumed to be in `C
      -j             output JUnit report
      -catalog file  use XML Catalog file to locate resources
      -h             display this help message
-     coverage       deprecated, use -c instead
    ```
 
 Congratulations! You have successfully installed XSpec!
