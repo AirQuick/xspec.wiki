@@ -12,21 +12,25 @@ For this installation the Saxon JAR (e.g. `saxon9he.jar`) is assumed to be in `~
    git clone https://github.com/xspec/xspec.git
    ```
    For this installation XSpec is assumed to be cloned to `~/xspec`.
-2. Set up the Saxon environment variables. You can either set `SAXON_HOME` to the location of the Saxon jar file:
 
-   ```bash
-   export SAXON_HOME=~/saxon
-   ```
-   or alternatively set `SAXON_CP` to the full classpath containing the Saxon jar file:
+2. Set up the Saxon environment variable. You can either set `SAXON_CP` to the full classpath containing the Saxon jar file:
 
    ```bash
    export SAXON_CP=~/saxon/saxon9he.jar
    ```
+
+   or alternatively set `SAXON_HOME` to the location of the Saxon jar file:
+
+   ```bash
+   export SAXON_HOME=~/saxon
+   ```
+
    You can check that the environment variable is set with:
 
    ```bash
-   echo $SAXON_HOME
+   echo $SAXON_CP
    ```
+
    `SAXON_CP` has precedence over `SAXON_HOME`.
 
    If you want to make the change permanent, set the environment variable in your shell profile (e.g. `~/.bashrc` or `~/.bash_profile`).  
