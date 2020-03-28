@@ -55,7 +55,6 @@ This is the list of dependencies that need to be downloaded (for the current ver
 - [Ant](https://ant.apache.org/bindownload.cgi)
 - [XML Calabash](https://github.com/ndw/xmlcalabash1/releases)
 - [XML Resolver](http://central.maven.org/maven2/xml-resolver/xml-resolver/1.2/xml-resolver-1.2.jar)
-- [Jing](https://github.com/relaxng/jing-trang/releases)
 - [BaseX](http://files.basex.org/maven/org/basex/basex/)
 
 Download and extract them. When available, it is recommended to download and extract the full zip files rather than just the .jar file as there are often additional dependencies. 
@@ -68,7 +67,6 @@ PATH | **/tmp/apache-ant-1.9.8/bin**:/other/paths | **C:\apache-ant-1.9.8\bin**;
 SAXON_JAR | /tmp/saxon/saxon9he.jar | C:\saxon\saxon9he.jar |
 XMLCALABASH_JAR | /tmp/xmlcalabash/xmlcalabash-1.1.21-97.jar | C:\xmlcalabash\xmlcalabash-1.1.21-97.jar |
 XML_RESOLVER_JAR | /tmp/xml-commons-resolver-1.2/xml-resolver-1.2.jar | C:\xml-commons-resolver-1.2\xml-resolver-1.2.jar |
-JING_JAR | /tmp/jing/jing.jar | C:\jing\jing.jar |
 BASEX_JAR | /tmp/basex/BaseX.jar | C:\basex\BaseX.jar |
 
 ### Linux/macOS
@@ -116,9 +114,6 @@ XML Calabash version 1.1.30, an XProc processor.
 === Print XML Resolver version
 XmlResolver 1.2
 
-=== Check Jing
-Jing version 20181222
-
 === Check BaseX
 BaseX 9.3.1 [Standalone]
 
@@ -130,7 +125,6 @@ HTTP Server was stopped (port: 8984).
 Bats 0.4.0
 
 === Print environment variables
-JING_JAR=/tmp/xspec/jing/jing.jar
 XMLCALABASH_JAR=/tmp/xspec/xmlcalabash/xmlcalabash-1.1.30-99/xmlcalabash-1.1.30-99.jar
 XML_RESOLVER_JAR=/tmp/xspec/xml-resolver/resolver.jar
 BASEX_JAR=/tmp/xspec/basex/basex/BaseX.jar
@@ -181,9 +175,6 @@ XML Calabash version 1.1.30, an XProc processor.
 === Print XML Resolver version
 XmlResolver 1.2
 
-=== Check Jing
-Jing version 20181222
-
 === Check BaseX
 BaseX 9.3.1 [Standalone]
 
@@ -193,7 +184,6 @@ HTTP Server was stopped (port: 8984).
 
 === Print environment variables
 BASEX_JAR=C:\Users\VSSADM~1\AppData\Local\Temp\xspec\basex\basex\BaseX.jar
-JING_JAR=C:\Users\VSSADM~1\AppData\Local\Temp\xspec\jing\jing.jar
 SAXON_JAR=C:\Users\VSSADM~1\AppData\Local\Temp\xspec\saxon\saxon9he.jar
 XMLCALABASH_JAR=C:\Users\VSSADM~1\AppData\Local\Temp\xspec\xmlcalabash\xmlcalabash-1.1.30-99\xmlcalabash-1.1.30-99.jar
 XML_RESOLVER_JAR=C:\Users\VSSADM~1\AppData\Local\Temp\xspec\xml-resolver\resolver.jar
