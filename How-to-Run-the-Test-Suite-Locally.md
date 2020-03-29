@@ -47,31 +47,47 @@ Bats is not necessary.
 
 </details>
 
+### curl
+
+`curl` command line tool is used for downloading the test dependencies.
+
+<details>
+<summary>Details</summary>
+
+#### Linux
+
+```shell
+sudo apt install curl
+```
+
+#### Windows
+
+Windows 10 1803 or later has `curl` built-in.
+
+For older versions of Windows, installing [`curl`](https://curl.haxx.se/) and including it in `PATH` may work. (not tested)
+
+</details>
+
+### tar
+
+`tar` command line tool is used for extracting the test dependencies.
+
+<details>
+<summary>Details</summary>
+
+#### Windows
+
+Windows 10 1803 or later has `tar` built-in.
+
+For older versions of Windows, install [`7z`](https://www.7-zip.org/) command line tool instead and include it in `PATH`.
+
+</details>
+
 ## Installing Dependencies
-
-This is the list of dependencies that need to be downloaded (for the current version used in XSpec, check the relevant version number in [appveyor.yaml](https://github.com/xspec/xspec/blob/master/appveyor.yml)):
-
-- [Saxon-HE for Java](https://sourceforge.net/projects/saxon/files/Saxon-HE/) (or [PE or EE for Java](http://www.saxonica.com/download/java.xml) if you have a license)
-- [Ant](https://ant.apache.org/bindownload.cgi)
-- [XML Calabash](https://github.com/ndw/xmlcalabash1/releases)
-- [XML Resolver](http://central.maven.org/maven2/xml-resolver/xml-resolver/1.2/xml-resolver-1.2.jar)
-- [BaseX](http://files.basex.org/maven/org/basex/basex/)
-
-Download and extract them. When available, it is recommended to download and extract the full zip files rather than just the .jar file as there are often additional dependencies. 
-
-Once all the dependencies are extracted in their own directories, the corresponding environment variables need to be set as in the table below (example values are provided):
-
-Variable name | Example variable value (Linux/macOS) | Example variable value (Windows) |
---- | --- | --- |
-PATH | **/tmp/apache-ant-1.9.8/bin**:/other/paths | **C:\apache-ant-1.9.8\bin**;C:\other\paths | 
-SAXON_JAR | /tmp/saxon/saxon9he.jar | C:\saxon\saxon9he.jar |
-XMLCALABASH_JAR | /tmp/xmlcalabash/xmlcalabash-1.1.21-97.jar | C:\xmlcalabash\xmlcalabash-1.1.21-97.jar |
-XML_RESOLVER_JAR | /tmp/xml-commons-resolver-1.2/xml-resolver-1.2.jar | C:\xml-commons-resolver-1.2\xml-resolver-1.2.jar |
-BASEX_JAR | /tmp/basex/BaseX.jar | C:\basex\BaseX.jar |
 
 ### Linux/macOS
 
-To download the dependencies and set up the required environment variables for the current terminal, you can use `test/ci/install-deps.sh` (requires `curl` command installed). Be sure to run it with `source`:
+To download the dependencies and set up the required environment variables for the current terminal, you can use `test/ci/install-deps.sh`. Be sure to run it with `source`:
 
 <details>
 <summary>Details</summary>
@@ -79,7 +95,6 @@ To download the dependencies and set up the required environment variables for t
 ```console
 $ source test/ci/install-deps.sh
 Setting up saxon-9-9
-Install Saxon 9.9.1-7
 ...
 ```
 
@@ -131,7 +146,7 @@ SAXON_JAR=/tmp/xspec/saxon/saxon9he.jar
 
 ### Windows
 
-To download the dependencies and set up the required environment variables for the current command prompt, you can use `test\ci\install-deps.cmd` (requires Windows 10 1803 or later, or native `curl` and `7z` commands installed):
+To download the dependencies and set up the required environment variables for the current command prompt, you can use `test\ci\install-deps.cmd`:
 
 <details>
 <summary>Details</summary>
@@ -139,7 +154,6 @@ To download the dependencies and set up the required environment variables for t
 ```console
 C:\xspec>test\ci\install-deps.cmd
 Setting up saxon-9-9
-Install Saxon 9.9.1-7
 ...
 ```
 
