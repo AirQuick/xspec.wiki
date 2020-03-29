@@ -71,7 +71,7 @@ BASEX_JAR | /tmp/basex/BaseX.jar | C:\basex\BaseX.jar |
 
 ### Linux/macOS
 
-To download the dependencies and set up the required environment variables for the current terminal, you can use `test/ci/set-env.sh` and `test/ci/install-deps.sh`. Be sure to run them with `source`:
+To download the dependencies and set up the required environment variables for the current terminal, you can use `test/ci/install-deps.sh`. Be sure to run it with `source`:
 
 <details>
 <summary>Details</summary>
@@ -81,7 +81,11 @@ To download the dependencies and set up the required environment variables for t
 sudo apt install curl
 
 # Specify versions...
-source test/ci/set-env.sh
+ANT_VERSION=1.10.7
+SAXON_VERSION=9.9.1-7
+JING_VERSION=20181222
+XMLCALABASH_VERSION=1.1.30-99
+BASEX_VERSION=9.3.1
 
 # ...and install test dependencies for this terminal
 source test/ci/install-deps.sh
@@ -135,14 +139,18 @@ SAXON_JAR=/tmp/xspec/saxon/saxon9he.jar
 
 ### Windows
 
-To download the dependencies and set up the required environment variables for the current command prompt, you can use `test\ci\set-env.cmd` and `test\ci\install-deps.cmd` (requires Windows 10 1803 or later, or native `curl` and `7z` commands installed):
+To download the dependencies and set up the required environment variables for the current command prompt, you can use `test\ci\install-deps.cmd` (requires Windows 10 1803 or later, or native `curl` and `7z` commands installed):
 
 <details>
 <summary>Details</summary>
 
 ```winbatch
 rem Specify versions...
-test\ci\set-env.cmd
+set ANT_VERSION=1.10.7
+set SAXON_VERSION=9.9.1-7
+set JING_VERSION=20181222
+set XMLCALABASH_VERSION=1.1.30-99
+set BASEX_VERSION=9.3.1
 
 rem ...and install test dependencies for this command prompt
 test\ci\install-deps.cmd
