@@ -85,9 +85,13 @@ For older versions of Windows, install [`7z`](https://www.7-zip.org/) command li
 
 ## Installing Dependencies
 
+After installing the [prerequisites](#installing-prerequisites), you need to install the dependencies.
+
+Installing the dependencies is automated. They are installed in a temporary directory and some volatile environment variables are set for the current terminal (or command prompt). Since they are volatile, you need to do this installation whenever you open a new terminal (or command prompt).
+
 ### Linux/macOS
 
-To download the dependencies and set up the required environment variables for the current terminal, you can use `test/ci/install-deps.sh`. Be sure to run it with `source`:
+Run `test/ci/install-deps.sh` with `source`:
 
 <details>
 <summary>Details</summary>
@@ -100,7 +104,7 @@ Setting up saxon-9-9
 
 </details>
 
-Check the dependencies with `test/ci/print-env.sh`:
+Check the installation state with `test/ci/print-env.sh`:
 
 <details>
 <summary>Details</summary>
@@ -146,7 +150,7 @@ SAXON_JAR=/tmp/xspec/saxon/saxon9he.jar
 
 ### Windows
 
-To download the dependencies and set up the required environment variables for the current command prompt, you can use `test\ci\install-deps.cmd`:
+Run `test\ci\install-deps.cmd`:
 
 <details>
 <summary>Details</summary>
@@ -159,7 +163,7 @@ Setting up saxon-9-9
 
 </details>
 
-You can check that the dependencies are installed correctly with `test\ci\print-env.cmd` from the Windows command line:
+Check the installation state with `test\ci\print-env.cmd`:
 
 <details>
 <summary>Details</summary>
