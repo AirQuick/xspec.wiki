@@ -318,7 +318,6 @@ Instead of running the script, you can run the test suite on oXygen.
 
 ## Tips
 * Windows virtual machines for various hypervisers including [VirtualBox](https://www.virtualbox.org/) are available for testing. They are valid for 90 days and can be downloaded at the [Microsoft website](https://developer.microsoft.com/en-us/microsoft-edge/tools/vms/).
-* To set up system environment variables in Windows, click on the Start menu, search for `environment variables` and click on `Edit environment variables for your account`. The Environment Variables window opens up. Click on `New` and set up the environment variables. Note that `Path` is likely to exist already on the system so select it, click on `Edit`, go to the end, add a `;` to add a new value, and set it. 
 * Do not try to run all the test suite commands in parallel in multiple shell windows, as the commands can interfere with each other.
 * Do not press Ctrl+c before the tests finish running. That could cause intermediate files to remain in your workspace, which could cause your next test run to fail.
 * If you have in-progress test files with file names ending with `.xspec`, they might get run as part of the test suite. If you expect them to fail and don't want those failures to interfere with the test suite results, you can mark failing scenarios as pending or rename the files to avoid ending with `.xspec`.
