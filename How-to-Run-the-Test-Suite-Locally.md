@@ -87,6 +87,12 @@ For older versions of Windows, install [`7z`](https://www.7-zip.org/) command li
 
 After installing the [prerequisites](#installing-prerequisites), you need to install the dependencies.
 
+- [Apache Ant](https://ant.apache.org/)
+- [Saxon-HE (Java)](http://www.saxonica.com/download/java.xml)
+- [Apache XML Resolver (part of Apache XML Commons)](https://xerces.apache.org/xml-commons/)
+- [XML Calabash](http://xmlcalabash.com/)
+- [BaseX](http://basex.org/)
+
 Installing the dependencies is automated. They are installed in a temporary directory and some volatile environment variables are set for the current terminal (or command prompt). Since they are volatile, you need to do this installation whenever you open a new terminal (or command prompt).
 
 ### Linux/macOS
