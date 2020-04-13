@@ -7,7 +7,7 @@ XSpec is tested on Java 8 (recommended) and 11 (OpenJDK).
 
 ## Saxon
 
-XSpec requires Saxon XSLT and XQuery processor running on Java.
+XSpec requires Saxon XSLT processor running on Java.
 
 Saxon can be downloaded from:
 
