@@ -21,3 +21,12 @@ XSpec is tested on Saxon 9.9 (recommended), 9.8, 10 and 9.7.
 XSpec is not fully tested on Saxon 9.7.
 
 For the moment, XSpec is partially tested on 9.7. However, at some point in the near future, XSpec will stop being tested at all on 9.7. It is highly likely XSpec will stop functioning on 9.7 HE then.
+
+## XQuery processor
+
+To test XQuery, you need an XQuery processor. XSpec is tested with the following XQuery processors:
+
+* Saxon
+* [BaseX](https://github.com/xspec/xspec/wiki/Running-with-BaseX)
+
+XSpec may be used with [some other XQuery processors](https://github.com/xspec/xspec/tree/master/src/harnesses), although they are not tested.
