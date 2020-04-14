@@ -24,9 +24,9 @@ For the moment, XSpec is partially tested on 9.7. However, at some point in the 
 
 ## XQuery processor
 
-To test XQuery, you need an XQuery processor. XSpec is tested with the following XQuery processors:
+Testing XQuery requires an XQuery processor. XSpec is tested with the following XQuery processors:
 
-* Saxon
+* [Saxon](https://github.com/xspec/xspec/wiki/Getting-Started-with-XSpec-and-XQuery)
 * [BaseX](https://github.com/xspec/xspec/wiki/Running-with-BaseX)
 
-XSpec may be used with [some other XQuery processors](https://github.com/xspec/xspec/tree/master/src/harnesses), although they are not tested.
+XSpec may potentially work with [some other XQuery processors](https://github.com/xspec/xspec/tree/master/src/harnesses), although they are not tested.
