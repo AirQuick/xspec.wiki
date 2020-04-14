@@ -16,6 +16,7 @@
 
 **XQuery**
 * [[Getting Started with XSpec and XQuery]]
+* [[Running with BaseX]]
 
 **Schematron**
 * [[Getting Started with XSpec and Schematron]]
@@ -28,7 +29,6 @@
 * [[Running with Maven]]
 * [[Running with Emacs]]
 * [[Running with XProc]]
-* [[Running with BaseX]]
 
 **Continuous Integration**
 * [[Integration with Jenkins]]
