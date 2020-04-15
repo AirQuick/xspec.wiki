@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<x:description stylesheet="test-duality.xsl" xmlns:x="http://www.jenitennison.com/xslt/xspec">
+	<x:scenario label="My test">
+		<x:call template="my-template" />
+		<x:expect label="@test is xs:boolean" test="string() = 'Expectation-Text'" />
+		<x:expect label="@test is not xs:boolean" select="lower-case(.)" test="upper-case(.)">
+			<Expectation-Element>Expectation-Text</Expectation-Element>
+		</x:expect>
+		<x:expect label="@test does not exist" select="lower-case(.)">
+			<Expectation-Element>Expectation-Text</Expectation-Element>
+		</x:expect>
+	</x:scenario>
+</x:description>

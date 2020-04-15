@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<x:description stylesheet="diff-colors.xsl" xmlns:x="http://www.jenitennison.com/xslt/xspec">
+
+	<x:scenario label="Element">
+		<x:context>
+			<outermost>
+				<same>same</same>
+				<diff>actual</diff>
+			</outermost>
+		</x:context>
+		<x:expect label="">
+			<outermost>
+				<same>same</same>
+				<diff>expect</diff>
+			</outermost>
+		</x:expect>
+	</x:scenario>
+
+	<x:scenario label="Attribute">
+		<x:context>
+			<exact-match attr1="value1" attr2="" />
+			<name-match attr3="value3" attr4="value4" attr5="" />
+			<orphan attr6="value6" attr7="" />
+		</x:context>
+		<x:expect label="">
+			<exact-match attr1="value1" attr2="" />
+			<name-match attr3="VALUE3" attr4="" attr5="value5" />
+			<orphan attr8="value8" attr9="" />
+		</x:expect>
+	</x:scenario>
+
+	<x:scenario label="Processing instruction">
+		<x:context>
+			<exact-match>
+				<?pi1 value1?>
+				<?pi2?>
+			</exact-match>
+			<name-match>
+				<?pi3 value3?>
+				<?pi4 value4?>
+				<?pi5?>
+			</name-match>
+			<value-match>
+				<?pi6 value6?>
+				<?pi7?>
+			</value-match>
+			<no-match>
+				<?node1 value1?>
+			</no-match>
+		</x:context>
+		<x:expect label="">
+			<exact-match>
+				<?pi1 value1?>
+				<?pi2?>
+			</exact-match>
+			<name-match>
+				<?pi3 VALUE3?>
+				<?pi4?>
+				<?pi5 value5?>
+			</name-match>
+			<value-match>
+				<?PI6 value6?>
+				<?PI7?>
+			</value-match>
+			<no-match>
+				<node1>value1</node1>
+			</no-match>
+		</x:expect>
+	</x:scenario>
+
+</x:description>

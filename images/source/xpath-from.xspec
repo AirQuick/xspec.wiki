@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<x:description stylesheet="xpath-from.xsl" xmlns:x="http://www.jenitennison.com/xslt/xspec">
+	<x:scenario label="When the tested template generates an element">
+		<x:call template="my-template" />
+		<x:expect href="xpath-from.xml" label="Expect a document" />
+	</x:scenario>
+</x:description>
