@@ -13,6 +13,7 @@
 * [[Code Coverage]]
 * [[XML Catalog support]]
 * [[Environment Variables]]
+* [[Understanding Test Results]]
 
 **XQuery**
 * [[Getting Started with XSpec and XQuery]]
