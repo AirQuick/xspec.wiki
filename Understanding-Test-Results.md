@@ -108,7 +108,7 @@ The best way to fix the above example depends on what you actually expect the te
   </xsl:template>
   ```
 
-  Note also that it's always a good practice to set `@as` in `xsl:template` to declare your intended node type clearly.
+  Note also that it's always a good practice to declare your desired node type clearly by setting `@as` in `xsl:template`.
 
 * If you expect the tested stylesheet to generate an *element* node, fix XSpec to expect so:
 
@@ -116,7 +116,7 @@ The best way to fix the above example depends on what you actually expect the te
   <x:expect href="xpath-from.xml" label="Expect an element" select="foo" />
   ```
 
-  Also it is strongly recommended to set `@as` in `xsl:template` to declare your intended node type clearly:
+  Also it is strongly recommended to declare your desired node type clearly by setting `@as` in `xsl:template`:
 
   ```xml
   <xsl:template as="element(foo)" name="my-template">
