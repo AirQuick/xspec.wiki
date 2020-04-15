@@ -113,7 +113,7 @@ The best way to fix the above example depends on what you actually expect the te
 * If you expect the tested stylesheet to generate an *element* node, fix XSpec to expect so:
 
   ```xml
-  <x:expect href="xpath-from.xml" label="Expect an element" select="element(foo)" />
+  <x:expect href="xpath-from.xml" label="Expect an element" select="foo" />
   ```
 
   Also it is strongly recommended to set `@as` in `xsl:template` to declare your intended node type clearly:
