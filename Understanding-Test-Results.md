@@ -10,7 +10,7 @@
 
 | Color | Meaning | Significance |
 | -- | -- | -- |
-| ![same](https://placehold.jp/14/ceefae/000000/100x20.png?text=Green) | Same | These portions of nodes match with each other. |
+| ![same](https://placehold.jp/14/ceefae/000000/100x20.png?text=Green) | Same | These portions of nodes match each other. |
 | ![inner-diff](https://placehold.jp/14/ffebeb/000000/100x20.png?text=Pale%20pink) | Inner difference | These nodes have the same name, but they are different somewhere *inside*. |
 | ![diff](https://placehold.jp/14/fcc/000000/100x20.png?text=Pink) | Different | These portions are where the nodes are different. |
 
@@ -72,7 +72,7 @@ For the details about `@test` duality, see [Expectations](Writing-Scenarios#expe
 	* https://stackoverflow.com/q/58853810
 -->
 
-Wondering why a test fails when the contents of **Result** and **Expect Result** look exactly the same? Check out `XPath` above the contents.
+Wondering why a test fails when the contents of **Result** and **Expected Result** look exactly the same? Check out `XPath` above the contents.
 
 <details>
 <summary>Example</summary>
@@ -116,7 +116,7 @@ The best way to fix the above example depends on what you actually expect the te
   <x:expect href="xpath-from.xml" label="Expect an element" select="foo" />
   ```
 
-  Also it is strongly recommended to declare your desired node type clearly by setting `@as` in `xsl:template`:
+  Also, it is strongly recommended that you declare your desired node type clearly by setting `@as` in `xsl:template`:
 
   ```xml
   <xsl:template as="element(foo)" name="my-template">
@@ -128,7 +128,7 @@ The best way to fix the above example depends on what you actually expect the te
 
 ## Whitespace-only Text Node
 
-Dim `\t`, `\n`, `\r` and <code>&#x2423;</code> characters represent whitespace characters in whitespace-only text nodes.
+Grey `\t`, `\n`, `\r` and <code>&#x2423;</code> characters represent whitespace characters in whitespace-only text nodes.
 
 <details>
 <summary>Details</summary>
@@ -162,7 +162,7 @@ XSpec handles whitespace-only text nodes in special ways. See [Whitespace-only T
 
 ## `<pseudo-*>`
 
-`<pseudo-*>` elements in the reported contents such as `<pseudo-attribute>`, `<pseudo-map>`, etc. represent complex results which cannot be expressed directly.
+`<pseudo-*>` elements in the reported contents such as `<pseudo-attribute>`, `<pseudo-map>`, etc. represent complex results that cannot be expressed directly.
 
 <details>
 <summary>Details</summary>
