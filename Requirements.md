@@ -14,13 +14,17 @@ Saxon can be downloaded from:
 - [Saxon HE](http://sourceforge.net/projects/saxon/files/Saxon-HE) (open source)
 - [Saxon PE/EE](http://saxonica.com/download/download_page.xml) (commercial products)
 
-XSpec is tested on Saxon 9.9 (recommended), 9.8, 10 and 9.7.
+XSpec v1.6 is tested on Saxon 9.9 (recommended), 9.8, 10 and 9.7.
 
-### Saxon 9.7 (or less) is deprecated
+### Saxon 9.7 is deprecated
 
-XSpec is not fully tested on Saxon 9.7.
+XSpec v1.6 is partially tested on Saxon 9.7.
 
-For the moment, XSpec is partially tested on 9.7. However, at some point in the near future, XSpec will stop being tested at all on 9.7. It is highly likely XSpec will stop functioning on 9.7 HE then.
+XSpec v2.0 will not support Saxon 9.7 at all.
+
+### Saxon 9.9 is recommended
+
+XSpec is fully tested on 9.8. However, its priority is lower than the other Saxon versions. Saxon 9.9 is recommended.
 
 ## XQuery processor
 
