@@ -24,7 +24,7 @@ XSpec v2.0 will not support Saxon 9.7 at all.
 
 ### Saxon 9.9 is recommended
 
-XSpec is fully tested on 9.8. However, its priority is lower than the other Saxon versions. Saxon 9.9 is recommended.
+XSpec is fully tested on Saxon 9.8. However, its priority is lower than the other Saxon versions. Saxon 9.9 is recommended.
 
 ## XQuery processor
 
