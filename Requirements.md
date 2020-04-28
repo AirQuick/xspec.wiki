@@ -28,7 +28,7 @@ XSpec is fully tested on Saxon 9.8. However, XSpec v2.0 will lower its priority.
 
 ## XQuery processor
 
-Testing XQuery requires an XQuery processor. XSpec is tested with the following XQuery processors:
+Testing XQuery requires an XQuery 3.1 processor. XSpec is tested with the following XQuery processors:
 
 * [Saxon](https://github.com/xspec/xspec/wiki/Getting-Started-with-XSpec-and-XQuery)
 * [BaseX](https://github.com/xspec/xspec/wiki/Running-with-BaseX)
