@@ -559,7 +559,7 @@ XSpec keeps a whitespace-only text node intact only when one of the following co
     <x:param href="space.xml?strip-space=yes" />
     ```
 
-    By default, Saxon-specific URI query parameters including `strip-space` are not recognized. To enable the query parameters, you need to enable a Saxon-specific configuration option, `RECOGNIZE_­URI_­QUERY_­PARAMETERS`. To configure Saxon-specific configuration options, you can use `SAXON_CUSTOM_OPTIONS` environment variable (for command line) or `saxon.custom.options` (for Ant). For example,
+    By default, Saxon-specific URI query parameters including `strip-space` are not recognized. To enable the query parameters, you need to enable a Saxon-specific configuration option, `RECOGNIZE_URI_QUERY_PARAMETERS`. To configure Saxon-specific configuration options, you can use `SAXON_CUSTOM_OPTIONS` environment variable (for command line) or `saxon.custom.options` (for Ant). For example,
 
     Linux/macOS
 
