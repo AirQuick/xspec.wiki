@@ -182,8 +182,8 @@ Each scenario can have one or more "expectations": things that should be true of
 There are two main kinds of expectations:
 
 - a value that the result should match, which may be
-  * an atomic value
-  * an XML snippet
+  - an atomic value
+  - an XML snippet
 - an arbitrary XPath test that should be true of the result
 
 To specify an atomic value, use the `select` attribute on the `x:expect` element. For example:
@@ -248,7 +248,7 @@ To specify an arbitrary XPath test, use the `test` attribute on `x:expect`. For 
 </x:scenario>
 ```
 
-Within the XPath expression, you can use the variable `$x:result` to access the result of the test (i.e. the result of calling the function or the template, or of applying the template rule).  In addition, if the result is a sequence of nodes (except attribute and namespace nodes), it is wrapped in a document node and this document is set as the context node of the expression. (This context node is not available on XQuery.)
+Within the XPath expression, you can use the variable `$x:result` to access the result of the test (i.e. the result of calling the function or the template, or of applying the template rule). In addition, if the result is a sequence of nodes (except attribute and namespace nodes), it is wrapped in a document node and this document is set as the context node of the expression. (This context node is not available on XQuery.)
 
 You can also combine the `test` attribute with the content of the `x:expect` element if you want to just test a portion of the result. For example:
 
@@ -351,7 +351,7 @@ or:
 </x:scenario>
 ```
 
-Third, you can mark any scenario as having the current "focus" by adding a `focus` attribute to a `<x:scenario>` element. Effectively, this marks every *other* scenario as "pending", with the label given as the value of the `focus` attribute. For example:
+Third, you can mark any scenario as having the current "focus" by adding a `focus` attribute to a `<x:scenario>` element. Effectively, this marks every _other_ scenario as "pending", with the label given as the value of the `focus` attribute. For example:
 
 ```xml
 <x:scenario focus="getting capitalisation working" label="when capitalising a string">
@@ -369,7 +369,7 @@ Using focus is a good way of working through one particular scenario, but once y
 
 You can put `x:param` elements at the top level of the XSpec description document (as a child of the `x:description` element). These effectively override any global parameters or variables that you have declared in your stylesheet. They are set in just the same way as setting parameters when testing [named templates](#named-scenarios) or [functions](#function-scenarios).
 
-With the current implementation, it isn't possible to have different scenarios use different values for global parameters. Testing is made easier if you declare local parameters on any templates or functions that use global parameters; these can default to the value of the global parameter, but be set explicitly when testing. For example, if `$tableClass` is a global parameter, you might do the following to enable the full testing of the `createTable` template: 
+With the current implementation, it isn't possible to have different scenarios use different values for global parameters. Testing is made easier if you declare local parameters on any templates or functions that use global parameters; these can default to the value of the global parameter, but be set explicitly when testing. For example, if `$tableClass` is a global parameter, you might do the following to enable the full testing of the `createTable` template:
 
 ```xml
 <xsl:template name="createTable">
@@ -401,7 +401,7 @@ Define the value of the variable using one of these approaches:
 - Use the `select` attribute alone to provide an XPath expression that specifies the value
 - Use attributes `href` and, optionally, `select` to point to a node in an existing document
 - Embed XML within the `x:variable` element
-- Embed XML within the `x:variable` element and select a node within that XML using the `select` attribute 
+- Embed XML within the `x:variable` element and select a node within that XML using the `select` attribute
 
 Here are some examples of variable definitions, assuming you have bound a namespace to the prefix `myv`.
 
@@ -518,19 +518,22 @@ TVT has not been implemented yet for XQuery.
 By default, XSpec discards whitespace-only text nodes when loading user-specified content such as `x:param`.
 
 In this example
+
 ```xml
 <x:param name="p">
   <span>&#x09;&#x0A;&#x0D;&#x20;</span>
 </x:param>
 ```
+
 `$p` is not `&#x0A;&#x20;&#x20;<span>&#x09;&#x0A;&#x0D;&#x20;</span>&#x0A;` but `<span/>`.
 
 XSpec keeps a whitespace-only text node intact only when one of the following conditions is met:
-* Its nearest ancestor element with `@xml:space` has `@xml:space="preserve"`. For example,
+
+- Its nearest ancestor element with `@xml:space` has `@xml:space="preserve"`. For example,
   ```xml
   <x:context xml:space="preserve"><span>&#x09;&#x0A;&#x0D;&#x20;</span></x:context>
   ```
-* Its parent element name is specified in `/x:description/@preserve-space`. For example,
+- Its parent element name is specified in `/x:description/@preserve-space`. For example,
   ```xml
   <x:description preserve-space="code pre">
   ...
@@ -538,39 +541,46 @@ XSpec keeps a whitespace-only text node intact only when one of the following co
       <pre>&#x09;&#x0A;&#x0D;&#x20;</pre>
     </x:param>
   ```
-* Its parent element is `x:text`. For example,
+- Its parent element is `x:text`. For example,
   ```xml
   <x:expect label="Expects a whitespace-only text node">
     <x:text>&#x09;&#x0A;&#x0D;&#x20;</x:text>
   </x:expect>
   ```
-* It's in a document loaded via `@href`. For example,
+- It's in a document loaded via `@href`. For example,
+
   ```xml
   <x:param href="space.xml" />
   ```
-  * To control whitespace-only text nodes in a document loaded via `@href`, you can use a Saxon-specific URI query parameter, `strip-space`. For example,
+
+  - To control whitespace-only text nodes in a document loaded via `@href`, you can use a Saxon-specific URI query parameter, `strip-space`. For example,
+
     ```xml
     <x:param href="space.xml?strip-space=yes" />
     ```
+
     By default, Saxon-specific URI query parameters including `strip-space` are not recognized. To enable the query parameters, you need to enable a Saxon-specific configuration option, `RECOGNIZE_­URI_­QUERY_­PARAMETERS`. To configure Saxon-specific configuration options, you can use `SAXON_CUSTOM_OPTIONS` environment variable (for command line) or `saxon.custom.options` (for Ant). For example,
 
     Linux/macOS
+
     ```shell
     export SAXON_CUSTOM_OPTIONS=--recognize-uri-query-parameters:true
     ```
 
     Windows
+
     ```winbatch
     set SAXON_CUSTOM_OPTIONS=--recognize-uri-query-parameters:true
     ```
 
 ## Testing Dynamic Errors
 
-With `<x:scenario catch="yes">`, its descendant-or-self scenarios will catch dynamic errors when invoking the tested module. The standard error variables including `$err:code` and `$err:description` are collected in `$x:result?err` as a map. For example, `$x:result?err?code` stores `$err:code`.  If the tested module didn't throw an error, `$x:result` contains its return items intact as usual.
+With `<x:scenario catch="yes">`, its descendant-or-self scenarios will catch dynamic errors when invoking the tested module. The standard error variables including `$err:code` and `$err:description` are collected in `$x:result?err` as a map. For example, `$x:result?err?code` stores `$err:code`. If the tested module didn't throw an error, `$x:result` contains its return items intact as usual.
 
 For Schematron, `@catch` will work just like XSLT, although it won't make sense.
 
 Stylesheet:
+
 ```xml
 <xsl:template name="my-template-with-error">
   <xsl:sequence
@@ -583,6 +593,7 @@ Stylesheet:
 ```
 
 XSpec:
+
 ```xml
 <x:description ...>
   <x:scenario catch="yes" label="Testing an error">
