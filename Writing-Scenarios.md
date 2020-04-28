@@ -18,10 +18,10 @@
 
 The description of the behaviour of a stylesheet lives within an XSpec document, which should adhere to the [XSpec RELAX NG schema](https://github.com/xspe/xspec/blob/master/src/schemas/xspec.rnc). All elements are in the `http://www.jenitennison.com/xslt/xspec` namespace, which is bound to `x` in these examples.
 
-The document element is a `x:description` element, whose `stylesheet` attribute holds a relative URI pointing to the stylesheet that the XSpec document describes. You can also specify:
+The document element is a `x:description` element, whose `stylesheet` attribute holds a relative URI pointing to the stylesheet that the XSpec document describes. <!-- You can also specify: -->
 
   <!-- * a `version` attribute that gives the version of the stylesheet the XSpec document describes -->
-  * a `xslt-version` attribute that gives the version of XSLT the stylesheet uses; if you don't specify it, this defaults to 2.0
+  <!-- * a `xslt-version` attribute that gives the version of XSLT the stylesheet uses; if you don't specify it, this defaults to `2.0` (`3.0` on XSpec v2.0+) -->
 
 The `x:description` element contains a number of `x:scenario` elements, each of which describes a particular scenario that's being tested. Each `x:scenario` element has a `label` attribute that describes the scenario in human language. For example:
 
