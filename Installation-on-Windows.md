@@ -6,12 +6,14 @@ Make sure [requirements](requirements) are complete.
 
 For this installation the Saxon JAR (e.g. `saxon9he.jar`) is assumed to be in `C:\saxon`. 
 
-1. Clone the master branch of XSpec from GitHub:
+1. Extract a source code archive file of [the latest release](https://github.com/xspec/xspec/releases/latest).
+
+   or alternatively clone the `master` branch of XSpec from GitHub:
 
    ```winbatch
    git clone https://github.com/xspec/xspec.git
    ```
-   For this installation XSpec is assumed to be cloned to `C:\xspec`.
+   For this installation XSpec is assumed to be extracted or cloned to `C:\xspec`.
 
 2. Open up a command prompt and set up the Saxon environment variable. You can either set `SAXON_CP` to the full classpath containing the Saxon jar file:
 
