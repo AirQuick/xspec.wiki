@@ -4,7 +4,7 @@ Make sure [requirements](requirements) are complete.
 
 ## Installation
 
-For this installation the Saxon JAR (e.g. `saxon9he.jar`) is assumed to be in `~/saxon`. 
+For this installation the Saxon JAR (e.g. `saxon9he.jar`) is assumed to be in `~/saxon`.
 
 1. Extract a source code archive file of [the latest release](https://github.com/xspec/xspec/releases/latest).
 
@@ -13,6 +13,7 @@ For this installation the Saxon JAR (e.g. `saxon9he.jar`) is assumed to be in `~
    ```bash
    git clone https://github.com/xspec/xspec.git
    ```
+
    For this installation XSpec is assumed to be extracted or cloned to `~/xspec`.
 
 2. Set up the Saxon environment variable. You can either set `SAXON_CP` to the full classpath containing the Saxon jar file:
@@ -35,20 +36,21 @@ For this installation the Saxon JAR (e.g. `saxon9he.jar`) is assumed to be in `~
 
    `SAXON_CP` has precedence over `SAXON_HOME`.
 
-   If you want to make the change permanent, set the environment variable in your shell profile (e.g. `~/.bashrc` or `~/.bash_profile`).  
+   If you want to make the change permanent, set the environment variable in your shell profile (e.g. `~/.bashrc` or `~/.bash_profile`).
 
 3. Open up a terminal, navigate to `~/xspec`, make sure that the file `bin/xspec.sh` is executable, and test the shell script with this command:
 
    ```bash
    bin/xspec.sh -h
    ```
-   The output should be the following usage summary: 
+
+   The output should be the following usage summary:
 
    ```console
    Saxon script not found, invoking JVM directly instead.
-   
+
    Usage: xspec [-t|-q|-s|-c|-j|-catalog file|-h] file
-   
+
      file           the XSpec document
      -t             test an XSLT stylesheet (the default)
      -q             test an XQuery module (mutually exclusive with -t and -s)

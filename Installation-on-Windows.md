@@ -4,7 +4,7 @@ Make sure [requirements](requirements) are complete.
 
 ## Installation
 
-For this installation the Saxon JAR (e.g. `saxon9he.jar`) is assumed to be in `C:\saxon`. 
+For this installation the Saxon JAR (e.g. `saxon9he.jar`) is assumed to be in `C:\saxon`.
 
 1. Extract a source code archive file of [the latest release](https://github.com/xspec/xspec/releases/latest).
 
@@ -13,6 +13,7 @@ For this installation the Saxon JAR (e.g. `saxon9he.jar`) is assumed to be in `C
    ```winbatch
    git clone https://github.com/xspec/xspec.git
    ```
+
    For this installation XSpec is assumed to be extracted or cloned to `C:\xspec`.
 
 2. Open up a command prompt and set up the Saxon environment variable. You can either set `SAXON_CP` to the full classpath containing the Saxon jar file:
@@ -40,20 +41,21 @@ For this installation the Saxon JAR (e.g. `saxon9he.jar`) is assumed to be in `C
 
    `SAXON_CP` has precedence over `SAXON_HOME`.
 
-   If you want to make the change permanent, set the environment variable in System Control Panel (or `setx` command).  
+   If you want to make the change permanent, set the environment variable in System Control Panel (or `setx` command).
 
 3. Test the batch script with this command:
 
    ```winbatch
    C:\xspec\bin\xspec.bat -h
    ```
-   The output should be the following usage summary: 
+
+   The output should be the following usage summary:
 
    ```console
    Saxon script not found, invoking JVM directly instead.
-   
+
    Usage: xspec [-t|-q|-s|-c|-j|-catalog file|-h] file
-   
+
      file           the XSpec document
      -t             test an XSLT stylesheet (the default)
      -q             test an XQuery module (mutually exclusive with -t and -s)
